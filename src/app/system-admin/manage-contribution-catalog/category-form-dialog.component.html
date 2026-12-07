@@ -1,0 +1,40 @@
+<h2 mat-dialog-title>{{ isEdit ? 'Edit Category' : 'Add Category' }}</h2>
+<mat-dialog-content>
+  <form [formGroup]="form" class="catalog-dialog-form">
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Category Name</mat-label>
+      <input matInput formControlName="name" placeholder="e.g. DIGITAL TOOLS & HARDWARE" />
+      <mat-hint>Automatically saved in UPPERCASE</mat-hint>
+      <mat-error *ngIf="nameControl?.hasError('required')">Category name is required</mat-error>
+      <mat-error *ngIf="nameControl?.hasError('maxlength')">Category name is too long</mat-error>
+      <mat-error *ngIf="nameControl?.hasError('duplicateName')">A category with this name already exists</mat-error>
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Code (optional)</mat-label>
+      <input matInput formControlName="code" placeholder="Auto-generated from name if blank" />
+      <mat-hint *ngIf="!isEdit">Unique uppercase slug (e.g. DIGITAL_TOOLS)</mat-hint>
+      <mat-hint *ngIf="isEdit">Identifier code cannot be changed after creation</mat-hint>
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Display Order</mat-label>
+      <input matInput type="number" min="0" formControlName="order" />
+      <mat-error *ngIf="orderControl?.hasError('required')">Display order is required</mat-error>
+      <mat-error *ngIf="orderControl?.hasError('min')">Display order must be 0 or greater</mat-error>
+    </mat-form-field>
+
+    <div *ngIf="isEdit" class="toggle-row">
+      <mat-slide-toggle formControlName="active" color="primary">
+        Active in Menu of Needs
+      </mat-slide-toggle>
+    </div>
+  </form>
+</mat-dialog-content>
+<mat-dialog-actions align="end">
+  <button mat-button type="button" (click)="onCancel()">Cancel</button>
+  <button mat-raised-button color="primary" type="button" (click)="onSubmit()" [disabled]="form.invalid">
+    {{ isEdit ? 'Save' : 'Add' }}
+  </button>
+</mat-dialog-actions>
+

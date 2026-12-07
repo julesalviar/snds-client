@@ -52,6 +52,7 @@ import { EmailChangeVerifiedComponent } from './email-change-verified/email-chan
 import { ChangeRequestsComponent } from './division-admin/change-requests/change-requests.component';
 import { AccomplishmentSummaryComponent } from './division-admin/office/accomplishment-summary/accomplishment-summary.component';
 import { FeedbackRatingsComponent } from './division-admin/feedback-ratings/feedback-ratings.component';
+import { ManageContributionCatalogComponent } from './system-admin/manage-contribution-catalog/manage-contribution-catalog.component';
 
 export const routes: Routes = [
   {path: '', redirectTo: '/home', pathMatch: 'full'},
@@ -172,6 +173,7 @@ export const routes: Routes = [
       {path: 'school-year-locks', component: ManageSchoolYearLocksComponent},
       {path: 'widget-settings', component: ManageWidgetSettingsComponent},
       {path: 'manage-announcements', component: ManageAnnouncementsComponent},
+      {path: 'contribution-catalog', component: ManageContributionCatalogComponent},
     ]
   },
   { // Program Holder routes
