@@ -1,0 +1,209 @@
+<mat-card class="catalog-card">
+  <div class="catalog-sticky-top">
+    <div class="catalog-header">
+      <div>
+        <mat-card-title>Menu of Needs (Contribution Catalog)</mat-card-title>
+        <mat-card-subtitle>
+          Manage master contribution categories and items used across all schools.
+        </mat-card-subtitle>
+      </div>
+
+      <button
+        mat-raised-button
+        color="primary"
+        type="button"
+        (click)="openAddCategory()"
+        [disabled]="isLoading || isSaving">
+        <mat-icon>add</mat-icon>
+        Add Category
+      </button>
+    </div>
+
+    <div class="toolbar">
+      <mat-form-field appearance="outline" class="search-field">
+        <mat-label>Search categories or items</mat-label>
+        <input
+          matInput
+          [(ngModel)]="searchTerm"
+          (ngModelChange)="onSearchChange()"
+          placeholder="Filter by name or code..." />
+        <mat-icon matSuffix>search</mat-icon>
+      </mat-form-field>
+
+      <div class="toolbar-actions">
+        <mat-slide-toggle [(ngModel)]="showInactive" (ngModelChange)="onShowInactiveChange()" color="primary">
+          Show inactive
+        </mat-slide-toggle>
+
+        <button
+          mat-stroked-button
+          type="button"
+          (click)="toggleExpandAll()"
+          [disabled]="isLoading || filteredCategories.length === 0">
+          <mat-icon>{{ expandAll ? 'unfold_less' : 'unfold_more' }}</mat-icon>
+          {{ expandAll ? 'Collapse All' : 'Expand All' }}
+        </button>
+
+        <button
+          *ngIf="hasActiveFilters"
+          mat-button
+          color="warn"
+          type="button"
+          (click)="clearFilters()">
+          Clear Filters
+        </button>
+      </div>
+    </div>
+
+    <mat-progress-bar *ngIf="isLoading || isSaving" mode="indeterminate"></mat-progress-bar>
+  </div>
+
+  <div *ngIf="!isLoading && filteredCategories.length === 0" class="empty-state">
+    <p class="empty-state-title">No contribution categories found</p>
+    <p class="empty-state-message">
+      Add a category using the button above, or adjust your search and filter settings.
+    </p>
+  </div>
+
+  <mat-accordion *ngIf="!isLoading && filteredCategories.length > 0" multi>
+    <mat-expansion-panel
+      *ngFor="let category of filteredCategories; trackBy: trackByCategory"
+      [expanded]="isPanelExpanded()"
+      [class.inactive-panel]="!category.active">
+      <mat-expansion-panel-header>
+        <mat-panel-title class="category-title">
+          <span class="order-badge">{{ category.order }}</span>
+          <span class="category-name">{{ category.name }}</span>
+          <span class="code-pill">{{ category.code }}</span>
+        </mat-panel-title>
+
+        <mat-panel-description class="category-meta">
+          <span class="item-count">{{ category.items.length }} item(s)</span>
+
+          <span
+            class="status-badge"
+            [class.status-active]="category.active"
+            [class.status-inactive]="!category.active">
+            {{ category.active ? 'Active' : 'Inactive' }}
+          </span>
+
+          <div class="header-actions" (click)="$event.stopPropagation()">
+            <button
+              mat-icon-button
+              type="button"
+              [matTooltip]="category.active ? 'Deactivate category' : 'Activate category'"
+              (click)="toggleCategoryActive(category, $event)"
+              [disabled]="isSaving">
+              <mat-icon>{{ category.active ? 'visibility' : 'visibility_off' }}</mat-icon>
+            </button>
+            <button
+              mat-icon-button
+              type="button"
+              matTooltip="Edit category"
+              aria-label="Edit category"
+              (click)="openEditCategory(category, $event)"
+              [disabled]="isSaving">
+              <mat-icon>edit</mat-icon>
+            </button>
+            <button
+              mat-icon-button
+              color="warn"
+              type="button"
+              [matTooltip]="category.items.length > 0 ? 'Delete all child items first' : 'Delete category'"
+              aria-label="Delete category"
+              (click)="deleteCategory(category, $event)"
+              [disabled]="isSaving || category.items.length > 0">
+              <mat-icon>delete</mat-icon>
+            </button>
+          </div>
+        </mat-panel-description>
+      </mat-expansion-panel-header>
+
+      <div class="panel-body">
+        <div *ngIf="category.items.length === 0" class="empty-items">
+          No items in this category yet.
+        </div>
+
+        <table
+          *ngIf="category.items.length > 0"
+          mat-table
+          [dataSource]="category.items"
+          [trackBy]="trackByItem"
+          class="items-table">
+          <ng-container matColumnDef="order">
+            <th mat-header-cell *matHeaderCellDef>Order</th>
+            <td mat-cell *matCellDef="let item">{{ item.order }}</td>
+          </ng-container>
+
+          <ng-container matColumnDef="name">
+            <th mat-header-cell *matHeaderCellDef>Item Name</th>
+            <td mat-cell *matCellDef="let item">
+              <span [class.inactive-text]="!item.active">{{ item.name }}</span>
+            </td>
+          </ng-container>
+
+          <ng-container matColumnDef="code">
+            <th mat-header-cell *matHeaderCellDef>Code</th>
+            <td mat-cell *matCellDef="let item">
+              <code class="code-pill">{{ item.code }}</code>
+            </td>
+          </ng-container>
+
+          <ng-container matColumnDef="status">
+            <th mat-header-cell *matHeaderCellDef>Status</th>
+            <td mat-cell *matCellDef="let item">
+              <mat-slide-toggle
+                color="primary"
+                [checked]="item.active"
+                [disabled]="isSaving"
+                (change)="toggleItemActive(category, item, $event)">
+                {{ item.active ? 'Active' : 'Inactive' }}
+              </mat-slide-toggle>
+            </td>
+          </ng-container>
+
+          <ng-container matColumnDef="actions">
+            <th mat-header-cell *matHeaderCellDef>Actions</th>
+            <td mat-cell *matCellDef="let item" class="item-actions">
+              <button
+                mat-icon-button
+                type="button"
+                matTooltip="Edit item"
+                aria-label="Edit item"
+                (click)="openEditItem(category, item)"
+                [disabled]="isSaving">
+                <mat-icon>edit</mat-icon>
+              </button>
+              <button
+                mat-icon-button
+                color="warn"
+                type="button"
+                matTooltip="Delete item"
+                aria-label="Delete item"
+                (click)="deleteItem(category, item)"
+                [disabled]="isSaving">
+                <mat-icon>delete</mat-icon>
+              </button>
+            </td>
+          </ng-container>
+
+          <tr mat-header-row *matHeaderRowDef="itemColumns"></tr>
+          <tr mat-row *matRowDef="let row; columns: itemColumns;"></tr>
+        </table>
+
+        <div class="panel-footer">
+          <button
+            mat-stroked-button
+            color="primary"
+            type="button"
+            (click)="openAddItem(category)"
+            [disabled]="isSaving">
+            <mat-icon>add</mat-icon>
+            Add Item
+          </button>
+        </div>
+      </div>
+    </mat-expansion-panel>
+  </mat-accordion>
+</mat-card>
+
