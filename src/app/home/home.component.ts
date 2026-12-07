@@ -82,6 +82,7 @@ import { pickWeightedActivePartners } from './pick-weighted-active-partners.util
 import { resolveActivePartnersSchoolYear, DEFAULT_ACTIVE_PARTNERS_ROTATE_INTERVAL_SECONDS } from '../common/utils/active-partners-widget-settings.util';
 import {
   ContributionSearchOption,
+  ContributionSelection,
   ContributionTreeNode,
   filterContributionSearchOptions,
   flattenContributionTree,
@@ -879,7 +880,16 @@ export class HomeComponent implements OnInit, OnDestroy {
     const opt = event.option.value as ContributionSearchOption;
     if (!opt?.specific || !opt?.type) return;
     this.contributionSearchQuery = this.displayContributionOption(opt);
-    await this.runContributionNavigation(opt.type, opt.specific, state, 'search');
+    await this.runContributionNavigation(
+      {
+        categoryCode: opt.typeCode,
+        categoryName: opt.type,
+        itemCode: opt.specificCode,
+        itemName: opt.specific,
+      },
+      state,
+      'search',
+    );
   }
 
   async onChildClick(
@@ -888,21 +898,34 @@ export class HomeComponent implements OnInit, OnDestroy {
     parentName?: string,
   ): Promise<void> {
     if (this.contributionNavBusy) return;
-    const type =
-      parentName ??
+    const parent =
+      state.treeData.find(
+        (node) => node.name === parentName && node.children?.includes(child),
+      ) ??
+      state.treeData.find((node) => node.children?.includes(child)) ??
       state.treeData.find((node) =>
         node.children?.some((c) => c.name === child.name),
-      )?.name;
+      );
+    const type = parentName ?? parent?.name;
     if (!type) return;
-    await this.runContributionNavigation(type, child.name, state, 'tree');
+    await this.runContributionNavigation(
+      {
+        categoryCode: parent?.code,
+        categoryName: type,
+        itemCode: child.code,
+        itemName: child.name,
+      },
+      state,
+      'tree',
+    );
   }
 
   private async runContributionNavigation(
-    contributionType: string,
-    specificContribution: string,
+    selection: ContributionSelection,
     state: HomeState,
     source: 'search' | 'tree',
   ): Promise<void> {
+    const specificContribution = selection.itemName;
     this.contributionNavBusy = true;
     this.contributionNavMessage =
       state.userRole === UserType.SchoolAdmin
@@ -911,11 +934,7 @@ export class HomeComponent implements OnInit, OnDestroy {
     this.cdr.markForCheck();
 
     try {
-      await this.navigateForContribution(
-        contributionType,
-        specificContribution,
-        state,
-      );
+      await this.navigateForContribution(selection, state);
     } finally {
       this.contributionNavBusy = false;
       this.contributionNavMessage = '';
@@ -928,14 +947,23 @@ export class HomeComponent implements OnInit, OnDestroy {
   }
 
   private async navigateForContribution(
-    contributionType: string,
-    specificContribution: string,
+    selection: ContributionSelection,
     state: HomeState,
   ): Promise<void> {
     this.userService.setContribution({
-      name: contributionType,
-      specificContribution,
+      name: selection.categoryName,
+      specificContribution: selection.itemName,
+      contributionCategoryCode: selection.categoryCode,
+      contributionItemCode: selection.itemCode,
     });
+    // Links carry the stable codes (survive renames); the name is only a fallback for
+    // catalogs/needs without codes.
+    const contributionParams: Record<string, string> = selection.itemCode
+      ? {
+          ...(selection.categoryCode ? { category: selection.categoryCode } : {}),
+          contribution: selection.itemCode,
+        }
+      : { selectedContribution: selection.itemName };
     this.userService.setSchoolYear(state.treeSchoolYear);
     let path: string;
     const queryParams: Record<string, string> = {};
@@ -950,17 +978,17 @@ export class HomeComponent implements OnInit, OnDestroy {
       }
       case UserType.DivisionAdmin:
         path = '/division-admin/school-needs';
-        queryParams['selectedContribution'] = specificContribution;
+        Object.assign(queryParams, contributionParams);
         queryParams['schoolYear'] = state.treeSchoolYear;
         break;
       case UserType.StakeHolder:
         path = '/stakeholder/school-needs';
-        queryParams['selectedContribution'] = specificContribution;
+        Object.assign(queryParams, contributionParams);
         queryParams['schoolYear'] = state.treeSchoolYear;
         break;
       default:
         path = '/guest/school-needs';
-        queryParams['selectedContribution'] = specificContribution;
+        Object.assign(queryParams, contributionParams);
         queryParams['schoolYear'] = state.treeSchoolYear;
         if (role) console.warn(`Unknown or undefined role: ${role}`);
         break;

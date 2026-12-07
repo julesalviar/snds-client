@@ -65,6 +65,13 @@ export class ItemFormDialogComponent {
     });
   }
 
+  /** True in edit mode when the name differs from the saved one. */
+  get isRenaming(): boolean {
+    if (!this.isEdit || !this.data.item) return false;
+    const current = String(this.nameControl?.value ?? '').trim();
+    return current !== '' && current !== this.data.item.name.trim();
+  }
+
   get nameControl() {
     return this.form.get('name');
   }

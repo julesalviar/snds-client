@@ -7,6 +7,8 @@ export interface PopulatedSchoolNeed {
   code: number;
   description: string;
   specificContribution: string;
+  contributionCategoryCode?: string | null;
+  contributionItemCode?: string | null;
   images: SchoolNeedImage[];
   schoolYear: string;
 }
@@ -31,6 +33,8 @@ export interface Engagement {
   schoolId: string | SchoolInfo;
   schoolYear: string;
   specificContribution: string;
+  contributionCategoryCode?: string | null;
+  contributionItemCode?: string | null;
   stakeholderRepCount?: number | null;
   agreementType?: string;
   signatoryName?: string;

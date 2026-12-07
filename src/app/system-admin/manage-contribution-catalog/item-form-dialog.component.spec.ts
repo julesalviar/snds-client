@@ -86,5 +86,40 @@ describe('ItemFormDialogComponent', () => {
       active: false,
     });
   });
-});
 
+  it('shows the rename note only when an existing item name changes', () => {
+    const fixture = createComponent({
+      mode: 'edit',
+      categoryName: 'DIGITAL TOOLS',
+      item: { _id: 'i1', code: 'TABLET_PC', name: 'Tablet PC', order: 0, active: true },
+      existingNames: ['Tablet PC'],
+    });
+    const component = fixture.componentInstance;
+    const note = () => fixture.nativeElement.querySelector('.rename-note');
+
+    fixture.detectChanges();
+    expect(component.isRenaming).toBe(false);
+    expect(note()).toBeNull();
+
+    component.nameControl?.setValue('  Tablet PC ');
+    fixture.detectChanges();
+    expect(note()).toBeNull();
+
+    component.nameControl?.setValue('Android Tablet');
+    fixture.detectChanges();
+    expect(component.isRenaming).toBe(true);
+    expect(note()?.textContent).toContain('existing school needs and engagements');
+  });
+
+  it('never shows the rename note in add mode', () => {
+    const fixture = createComponent({
+      mode: 'add',
+      categoryName: 'DIGITAL TOOLS',
+      existingNames: [],
+    });
+    fixture.componentInstance.nameControl?.setValue('Tablet PC');
+    fixture.detectChanges();
+    expect(fixture.componentInstance.isRenaming).toBe(false);
+    expect(fixture.nativeElement.querySelector('.rename-note')).toBeNull();
+  });
+});

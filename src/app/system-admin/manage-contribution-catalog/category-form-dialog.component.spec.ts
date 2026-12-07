@@ -86,5 +86,24 @@ describe('CategoryFormDialogComponent', () => {
       active: false,
     });
   });
-});
 
+  it('shows the rename note only when the uppercased category name changes', () => {
+    const fixture = createComponent({
+      mode: 'edit',
+      category: { _id: 'c1', code: 'FOODS', name: 'FOODS', order: 2, active: true, items: [] },
+      existingNames: ['FOODS', 'PPE'],
+    });
+    const component = fixture.componentInstance;
+    const note = () => fixture.nativeElement.querySelector('.rename-note');
+
+    component.nameControl?.setValue('foods');
+    fixture.detectChanges();
+    expect(component.isRenaming).toBe(false);
+    expect(note()).toBeNull();
+
+    component.nameControl?.setValue('FOOD AND NUTRITION');
+    fixture.detectChanges();
+    expect(component.isRenaming).toBe(true);
+    expect(note()?.textContent).toContain('existing school needs');
+  });
+});

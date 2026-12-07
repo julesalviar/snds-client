@@ -23,7 +23,12 @@ export class UserService {
     this.contributionData.next(data);
   }
 
-  getContributionSnapshot(): { name?: string; specificContribution?: string } | null {
+  getContributionSnapshot(): {
+    name?: string;
+    specificContribution?: string;
+    contributionCategoryCode?: string;
+    contributionItemCode?: string;
+  } | null {
     return this.contributionData.getValue();
   }
 

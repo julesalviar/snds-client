@@ -19,7 +19,15 @@ import { UserType } from '../registration/user-type.enum';
 import { LoginRequiredDialogComponent } from '../common/components/login-required-dialog/login-required-dialog.component';
 import { CensoredAmountPlaceholderComponent } from '../common/components/censored-amount-placeholder/censored-amount-placeholder.component';
 import { SchoolNeed } from '../common/model/school-need.model';
-import { SchoolNeedService } from '../common/services/school-need.service';
+import {
+  SchoolNeedContributionFilter,
+  SchoolNeedService,
+} from '../common/services/school-need.service';
+import { ReferenceDataService } from '../common/services/reference-data.service';
+import {
+  ContributionTreeNode,
+  findContribution,
+} from '../common/utils/contribution-tree.util';
 import { UserService } from '../common/services/user.service';
 import { redactSchoolNeedsMonetaryFields } from '../common/utils/monetary-redaction.util';
 import {
@@ -95,7 +103,11 @@ export class StakeholdersComponent implements OnInit, OnDestroy {
   totalQuantity: number = 0;
   totalCompleted: number = 0;
   totalBySchool: number = 0;
+  /** Display label of the filtered contribution (current catalog name). */
   selectedContribution: string | null = null;
+  /** Filter sent to the API: codes from `?category=&contribution=`, or legacy name. */
+  private contributionFilter: SchoolNeedContributionFilter | null = null;
+  private contributionParamsKey = '';
   schoolId: string | null = null;
   isLoading: boolean = true;
 
@@ -115,22 +127,52 @@ export class StakeholdersComponent implements OnInit, OnDestroy {
     private readonly authService: AuthService,
     private readonly dialog: MatDialog,
     private readonly snackBar: MatSnackBar,
+    private readonly referenceDataService: ReferenceDataService,
   ) {}
+
+  /**
+   * Read the contribution filter from query params. `category`/`contribution` hold the
+   * stable catalog codes; `selectedContribution` (item name) is the legacy form kept for
+   * old bookmarks. Returns true when the filter changed.
+   */
+  private applyContributionParams(params: Record<string, string | undefined>): boolean {
+    const categoryCode = params['category'] ?? null;
+    const itemCode = params['contribution'] ?? null;
+    const legacyName = params['selectedContribution'] ?? null;
+    const key = `${categoryCode ?? ''}|${itemCode ?? ''}|${legacyName ?? ''}`;
+    if (key === this.contributionParamsKey) return false;
+    this.contributionParamsKey = key;
+
+    if (!itemCode && !legacyName) {
+      this.contributionFilter = null;
+      this.selectedContribution = null;
+      return true;
+    }
+
+    const tree = this.referenceDataService.get<ContributionTreeNode[]>('contributionTree');
+    const match = findContribution(tree, { categoryCode, itemCode, itemName: legacyName });
+    if (match?.itemCode) {
+      this.contributionFilter = { categoryCode: match.categoryCode, itemCode: match.itemCode };
+    } else if (itemCode) {
+      this.contributionFilter = { categoryCode, itemCode };
+    } else {
+      this.contributionFilter = { name: legacyName };
+    }
+    this.selectedContribution = match?.itemName ?? legacyName ?? itemCode;
+    return true;
+  }
 
   ngOnInit(): void {
     this.initSchoolYear(() => {
-      this.selectedContribution =
-        this.route.snapshot.queryParamMap.get('selectedContribution') ?? null;
+      this.applyContributionParams(this.route.snapshot.queryParams);
       this.schoolId = this.route.snapshot.queryParamMap.get('schoolId') ?? null;
       this.updateDisplayedColumns();
 
       this.route.queryParams.pipe(takeUntil(this.destroy$)).subscribe((params) => {
-        const contribution = params['selectedContribution'] ?? null;
         const schoolId = params['schoolId'] ?? null;
-        const contributionChanged = contribution !== this.selectedContribution;
+        const contributionChanged = this.applyContributionParams(params);
         const schoolIdChanged = schoolId !== this.schoolId;
 
-        this.selectedContribution = contribution;
         this.schoolId = schoolId;
 
         if (contributionChanged || schoolIdChanged) {
@@ -280,7 +322,7 @@ export class StakeholdersComponent implements OnInit, OnDestroy {
         page,
         this.pageSize,
         this.selectedSchoolYear,
-        this.selectedContribution ?? undefined,
+        this.contributionFilter ?? undefined,
         this.schoolId ?? undefined,
       )
       .subscribe({

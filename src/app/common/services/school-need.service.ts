@@ -3,17 +3,54 @@ import {HttpService} from "./http.service";
 import {catchError, map, Observable} from "rxjs";
 import {API_ENDPOINT} from "../api-endpoints";
 import {SchoolNeed} from "../model/school-need.model";
+import {ReferenceDataService} from "./reference-data.service";
+import {ContributionTreeNode, findContribution} from "../utils/contribution-tree.util";
+
+/** School-need list filter: catalog codes (preferred) or a legacy item name. */
+export interface SchoolNeedContributionFilter {
+  categoryCode?: string | null;
+  itemCode?: string | null;
+  name?: string | null;
+}
 
 @Injectable({ providedIn: 'root' })
 export class SchoolNeedService {
-  constructor(private readonly httpService: HttpService) {
+  constructor(
+    private readonly httpService: HttpService,
+    private readonly referenceDataService: ReferenceDataService,
+  ) {
+  }
+
+  /**
+   * Attach the stable catalog codes for the selected type/specific names, looked up in
+   * the same contribution tree the forms' dropdowns come from. Codes survive catalog
+   * renames; the server refreshes the names from them.
+   */
+  private withContributionCodes<T extends Record<string, unknown>>(payload: T): T {
+    if (!payload?.['specificContribution']) return payload;
+    const tree = this.referenceDataService.get<ContributionTreeNode[]>('contributionTree');
+    const match = findContribution(tree, {
+      categoryName: payload['contributionType'] as string | undefined,
+      itemName: payload['specificContribution'] as string,
+    });
+    const { contributionCategoryCode, contributionItemCode, ...rest } = payload;
+    if (!match?.itemCode) {
+      // Never send codes copied from another need (e.g. duplicate) that no longer
+      // match the selected names; let the server resolve by name.
+      return rest as T;
+    }
+    return {
+      ...rest,
+      contributionCategoryCode: match.categoryCode,
+      contributionItemCode: match.itemCode,
+    } as unknown as T;
   }
 
   getSchoolNeeds(
     page: number,
     limit: number,
     schoolYear?: string,
-    specificContribution?: string,
+    contribution?: string | SchoolNeedContributionFilter,
     schoolId?: string,
     withEngagements?: boolean,
     expandProjectId?: boolean,
@@ -28,8 +65,15 @@ export class SchoolNeedService {
       url += `&schoolYear=${schoolYear}`;
     }
 
-    if (specificContribution) {
-      url += `&specificContribution=${encodeURIComponent(specificContribution)}`;
+    const filter: SchoolNeedContributionFilter | undefined =
+      typeof contribution === 'string' ? { name: contribution } : contribution;
+    if (filter?.itemCode) {
+      if (filter.categoryCode) {
+        url += `&contributionCategoryCode=${encodeURIComponent(filter.categoryCode)}`;
+      }
+      url += `&contributionItemCode=${encodeURIComponent(filter.itemCode)}`;
+    } else if (filter?.name) {
+      url += `&specificContribution=${encodeURIComponent(filter.name)}`;
     }
 
     if (schoolId) {
@@ -76,7 +120,7 @@ export class SchoolNeedService {
       ...createPayload
     } = payload as SchoolNeed & Record<string, unknown>;
 
-    return this.httpService.post(API_ENDPOINT.schoolNeed, createPayload).pipe(
+    return this.httpService.post(API_ENDPOINT.schoolNeed, this.withContributionCodes(createPayload)).pipe(
       catchError(this.httpService.handleError)
     );
   }
@@ -104,7 +148,7 @@ export class SchoolNeedService {
       ...updatePayload
     } = payload as SchoolNeed & Record<string, unknown>;
 
-    return this.httpService.put(`${API_ENDPOINT.schoolNeed}/${id}`, updatePayload).pipe(
+    return this.httpService.put(`${API_ENDPOINT.schoolNeed}/${id}`, this.withContributionCodes(updatePayload)).pipe(
       catchError(this.httpService.handleError)
     );
   }

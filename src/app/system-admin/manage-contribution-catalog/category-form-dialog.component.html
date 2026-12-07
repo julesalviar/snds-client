@@ -10,6 +10,11 @@
       <mat-error *ngIf="nameControl?.hasError('duplicateName')">A category with this name already exists</mat-error>
     </mat-form-field>
 
+    <p *ngIf="isRenaming" class="rename-note" role="note">
+      Renaming updates the category name shown on all existing school needs under it.
+      They stay linked to this category, so counts, links and its items are not affected.
+    </p>
+
     <mat-form-field appearance="outline" class="full-width">
       <mat-label>Code (optional)</mat-label>
       <input matInput formControlName="code" placeholder="Auto-generated from name if blank" />

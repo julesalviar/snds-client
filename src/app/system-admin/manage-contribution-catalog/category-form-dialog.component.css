@@ -26,3 +26,14 @@ mat-dialog-actions {
   box-sizing: border-box;
 }
 
+
+.rename-note {
+  margin: -4px 0 0;
+  padding: 8px 12px;
+  font-size: 13px;
+  line-height: 1.4;
+  color: rgba(0, 0, 0, 0.75);
+  background: #fff8e1;
+  border-left: 3px solid #f9a825;
+  border-radius: 4px;
+}
