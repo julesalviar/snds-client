@@ -56,6 +56,9 @@ export interface AipStatusStatsResponse {
 
 /** Row from `GET /widgets/school-need-contribution-counts`. */
 export interface SchoolNeedContributionCountRowDto {
+  contributionCategoryCode?: string | null;
+  contributionItemCode?: string | null;
+  /** Current catalog item name (or legacy name for needs without codes). */
   specificContribution: string;
   count: number;
 }

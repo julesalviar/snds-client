@@ -29,8 +29,14 @@ export interface SchoolNeed {
   _id?: string;
   code?: string;
   description?: string;
+  /** Item name (display label; may be renamed). */
   specificContribution: string;
+  /** Category name (display label; may be renamed). */
   contributionType: string,
+  /** Stable catalog category code (identity). */
+  contributionCategoryCode?: string | null;
+  /** Stable catalog item code (identity). */
+  contributionItemCode?: string | null;
   quantity: number;
   amount?: number;
   estimatedCost: number;

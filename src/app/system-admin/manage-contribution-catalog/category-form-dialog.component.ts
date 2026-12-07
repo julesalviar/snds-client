@@ -62,6 +62,13 @@ export class CategoryFormDialogComponent {
     });
   }
 
+  /** True in edit mode when the (uppercased) name differs from the saved one. */
+  get isRenaming(): boolean {
+    if (!this.isEdit || !this.data.category) return false;
+    const current = String(this.nameControl?.value ?? '').trim().toUpperCase();
+    return current !== '' && current !== this.data.category.name.trim().toUpperCase();
+  }
+
   get nameControl() {
     return this.form.get('name');
   }
