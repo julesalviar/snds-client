@@ -58,6 +58,8 @@ export interface AipStatusStatsResponse {
 export interface SchoolNeedContributionCountRowDto {
   contributionCategoryCode?: string | null;
   contributionItemCode?: string | null;
+  /** Category name (current catalog name, or saved name for needs without codes). */
+  contributionType?: string | null;
   /** Current catalog item name (or legacy name for needs without codes). */
   specificContribution: string;
   count: number;

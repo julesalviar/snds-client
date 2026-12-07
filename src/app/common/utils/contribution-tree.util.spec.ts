@@ -127,6 +127,21 @@ describe('contribution-tree.util', () => {
       expect(result[1].children?.[0].count).toBeUndefined();
     });
 
+    it('counts legacy rows once, in their own category', () => {
+      const tree = [
+        { code: 'APPLIANCES', name: 'APPLIANCES', children: [{ code: 'SPRINKLER', name: 'Sprinkler' }] },
+        { code: 'APPLIANCES_2', name: 'APPLIANCES(2)', children: [{ code: 'SPRINKLER', name: 'Sprinkler' }] },
+      ];
+      const result = mapCountsToContributionTree(tree, [
+        { contributionType: 'appliances(2)', specificContribution: 'sprinkler', count: 5 },
+        // Ambiguous without a category: not added to both leaves.
+        { specificContribution: 'Sprinkler', count: 7 },
+      ]);
+
+      expect(result[0].children?.[0].count).toBeUndefined();
+      expect(result[1].children?.[0].count).toBe(5);
+    });
+
     it('carries codes into flattened search options', () => {
       const flat = flattenContributionTree([
         { code: 'FURNITURE', name: 'FURNITURE', children: [{ code: 'CHAIRS', name: 'Chairs' }] },

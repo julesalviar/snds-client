@@ -32,6 +32,8 @@ export interface ContributionSelection {
 export interface ContributionCountRow {
   contributionCategoryCode?: string | null;
   contributionItemCode?: string | null;
+  /** Category name (lets rows without codes match the right category). */
+  contributionType?: string | null;
   specificContribution: string;
   count: number;
 }
@@ -91,7 +93,9 @@ function codeKey(categoryCode?: string | null, itemCode?: string | null): string
 /**
  * Map unmet-need counts onto leaf nodes.
  * Rows with codes match by (category code, item code), so renamed items keep their
- * counts; rows without codes (needs not yet backfilled) match by normalized name.
+ * counts. Rows without codes (needs not yet backfilled) match by normalized category
+ * and item name, using the same rules as `findContribution`: a row is counted on one
+ * leaf at most, never on every category that has an item with that name.
  * Preserves each node's expanded state (home tree stays collapsed by default).
  */
 export function mapCountsToContributionTree(
@@ -100,6 +104,8 @@ export function mapCountsToContributionTree(
 ): ContributionTreeNode[] {
   const countByCode = new Map<string, number>();
   const countByName = new Map<string, number>();
+  const nameKey = (categoryName: string, itemName: string) =>
+    `${normalizeContributionKey(categoryName)}::${normalizeContributionKey(itemName)}`;
   const add = (map: Map<string, number>, key: string, count: number) =>
     map.set(key, (map.get(key) ?? 0) + (count > 0 ? count : 0));
 
@@ -108,15 +114,18 @@ export function mapCountsToContributionTree(
       add(countByCode, codeKey(row.contributionCategoryCode, row.contributionItemCode), row.count);
       continue;
     }
-    const key = normalizeContributionKey(row.specificContribution);
-    if (key) add(countByName, key, row.count);
+    const match = findContribution(tree, {
+      categoryName: row.contributionType,
+      itemName: row.specificContribution,
+    });
+    if (match) add(countByName, nameKey(match.categoryName, match.itemName), row.count);
   }
 
   return tree.map((node) => {
     const children = node.children?.map((child) => {
       const trimmedName = (child.name ?? '').trim().replace(/\s+/g, ' ');
       const byCode = child.code ? countByCode.get(codeKey(node.code, child.code)) : undefined;
-      const byName = countByName.get(normalizeContributionKey(trimmedName));
+      const byName = countByName.get(nameKey(node.name, trimmedName));
       const count =
         byCode != null || byName != null ? (byCode ?? 0) + (byName ?? 0) : undefined;
       return {
