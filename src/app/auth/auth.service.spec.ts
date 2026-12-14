@@ -106,12 +106,18 @@ describe('AuthService', () => {
       of({ authenticated: true, access_token: secondToken }),
     );
 
-    service.refreshSession().subscribe(() => {
-      service.refreshSession({ force: true }).subscribe((ok) => {
-        expect(ok).toBe(true);
-        expect(httpService.post).toHaveBeenCalledTimes(2);
-        done();
-      });
+    service.refreshSession().subscribe({
+      complete: () => {
+        // Start the forced refresh after the first one has fully settled; calling it
+        // from inside the first subscription would join the still in-flight request.
+        setTimeout(() => {
+          service.refreshSession({ force: true }).subscribe((ok) => {
+            expect(ok).toBe(true);
+            expect(httpService.post).toHaveBeenCalledTimes(2);
+            done();
+          });
+        });
+      },
     });
   });
 

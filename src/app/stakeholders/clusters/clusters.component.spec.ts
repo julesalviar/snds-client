@@ -1,6 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { ClustersComponent } from './clusters.component';
+import { provideTestDefaults } from '../../../testing/test-providers';
 
 describe('ClustersComponent', () => {
   let component: ClustersComponent;
@@ -8,7 +9,8 @@ describe('ClustersComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [ClustersComponent]
+      imports: [ClustersComponent],
+      providers: [provideTestDefaults()]
     })
     .compileComponents();
 

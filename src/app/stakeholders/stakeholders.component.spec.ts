@@ -3,6 +3,7 @@ import { MatSnackBar } from '@angular/material/snack-bar';
 import { provideRouter } from '@angular/router';
 
 import { StakeholdersComponent } from './stakeholders.component';
+import { provideTestDefaults } from '../../testing/test-providers';
 
 describe('StakeholdersComponent', () => {
   let component: StakeholdersComponent;
@@ -12,6 +13,7 @@ describe('StakeholdersComponent', () => {
     await TestBed.configureTestingModule({
       imports: [StakeholdersComponent],
       providers: [
+        provideTestDefaults(),
         provideRouter([]),
         { provide: MatSnackBar, useValue: { open: jasmine.createSpy('open') } },
       ],

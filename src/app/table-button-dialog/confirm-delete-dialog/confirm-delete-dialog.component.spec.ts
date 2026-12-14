@@ -1,6 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { ConfirmDeleteDialogComponent } from './confirm-delete-dialog.component';
+import { provideTestDefaults } from '../../../testing/test-providers';
 
 describe('ConfirmDeleteDialogComponent', () => {
   let component: ConfirmDeleteDialogComponent;
@@ -8,7 +9,8 @@ describe('ConfirmDeleteDialogComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [ConfirmDeleteDialogComponent]
+      imports: [ConfirmDeleteDialogComponent],
+      providers: [provideTestDefaults()]
     })
     .compileComponents();
 

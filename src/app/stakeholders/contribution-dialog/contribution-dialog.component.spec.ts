@@ -1,6 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { ContributionDialogComponent } from './contribution-dialog.component';
+import { provideTestDefaults } from '../../../testing/test-providers';
 
 describe('ContributionDialogComponent', () => {
   let component: ContributionDialogComponent;
@@ -8,7 +9,15 @@ describe('ContributionDialogComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [ContributionDialogComponent]
+      imports: [ContributionDialogComponent],
+      providers: [
+        provideTestDefaults({
+          dialogData: {
+            stakeholder: { name: 'Acme Foundation', sector: 'Private' },
+            contributions: [],
+          },
+        }),
+      ]
     })
     .compileComponents();
 

@@ -1,6 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { AccomplishmentSummaryComponent } from './accomplishment-summary.component';
+import { provideTestDefaults } from '../../../../testing/test-providers';
 
 describe('AccomplishmentSummaryComponent', () => {
   let component: AccomplishmentSummaryComponent;
@@ -8,7 +9,8 @@ describe('AccomplishmentSummaryComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [AccomplishmentSummaryComponent]
+      imports: [AccomplishmentSummaryComponent],
+      providers: [provideTestDefaults()]
     })
     .compileComponents();
 
