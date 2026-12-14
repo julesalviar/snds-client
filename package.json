@@ -13,7 +13,12 @@
     "build": "ng build",
     "build:prod": "ng build --configuration=production",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "test:ci": "ng test --watch=false --browsers=ChromeHeadless",
+    "test:coverage": "ng test --watch=false --browsers=ChromeHeadless --code-coverage",
+    "e2e": "playwright test",
+    "e2e:ui": "playwright test --ui",
+    "e2e:report": "playwright show-report"
   },
   "private": true,
   "dependencies": {
@@ -41,6 +46,7 @@
     "@angular/cli": "^19.2.22",
     "@angular/compiler-cli": "^19.2.19",
     "@angular/platform-browser-dynamic": "^19.2.19",
+    "@playwright/test": "^1.66.0",
     "@types/jasmine": "~5.1.0",
     "@types/node": "^18.19.130",
     "jasmine-core": "~5.1.0",
