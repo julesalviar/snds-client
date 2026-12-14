@@ -61,7 +61,16 @@ export const authInterceptor: HttpInterceptorFn = (req, next) => {
             context: new HttpContext().set(AUTH_RETRY_CONTEXT, true),
             setHeaders: headers,
           });
-          return next(retryReq);
+          return next(retryReq).pipe(
+            catchError((retryError: HttpErrorResponse) => {
+              // The retry goes to the next handler, so this interceptor's outer
+              // catchError never sees it: a second 401 means the session is gone.
+              if (retryError.status === 401) {
+                handleSessionExpired(authService, router);
+              }
+              return throwError(() => retryError);
+            }),
+          );
         }),
       );
     }),

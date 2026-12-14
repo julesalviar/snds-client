@@ -18,9 +18,10 @@ const ALLOWED_IFRAME_HOSTS = [
 export class SafeUrlPipe implements PipeTransform {
   constructor(private sanitizer: DomSanitizer) {}
 
-  transform(url: string): SafeResourceUrl | string {
+  transform(url: string): SafeResourceUrl {
     if (!url || !this.isAllowedUrl(url)) {
-      return 'about:blank';
+      // Must still be a SafeResourceUrl: a plain string in an iframe [src] throws NG0904.
+      return this.sanitizer.bypassSecurityTrustResourceUrl('about:blank');
     }
     return this.sanitizer.bypassSecurityTrustResourceUrl(url);
   }
