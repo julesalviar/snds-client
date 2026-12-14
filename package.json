@@ -20,6 +20,7 @@
     "e2e:ui": "playwright test --ui",
     "e2e:report": "playwright show-report",
     "e2e:full": "playwright test --config playwright.full.config.ts",
+    "e2e:report:full": "playwright show-report playwright-report-full --host 127.0.0.1 --port 9324",
     "e2e:preflight": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON e2e/full/preflight-cli.ts",
     "e2e:db": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON e2e/full/db-cli.ts",
     "e2e:setup": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON e2e/full/setup-cli.ts"

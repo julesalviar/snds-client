@@ -92,6 +92,7 @@ Roles are in `src/app/registration/user-type.enum.ts` (`UserType`, `USER_TYPE_LA
 - Deployment is static hosting with an SPA fallback (`src/_redirects`: `/* /index.html 200`).
 
 ## Test coverage rules
+Step-by-step procedures for running the suites, what each script does, troubleshooting and recovery are in [`docs/TESTING.md`](docs/TESTING.md).
 - **Every change ships with tests.** New or changed logic in `common/utils/`, `common/services/`, `auth/` and interceptors must have specs covering the happy path, edge cases (empty/null input, invalid school year, missing fields) and error paths (HTTP 4xx/5xx).
 - New components need more than the generated `should create` test. Cover the behaviour: role-based branching on the active role, form validation, payload sent to the service, and snackbar/error handling. For multi-step admin screens, add a `*.flow.spec.ts` (see `manage-contribution-catalog.flow.spec.ts`).
 - When you touch a component whose spec has only `should create`, add tests for the behaviour you changed.
