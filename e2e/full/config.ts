@@ -15,12 +15,19 @@ export const E2E_TENANT = 'e2e';
 /** The only databases allowed on the e2e server (Mongo's own plus ours). */
 export const ALLOWED_DATABASES = ['admin', 'config', 'local', SHARED_DB, E2E_DB];
 
-/** Backend instance the suite starts from snds-service source (see backend.ts). */
-export const E2E_API_PORT = Number(process.env['E2E_API_PORT'] ?? 3001);
+/**
+ * Backend instance the suite starts from snds-service source (see backend.ts).
+ * Fixed, not overridable: the app reads it at build time from
+ * src/environments/environment.e2e.ts and src/index.e2e.html (CSP), and
+ * e2e/preflight-utils.spec.ts fails if those drift from this value.
+ */
+export const E2E_API_PORT = 3001;
 export const E2E_API_URL = `http://localhost:${E2E_API_PORT}`;
 
 /** Where the app is served for the suite; the frontend maps e2e.local to tenant `e2e`. */
-export const E2E_APP_ORIGIN = 'http://e2e.local:4300';
+export const E2E_APP_HOST = 'e2e.local';
+export const E2E_APP_PORT = 4300;
+export const E2E_APP_ORIGIN = `http://${E2E_APP_HOST}:${E2E_APP_PORT}`;
 
 /** Source of the seed: the developer's local dev Mongo holding snds_dev and snds. */
 export const TENANT_SOURCE_DB = 'snds_dev';

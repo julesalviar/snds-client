@@ -12,7 +12,7 @@
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, rmSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { ALLOWED_DATABASES, E2E_DB, E2E_MONGO_CONTAINER, SHARED_DB, TENANT_SOURCE_DB } from './config.ts';
+import { ALLOWED_DATABASES, E2E_APP_ORIGIN, E2E_DB, E2E_MONGO_CONTAINER, E2E_TENANT, SHARED_DB, TENANT_SOURCE_DB } from './config.ts';
 
 /** Shared password of every seeded user. Test data only, local databases only. */
 export const TEST_PASSWORD = 'E2eTest!2026';
@@ -60,12 +60,16 @@ function docker(args: string[], input?: string): string {
   }).trim();
 }
 
-/** Copy the Mongo scripts plus a config file into a container and run one script. */
+/**
+ * Copy the Mongo scripts plus a config file into a container and run one script.
+ * The script finds its config through the SNDS_E2E_CONFIG environment variable.
+ */
 function runScript(container: string, script: string, configName: string, config: object): string {
+  const configPath = `${TOOLS_DIR}/${configName}`;
   docker(['exec', container, 'sh', '-c', `rm -rf ${TOOLS_DIR} && mkdir -p ${TOOLS_DIR}`]);
   docker(['cp', `${scriptsDir()}/.`, `${container}:${TOOLS_DIR}`]);
-  docker(['exec', '-i', container, 'sh', '-c', `cat > ${TOOLS_DIR}/${configName}`], JSON.stringify(config));
-  const out = docker(['exec', container, 'mongosh', '--quiet', '--file', `${TOOLS_DIR}/${script}`]);
+  docker(['exec', '-i', container, 'sh', '-c', `cat > ${configPath}`], JSON.stringify(config));
+  const out = docker(['exec', '-e', `SNDS_E2E_CONFIG=${configPath}`, container, 'mongosh', '--quiet', '--file', `${TOOLS_DIR}/${script}`]);
   return out.split('\n').filter((l) => l.trim() && l.trim() !== 'null').pop() ?? '';
 }
 
@@ -136,6 +140,8 @@ export function generateSeed(sourceContainer: string): SeedManifest {
     sharedSourceDb: SHARED_DB,
     password: TEST_PASSWORD,
     passwordHash: TEST_PASSWORD_HASH,
+    e2eTenant: E2E_TENANT,
+    e2eAppOrigin: E2E_APP_ORIGIN,
   });
   rmSync(seedDir(), { recursive: true, force: true });
   mkdirSync(seedDir(), { recursive: true });

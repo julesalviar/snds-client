@@ -1,11 +1,12 @@
 // Resets the e2e Mongo server from the committed seed. Runs inside the e2e container:
 //   mongosh --quiet --file load.mongosh.js
-// Reads /tmp/snds-e2e-tools/load-config.json: { seedDir, sharedDb, tenantDb, allowedDatabases }.
+// Reads the JSON file named by SNDS_E2E_CONFIG: { seedDir, sharedDb, tenantDb, allowedDatabases }.
 //
 // Safety: refuses to run if the server holds any database outside allowedDatabases,
 // e.g. snds_dev. That means this is not the dedicated e2e server.
 const fs = require('fs');
-const cfg = JSON.parse(fs.readFileSync('/tmp/snds-e2e-tools/load-config.json', 'utf8'));
+if (!process.env.SNDS_E2E_CONFIG) throw new Error('SNDS_E2E_CONFIG is not set: run this through e2e/full/db.ts.');
+const cfg = JSON.parse(fs.readFileSync(process.env.SNDS_E2E_CONFIG, 'utf8'));
 
 const present = db.adminCommand({ listDatabases: 1, nameOnly: true }).databases.map((d) => d.name);
 const unexpected = present.filter((n) => !cfg.allowedDatabases.includes(n));

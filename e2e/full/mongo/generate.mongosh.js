@@ -1,9 +1,10 @@
 // Generates the committed e2e seed from snds_dev (tenant data) and snds (shared data).
 // Runs inside the Mongo container: mongosh --quiet --file generate.mongosh.js
-// Reads /tmp/snds-e2e-tools/generate-config.json. Only READS the source databases.
+// Reads the JSON file named by SNDS_E2E_CONFIG. Only READS the source databases.
 const fs = require('fs');
+if (!process.env.SNDS_E2E_CONFIG) throw new Error('SNDS_E2E_CONFIG is not set: run this through e2e/full/db.ts.');
+const cfg = JSON.parse(fs.readFileSync(process.env.SNDS_E2E_CONFIG, 'utf8'));
 const crypto = require('crypto');
-const cfg = JSON.parse(fs.readFileSync('/tmp/snds-e2e-tools/generate-config.json', 'utf8'));
 const OUT = cfg.outDir;
 const TENANT_SRC = cfg.tenantSourceDb; // snds_dev
 const SHARED_SRC = cfg.sharedSourceDb; // snds
@@ -213,12 +214,12 @@ const s = db.getSiblingDB(SHARED_SRC);
 for (const c of s.getCollectionNames().sort()) {
   let docs = DROP_DOCS.has(c) ? [] : s.getCollection(c).find().sort({ _id: 1 }).toArray();
   if (c === 'tenants') {
-    // The e2e server only hosts tenant `e2e`; other tenants are left out.
+    // The e2e server only hosts the e2e tenant; other tenants are left out.
     const dev = docs.find((x) => x.tenantCode === 'dev') || {};
     docs = [];
     docs.push({
-      _id: ObjectId('e2e0000000000000000000ff'), tenantName: 'E2E Testing', tenantCode: 'e2e',
-      active: true, production: false, url: 'http://e2e.local:4300', region: 'E2E TESTING',
+      _id: ObjectId('e2e0000000000000000000ff'), tenantName: 'E2E Testing', tenantCode: cfg.e2eTenant,
+      active: true, production: false, url: cfg.e2eAppOrigin, region: 'E2E TESTING',
       calendarType: dev.calendarType || 'schoolYear',
       createdAt: new Date('2026-01-01T00:00:00Z'), updatedAt: new Date('2026-01-01T00:00:00Z'), __v: 0,
     });

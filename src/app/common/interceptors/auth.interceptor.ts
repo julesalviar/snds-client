@@ -1,11 +1,13 @@
 import {
-  HttpInterceptorFn,
-  HttpErrorResponse,
   HttpContext,
+  HttpErrorResponse,
+  HttpEvent,
+  HttpInterceptorFn,
+  HttpRequest,
 } from '@angular/common/http';
 import { inject } from '@angular/core';
 import { Router } from '@angular/router';
-import { catchError, switchMap, throwError } from 'rxjs';
+import { catchError, Observable, switchMap, throwError } from 'rxjs';
 import { AuthService } from '../../auth/auth.service';
 import { signInSessionExpiredQueryParams } from '../../auth/sign-in-session.util';
 import { AUTH_RETRY_CONTEXT } from '../../auth/auth-retry.context';
@@ -33,46 +35,46 @@ export const authInterceptor: HttpInterceptorFn = (req, next) => {
   const authService = inject(AuthService);
   const router = inject(Router);
 
-  return next(req).pipe(
-    catchError((error: HttpErrorResponse) => {
-      if (error.status !== 401 || isAuthBootstrapRequest(req.url)) {
-        return throwError(() => error);
-      }
+  // The original request and its single retry go through the same error handling.
+  const send = (request: HttpRequest<unknown>): Observable<HttpEvent<unknown>> =>
+    next(request).pipe(catchError((error: HttpErrorResponse) => handleError(request, error)));
 
-      if (req.context.get(AUTH_RETRY_CONTEXT)) {
-        handleSessionExpired(authService, router);
-        return throwError(() => error);
-      }
+  const handleError = (
+    request: HttpRequest<unknown>,
+    error: HttpErrorResponse,
+  ): Observable<HttpEvent<unknown>> => {
+    if (error.status !== 401 || isAuthBootstrapRequest(request.url)) {
+      return throwError(() => error);
+    }
 
-      return authService.refreshSession({ force: true }).pipe(
-        switchMap((refreshed) => {
-          if (!refreshed) {
-            handleSessionExpired(authService, router);
-            return throwError(() => error);
-          }
+    // The retry already carried a fresh token: a second 401 means the session is gone.
+    if (request.context.get(AUTH_RETRY_CONTEXT)) {
+      handleSessionExpired(authService, router);
+      return throwError(() => error);
+    }
 
-          const token = TokenHolder.getToken();
-          const headers: Record<string, string> = {};
-          if (token) {
-            headers['Authorization'] = `Bearer ${token}`;
-          }
+    return authService.refreshSession({ force: true }).pipe(
+      switchMap((refreshed) => {
+        if (!refreshed) {
+          handleSessionExpired(authService, router);
+          return throwError(() => error);
+        }
 
-          const retryReq = req.clone({
+        const token = TokenHolder.getToken();
+        const headers: Record<string, string> = {};
+        if (token) {
+          headers['Authorization'] = `Bearer ${token}`;
+        }
+
+        return send(
+          request.clone({
             context: new HttpContext().set(AUTH_RETRY_CONTEXT, true),
             setHeaders: headers,
-          });
-          return next(retryReq).pipe(
-            catchError((retryError: HttpErrorResponse) => {
-              // The retry goes to the next handler, so this interceptor's outer
-              // catchError never sees it: a second 401 means the session is gone.
-              if (retryError.status === 401) {
-                handleSessionExpired(authService, router);
-              }
-              return throwError(() => retryError);
-            }),
-          );
-        }),
-      );
-    }),
-  );
+          }),
+        );
+      }),
+    );
+  };
+
+  return send(req);
 };

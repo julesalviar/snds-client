@@ -42,6 +42,11 @@ export function e2eBackendEnv(): Record<string, string> {
   };
 }
 
+/** True once the process has ended, by exit code or by signal (a signal leaves exitCode null). */
+export function hasExited(child: Pick<ChildProcess, 'exitCode' | 'signalCode'>): boolean {
+  return child.exitCode !== null || child.signalCode !== null;
+}
+
 function tail(file: string, lines = 30): string {
   try {
     return readFileSync(file, 'utf8').split('\n').slice(-lines).join('\n');
@@ -53,8 +58,8 @@ function tail(file: string, lines = 30): string {
 async function waitForReady(child: ChildProcess, logFile: string, timeoutMs: number): Promise<void> {
   const deadline = Date.now() + timeoutMs;
   while (Date.now() < deadline) {
-    if (child.exitCode !== null) {
-      throw new Error(`e2e backend exited with code ${child.exitCode}.\n${tail(logFile)}`);
+    if (hasExited(child)) {
+      throw new Error(`e2e backend ended (${child.signalCode ? `signal ${child.signalCode}` : `exit code ${child.exitCode}`}).\n${tail(logFile)}`);
     }
     try {
       const res = await fetch(`${E2E_API_URL}/reference-data`, { signal: AbortSignal.timeout(2_000) });
@@ -89,13 +94,13 @@ export async function startE2eBackend(timeoutMs = 180_000): Promise<RunningBacke
 
   const stop = async () => {
     stopping = true;
-    if (child.exitCode !== null) return;
+    if (hasExited(child)) return;
     child.kill('SIGTERM');
-    const exited = await Promise.race([
+    const stoppedInTime = await Promise.race([
       new Promise<boolean>((r) => child.once('exit', () => r(true))),
       new Promise<boolean>((r) => setTimeout(() => r(false), 10_000)),
     ]);
-    if (!exited) child.kill('SIGKILL');
+    if (!stoppedInTime) child.kill('SIGKILL');
   };
 
   try {

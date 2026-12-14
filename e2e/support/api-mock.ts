@@ -1,7 +1,8 @@
 import { Page, Route } from '@playwright/test';
+import { environment } from '../../src/environments/environment';
 
-/** Base URL of the API in the development environment (src/environments/environment.ts). */
-export const API_URL = 'http://localhost:3000';
+/** Base URL of the API the dev build calls (the mocked suite serves the dev build). */
+export const API_URL = environment.API_URL;
 
 export type Role =
   | 'divisionAdmin'

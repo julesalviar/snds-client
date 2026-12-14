@@ -1,4 +1,5 @@
 import { defineConfig, devices } from '@playwright/test';
+import { E2E_APP_HOST, E2E_APP_ORIGIN, E2E_APP_PORT } from './e2e/full/config';
 
 /**
  * Full-stack e2e suite: real app, real snds-service, real MongoDB, fully separate
@@ -25,7 +26,7 @@ export default defineConfig({
   retries: 0,
   reporter: [['list'], ['html', { open: 'never', outputFolder: 'playwright-report-full' }]],
   use: {
-    baseURL: 'http://e2e.local:4300',
+    baseURL: E2E_APP_ORIGIN,
     trace: 'retain-on-failure',
     screenshot: 'only-on-failure',
   },
@@ -35,15 +36,15 @@ export default defineConfig({
       use: {
         ...devices['Desktop Chrome'],
         channel: 'chrome',
-        launchOptions: { args: ['--host-resolver-rules=MAP e2e.local 127.0.0.1'] },
+        launchOptions: { args: [`--host-resolver-rules=MAP ${E2E_APP_HOST} 127.0.0.1`] },
       },
     },
   ],
   webServer: {
     // Own port, so it never reuses a normal `npm start` on 4200.
     // Bind IPv4 explicitly: Chrome maps e2e.local to 127.0.0.1, while "localhost" may be ::1 only.
-    command: 'npx ng serve --configuration e2e --host 127.0.0.1 --port 4300 --disable-host-check',
-    url: 'http://127.0.0.1:4300',
+    command: `npx ng serve --configuration e2e --host 127.0.0.1 --port ${E2E_APP_PORT} --disable-host-check`,
+    url: `http://127.0.0.1:${E2E_APP_PORT}`,
     reuseExistingServer: !process.env['CI'],
     timeout: 180_000,
   },

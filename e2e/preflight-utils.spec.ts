@@ -1,5 +1,8 @@
 import { readFileSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
+import { environment } from '../src/environments/environment';
+import { environment as e2eEnvironment } from '../src/environments/environment.e2e';
+import { E2E_API_URL } from './full/config';
 import { unexpectedDatabases } from './full/db';
 import { outboundLocalPorts, parseDockerPs, servesMongoOnPort } from './full/preflight';
 
@@ -56,6 +59,11 @@ test.describe('preflight helpers', () => {
 test('e2e index.html matches index.html except the CSP API origin', () => {
   const prod = readFileSync('src/index.html', 'utf8');
   const e2e = readFileSync('src/index.e2e.html', 'utf8');
-  expect(prod).toContain('connect-src \'self\' http://localhost:3000 ');
-  expect(e2e).toBe(prod.replace('http://localhost:3000', 'http://localhost:3001'));
+  expect(prod).toContain(`connect-src 'self' ${environment.API_URL} `);
+  expect(e2e).toBe(prod.replace(environment.API_URL, E2E_API_URL));
+});
+
+// The e2e build reads the API URL at build time, so it must match the backend port the suite uses.
+test('environment.e2e.ts points at the e2e backend', () => {
+  expect(e2eEnvironment.API_URL).toBe(E2E_API_URL);
 });

@@ -163,7 +163,11 @@ npm run e2e:report       # open the last HTML report
 
 **Files:**
 - `e2e/auth-guard.spec.ts`: guest redirect, wrong role, unverified email, system admin access.
-- `e2e/preflight-utils.spec.ts`: pure checks of the full-stack safety helpers, plus a check that `src/index.e2e.html` stays in sync with `src/index.html`. It needs no browser, Docker or backend.
+- `e2e/preflight-utils.spec.ts`: pure checks of the full-stack safety helpers, plus checks that `src/index.e2e.html` and `environment.e2e.ts` stay in sync with `src/index.html` and `e2e/full/config.ts`.
+- `e2e/full-stack-setup.spec.ts`: the order and clean-up guarantees of the full-stack setup (preflight fail ⇒ nothing runs; any later failure ⇒ backend stopped; teardown always stops the backend), with every step faked.
+- `e2e/seed-audit.spec.ts`: the personal-data guard for `e2e/seed/`: no non-test emails, real phone numbers, tokens or non-test passwords. Reports counts only, never values.
+
+The last three need no browser, Docker or backend.
 
 ---
 
@@ -400,7 +404,8 @@ Rules:
 ### 10.2 Keep in sync
 
 - **`src/index.html` ↔ `src/index.e2e.html`:** any edit to `index.html` (CSP, scripts, meta tags) must be copied to `index.e2e.html`. The two may differ **only** in `localhost:3000` → `localhost:3001`. `e2e/preflight-utils.spec.ts` fails if they drift.
-- **API port:** 3001 is hard-coded in `environment.e2e.ts` and `index.e2e.html`. If you change `E2E_API_PORT`, update both files too.
+- **API port:** 3001 is fixed (`E2E_API_PORT` in `e2e/full/config.ts`, not overridable) because the app reads it at build time from `environment.e2e.ts` and `index.e2e.html`. `e2e/preflight-utils.spec.ts` fails if either file drifts from `config.ts`.
+- **Other e2e values** (app host/port/origin, tenant code, database names) live only in `e2e/full/config.ts`; `playwright.full.config.ts`, the specs and the seed generator import or receive them from there.
 - **New tenant code paths:** the e2e tenant is `Tenant.E2E` (`e2e.local`). Where code branches per tenant (e.g. `plan-classification-display.service.ts`), decide whether `E2E` should behave like `DEV`.
 
 ### 10.3 Regenerating the seed (rare)
@@ -413,7 +418,7 @@ Do this only when the backend schema changes, or the tests need data that isn't 
    npm run e2e:db -- generate --container <your dev mongo container name>
    ```
    It refuses to use `snds-e2e-mongo` as the source.
-3. **Audit for personal data before committing.** No real names, emails, phone numbers or tokens may appear in `e2e/seed/`. Use checks that print **counts only**, never values:
+3. **Audit for personal data before committing.** No real names, emails, phone numbers or tokens may appear in `e2e/seed/`. `e2e/seed-audit.spec.ts` checks emails, phone numbers, tokens and passwords automatically (`npx playwright test e2e/seed-audit.spec.ts`); it can't recognise real **names**, so also review the diff for those. For manual checks, print **counts only**, never values:
    ```bash
    cd e2e/seed
    grep -rhoE '[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}' . | grep -viE '@(e2e|example)\.test$' | wc -l   # expect 0
