@@ -1,0 +1,21 @@
+# Dedicated MongoDB server for the SNDS full-stack e2e suite (port 27018). It holds only
+# the shared `snds` and tenant `snds_e2e` databases, never development data.
+#   docker compose -f e2e/docker-compose.yml up -d --wait
+name: snds-e2e
+services:
+  mongo:
+    image: mongo:7.0
+    container_name: snds-e2e-mongo
+    ports:
+      - '127.0.0.1:${E2E_MONGO_PORT:-27018}:27017'
+    volumes:
+      - snds_e2e_mongo_data:/data/db
+    healthcheck:
+      test: ['CMD', 'mongosh', '--quiet', '--eval', 'db.adminCommand({ ping: 1 }).ok']
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+
+volumes:
+  snds_e2e_mongo_data:

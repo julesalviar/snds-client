@@ -1,0 +1,155 @@
+[
+ {
+  "_id": {
+   "$oid": "6a50d8d66f11f29a15178492"
+  },
+  "requestorId": {
+   "$oid": "6821b29f29248c3aeab05415"
+  },
+  "type": "CHANGE_EMAIL",
+  "status": "cancelled",
+  "snapshot": {
+   "before": {
+    "email": "divisionadmin.001@e2e.test",
+    "userName": "divisionadmin.001"
+   },
+   "after": {
+    "email": "changed.94d10c37@e2e.test",
+    "userName": "changed.94d10c37"
+   }
+  },
+  "createdAt": {
+   "$date": "2026-07-10T11:34:46.253Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-10T11:35:02.086Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a50d9846f11f29a15178548"
+  },
+  "requestorId": {
+   "$oid": "6821b29f29248c3aeab05415"
+  },
+  "type": "CHANGE_EMAIL",
+  "status": "declined",
+  "snapshot": {
+   "before": {
+    "email": "divisionadmin.001@e2e.test",
+    "userName": "divisionadmin.001"
+   },
+   "after": {
+    "email": "changed.94d10c37@e2e.test",
+    "userName": "changed.94d10c37"
+   }
+  },
+  "createdAt": {
+   "$date": "2026-07-10T11:37:40.946Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-10T11:51:01.339Z"
+  },
+  "__v": 0,
+  "reviewedAt": {
+   "$date": "2026-07-10T11:51:01.337Z"
+  },
+  "reviewedById": {
+   "$oid": "6821b29f29248c3aeab05415"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "6a50dcb96f11f29a15178d32"
+  },
+  "requestorId": {
+   "$oid": "6821b29f29248c3aeab05415"
+  },
+  "type": "CHANGE_EMAIL",
+  "status": "approved",
+  "snapshot": {
+   "before": {
+    "email": "divisionadmin.001@e2e.test",
+    "userName": "divisionadmin.001"
+   },
+   "after": {
+    "email": "changed.b12da0ae@e2e.test",
+    "userName": "changed.b12da0ae"
+   }
+  },
+  "createdAt": {
+   "$date": "2026-07-10T11:51:21.715Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-10T11:51:33.760Z"
+  },
+  "__v": 0,
+  "reviewedAt": {
+   "$date": "2026-07-10T11:51:33.760Z"
+  },
+  "reviewedById": {
+   "$oid": "6821b29f29248c3aeab05415"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "6a50dd1d6f11f29a15178f63"
+  },
+  "requestorId": {
+   "$oid": "6821b29f29248c3aeab05415"
+  },
+  "type": "CHANGE_EMAIL",
+  "status": "approved",
+  "snapshot": {
+   "before": {
+    "email": "changed.b12da0ae@e2e.test",
+    "userName": "changed.b12da0ae"
+   },
+   "after": {
+    "email": "divisionadmin.001@e2e.test",
+    "userName": "divisionadmin.001"
+   }
+  },
+  "createdAt": {
+   "$date": "2026-07-10T11:53:01.761Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-10T12:02:48.656Z"
+  },
+  "__v": 0,
+  "reviewedAt": {
+   "$date": "2026-07-10T12:02:48.651Z"
+  },
+  "reviewedById": {
+   "$oid": "6821b29f29248c3aeab05415"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "6a5131b619bd6834b492ab6d"
+  },
+  "requestorId": {
+   "$oid": "6821b29f29248c3aeab05415"
+  },
+  "type": "CHANGE_EMAIL",
+  "status": "pending",
+  "snapshot": {
+   "before": {
+    "email": "divisionadmin.001@e2e.test",
+    "userName": "divisionadmin.001"
+   },
+   "after": {
+    "email": "changed.4e4cbd4f@e2e.test",
+    "userName": "changed.4e4cbd4f"
+   }
+  },
+  "createdAt": {
+   "$date": "2026-07-10T17:53:58.880Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-10T17:53:58.880Z"
+  },
+  "__v": 0
+ }
+]

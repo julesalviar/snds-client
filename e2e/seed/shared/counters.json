@@ -1,0 +1,67 @@
+[
+ {
+  "_id": "PORTAL:VISITOR_COUNT",
+  "__v": 0,
+  "sequenceValue": 901
+ },
+ {
+  "_id": "SCHOOL_NEED_CODE",
+  "__v": 0,
+  "sequenceValue": 5178
+ },
+ {
+  "_id": "SHS_IMMERSION_CODE",
+  "__v": 0,
+  "sequenceValue": 7
+ },
+ {
+  "_id": "activity_number",
+  "__v": 0,
+  "sequenceValue": 176
+ },
+ {
+  "_id": "aip",
+  "__v": 0,
+  "sequenceValue": 6459
+ },
+ {
+  "_id": "davaodelsur:VISITOR_COUNT",
+  "__v": 0,
+  "sequenceValue": 13
+ },
+ {
+  "_id": "davaooccidental:VISITOR_COUNT",
+  "__v": 0,
+  "sequenceValue": 487
+ },
+ {
+  "_id": "dev:VISITOR_COUNT",
+  "__v": 0,
+  "sequenceValue": 1364
+ },
+ {
+  "_id": "gensan:VISITOR_COUNT",
+  "__v": 0,
+  "sequenceValue": 984980
+ },
+ {
+  "_id": "kidapawan:VISITOR_COUNT",
+  "__v": 0,
+  "sequenceValue": 1653
+ },
+ {
+  "_id": "ppa_plan",
+  "__v": 0,
+  "sequenceValue": 138
+ },
+ {
+  "_id": "sarangani:VISITOR_COUNT",
+  "__v": 0,
+  "sequenceValue": 62
+ },
+ {
+  "_id": "tacurong:VISITOR_COUNT",
+  "__v": 0,
+  "sequenceValue": 1923
+ }
+]

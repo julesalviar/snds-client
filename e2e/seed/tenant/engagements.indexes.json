@@ -1,0 +1,39 @@
+[
+ {
+  "key": {
+   "schoolYear": 1,
+   "schoolId": 1,
+   "startDate": -1
+  },
+  "name": "schoolYear_1_schoolId_1_startDate_-1"
+ },
+ {
+  "key": {
+   "schoolYear": 1,
+   "rating": 1
+  },
+  "name": "schoolYear_1_rating_1"
+ },
+ {
+  "key": {
+   "schoolId": 1,
+   "rating": 1
+  },
+  "name": "schoolId_1_rating_1"
+ },
+ {
+  "key": {
+   "schoolYear": 1,
+   "startDate": -1
+  },
+  "name": "schoolYear_1_startDate_-1"
+ },
+ {
+  "key": {
+   "contributionCategoryCode": 1,
+   "contributionItemCode": 1,
+   "schoolYear": 1
+  },
+  "name": "contributionCategoryCode_1_contributionItemCode_1_schoolYear_1"
+ }
+]

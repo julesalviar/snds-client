@@ -1,0 +1,33 @@
+[
+ {
+  "key": {
+   "tenantCode": 1,
+   "createdAt": -1
+  },
+  "name": "tenantCode_1_createdAt_-1"
+ },
+ {
+  "key": {
+   "tenantCode": 1,
+   "feature": 1,
+   "createdAt": -1
+  },
+  "name": "tenantCode_1_feature_1_createdAt_-1"
+ },
+ {
+  "key": {
+   "tenantCode": 1,
+   "llmModel": 1,
+   "createdAt": -1
+  },
+  "name": "tenantCode_1_llmModel_1_createdAt_-1"
+ },
+ {
+  "key": {
+   "userId": 1,
+   "createdAt": -1
+  },
+  "name": "userId_1_createdAt_-1",
+  "sparse": true
+ }
+]

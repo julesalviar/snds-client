@@ -18,6 +18,10 @@ npm run test:ci           # single headless run
 npm run test:coverage     # headless run + coverage report in coverage/sndsapp/
 npm run e2e               # Playwright e2e tests (starts ng serve itself; API is mocked)
 npm run e2e:ui            # Playwright UI mode; npm run e2e:report opens the last HTML report
+npm run e2e:full          # full-stack e2e: starts its own backend on :3001 against the e2e Mongo
+npm run e2e:preflight     # check the full-stack prerequisites only
+npm run e2e:setup         # once per machine (Docker running): start e2e Mongo on :27018 + load seed
+npm run e2e:db -- reset   # reset both e2e databases from e2e/seed (also: generate --container <dev mongo>)
 npx ng test --watch=false --browsers=ChromeHeadless --include='src/app/common/utils/**/*.spec.ts'  # subset
 ```
 
@@ -105,6 +109,46 @@ Each new feature, new component or behaviour change must be covered by **all thr
 
 Before finishing, run the full unit and integration suite and the e2e suite. Report the results, including any failures. If one of the three test types truly can't apply to a change (e.g. a CSS-only tweak), say which one and why.
 
-### E2E setup (Playwright)
-- Tests live in `e2e/*.spec.ts`; config is `playwright.config.ts`. Playwright runs the **installed Google Chrome** (`channel: 'chrome'`) because its bundled Chromium doesn't support macOS 12.
-- Mock the API with `mockApi(page, user, overrides)` from `e2e/support/api-mock.ts` before `page.goto`. It logs in as any role by returning a fake JWT from `/auth/refresh` (pass `null` for a guest), returns `overrides[path]` for specific endpoints, and `{}` for everything else. See `e2e/auth-guard.spec.ts`.
+### E2E suites (Playwright)
+Playwright runs the **installed Google Chrome** (`channel: 'chrome'`) because its bundled Chromium doesn't support macOS 12. There are two suites:
+
+**1. Mocked suite** (`npm run e2e`, `playwright.config.ts`, `e2e/*.spec.ts`): real app and browser, **fake backend**. Mock the API with `mockApi(page, user, overrides)` from `e2e/support/api-mock.ts` before `page.goto`. It logs in as any role by returning a fake JWT from `/auth/refresh` (pass `null` for a guest), returns `overrides[path]` for specific endpoints, and `{}` for everything else. Use it for role access and UI states. It does **not** prove the frontend works with the real API.
+
+**2. Full-stack suite** (`npm run e2e:full`, `playwright.full.config.ts`, `e2e/full/*.spec.ts`): real app, real `snds-service`, real MongoDB, **fully separate from local development**. This is the suite that satisfies the e2e rule above.
+
+| | Development (untouched) | Full-stack e2e |
+|---|---|---|
+| Mongo server | your local Mongo (e.g. :27017) | `snds-e2e-mongo` on **:27018** (`e2e/docker-compose.yml`, `mongo:7.0`, own volume) |
+| Shared database | `snds` | `snds` on the e2e server, **reset from seed** |
+| Tenant database | `snds_dev` | `snds_e2e` (tenant `e2e`) on the e2e server, **reset from seed** |
+| Backend | yours on :3000 | started by the suite on **:3001** from `snds-service` source |
+| Frontend | `npm start` on :4200 | `ng serve --configuration e2e` at `http://e2e.local:4300` (API `http://localhost:3001`) |
+
+**Why a separate Mongo server.** Menu of Needs changes are propagated by `snds-service` to *every* database named `snds_*` on its server, and category deletes check usage across all of them. On a shared server, e2e catalog tests would write into `snds_dev`. The e2e server may only hold `snds` and `snds_e2e`; the loader and the preflight refuse a server holding anything else.
+
+**Settings** live in `e2e/full/config.ts` (ports, container, databases; override ports with `E2E_MONGO_PORT`, `E2E_API_PORT`, and the backend path with `SNDS_SERVICE_DIR`).
+
+**CSP.** `src/index.html` has a Content-Security-Policy whose `connect-src` allows only `http://localhost:3000` locally, so the browser would block the e2e API. The `e2e` build configuration serves `src/index.e2e.html` instead, which is identical except for `http://localhost:3001` (`e2e/preflight-utils.spec.ts` fails if they drift). When you edit the CSP or anything else in `index.html`, make the same change in `index.e2e.html`. The API port 3001 is also hard-coded in `environment.e2e.ts`, so changing `E2E_API_PORT` means updating both files too.
+
+**The e2e backend** (`e2e/full/backend.ts`) runs `snds-service/src/main.ts` with `ts-node` (full compile; never touches `snds-service/dist`). It reads `snds-service/.env` for secrets, and environment overrides take precedence: `MONGO_URI` → e2e server, `PORT=3001`, `CORS_DOMAINS_E2E=http://e2e.local:4300`, dummy SES and R2 credentials (no real email or uploads; tests of email/upload flows will see errors), `SQS_ENABLED=false`. Its log goes to `test-results/e2e-backend.log`. The backend `.env` is never edited.
+
+**Run order** (`e2e/full/global-setup.ts`); any failure stops the run:
+1. **Preflight** (`e2e/full/preflight.ts`, fail-closed): Docker running; `snds-e2e-mongo` up on its port; the e2e server holds only `snds`/`snds_e2e`; `snds-service` checkout has `.env`, source, `ts-node`, `tsconfig-paths`; port 3001 free; seed present. If it fails: **nothing is started, seeded, tested or torn down.**
+2. **Start the e2e backend** and verify it is connected only to the e2e Mongo port and CORS allows the e2e origin. If that fails, the backend is stopped and nothing is seeded.
+3. **Seed:** drop and reload **both** `snds` and `snds_e2e` from `e2e/seed`, verify counts, verify the backend accepts tenant `e2e`.
+4. **Teardown** (registered only after step 3): reset both databases again and stop the backend. Everything tests created, changed or deleted, in shared or tenant data, is gone.
+
+**New machine:** Docker running, `snds-service` checked out next to this repo with its `.env` and `npm install` done. Run `npm run e2e:setup` (starts `snds-e2e-mongo`, loads the seed, runs the preflight), then `npm run e2e:full`. Nothing else is needed: no `/etc/hosts` entry (Chrome maps `e2e.local` via `--host-resolver-rules`), no backend `.env` change, no running dev backend.
+
+**Seed (`e2e/seed/`, committed).** Anonymized EJSON fixtures generated from a developer's local `snds_dev` (→ `seed/tenant/`) and `snds` (→ `seed/shared/`) by `npm run e2e:db -- generate --container <dev mongo container>`, which only reads those databases. The generator (`e2e/full/mongo/generate.mongosh.js`) keeps structure, `_id`s, links between records and indexes, and:
+- gives every user a synthetic name, lowercase `userName`/email (`<role>.NNN@e2e.test`) and the shared test password `E2eTest!2026`; drops avatars and tokens;
+- replaces school contacts, AIP responsible persons, signatories, immersion and division contacts; known real person names are replaced wherever they appear in free text; emails and PH phone numbers in free text are scrubbed; school-need images point to `/assets/deped.png`;
+- drops `login_audits`, `openrouter_usage`, `registration_tokens`, `image_uploads`, `active_visitors` (indexes kept); keeps only tenant `e2e` in shared `tenants`;
+- adds one **single-role test account per role** plus `e2e.multirole` (7 roles), all email-verified, listed in `e2e/seed/accounts.json`: `e2e.systemadmin`, `e2e.divisionadmin`, `e2e.schooladmin`, `e2e.stakeholder`, `e2e.programholder`, `e2e.officeadmin`, `e2e.officeadminassistant`. The backend picks `e2e.multirole`'s active role at login.
+After regenerating, review the diff and audit for PII before committing: no real names, emails, phones or tokens may appear in `e2e/seed/`. Audit scripts must print only counts and masked values (end `mongosh --eval` scripts with `null`, or mongosh echoes the last value).
+
+**Writing full-stack tests.**
+- Sign in through the real form with `signInAt(page, path, accountKey)` from `e2e/full/support/session.ts`.
+- **Login rate limit:** `POST /auth/login` allows 10 attempts per minute per IP. Sign in once per test file or role and reuse the session (Playwright `storageState`), not once per assertion.
+- Tests may create, update and delete shared and tenant data (see `e2e/full/menu-of-needs.spec.ts`); teardown removes it. Use unique names (e.g. a run id) so reruns never collide. Tests run one at a time (`workers: 1`) on one database; for isolation inside a run, call `resetE2eData()` from `e2e/full/db.ts`.
+- Never point this suite at a deployed site such as `dev.mysnds.com`.

@@ -1,0 +1,17 @@
+[
+ {
+  "key": {
+   "email": 1
+  },
+  "name": "email_1",
+  "background": true
+ },
+ {
+  "key": {
+   "token": 1
+  },
+  "name": "token_1",
+  "background": true,
+  "unique": true
+ }
+]

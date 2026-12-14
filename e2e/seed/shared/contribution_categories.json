@@ -1,0 +1,4568 @@
+[
+ {
+  "_id": {
+   "$oid": "6ac91500736fd37fd5439a6b"
+  },
+  "code": "ADVOCACY_SIGNAGES",
+  "__v": 0,
+  "active": true,
+  "createdAt": {
+   "$date": "2026-10-09T16:23:28.090Z"
+  },
+  "items": [
+   {
+    "code": "FLYERS",
+    "name": "Flyers",
+    "active": true,
+    "order": 0,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770132a"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.090Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.090Z"
+    }
+   },
+   {
+    "code": "FREE_RADIO_AIRTIME",
+    "name": "Free Radio Airtime",
+    "active": true,
+    "order": 1,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770132b"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.090Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.090Z"
+    }
+   },
+   {
+    "code": "FREE_TV_AIRTIME",
+    "name": "Free TV Airtime",
+    "active": true,
+    "order": 2,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770132c"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.090Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.090Z"
+    }
+   },
+   {
+    "code": "SIGNAGES",
+    "name": "Signages",
+    "active": true,
+    "order": 3,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770132d"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.090Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.090Z"
+    }
+   },
+   {
+    "code": "TARPAULIN",
+    "name": "Tarpaulin",
+    "active": true,
+    "order": 4,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770132e"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.090Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.090Z"
+    }
+   }
+  ],
+  "name": "ADVOCACY & SIGNAGES",
+  "order": 0,
+  "updatedAt": {
+   "$date": "2026-10-09T16:23:28.090Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "6ac91500736fd37fd5439a6d"
+  },
+  "code": "APPLIANCES_AND_EQUIPMENT",
+  "__v": 0,
+  "active": true,
+  "createdAt": {
+   "$date": "2026-10-09T16:23:28.248Z"
+  },
+  "items": [
+   {
+    "code": "AIR_CONDITIONING_UNITS",
+    "name": "Air-conditioning Units",
+    "active": true,
+    "order": 0,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701336"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-12-07T05:45:23.490Z"
+    }
+   },
+   {
+    "code": "BIOMETRIC_DEVICE",
+    "name": "Biometric Device",
+    "active": true,
+    "order": 1,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701337"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "CCTV",
+    "name": "Cctv",
+    "active": true,
+    "order": 2,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701338"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "CLASSROOM_CLEANING_MATERIALS",
+    "name": "Classroom Cleaning Materials",
+    "active": true,
+    "order": 3,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701339"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "DRR_EQUIPMENT",
+    "name": "Drr Equipment",
+    "active": true,
+    "order": 4,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770133a"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "FANS",
+    "name": "Fans",
+    "active": true,
+    "order": 5,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770133b"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "FIRE_ALARM",
+    "name": "Fire Alarm",
+    "active": true,
+    "order": 6,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770133c"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "FIRE_EXTINGUISHER",
+    "name": "Fire Extinguisher",
+    "active": true,
+    "order": 7,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770133d"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "FIRE_HOSE",
+    "name": "Fire Hose",
+    "active": true,
+    "order": 8,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770133e"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "FLASHLIGHT",
+    "name": "Flashlight",
+    "active": true,
+    "order": 9,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770133f"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "FREEZER",
+    "name": "Freezer",
+    "active": true,
+    "order": 10,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701340"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "GARDENING_TOOLS",
+    "name": "Gardening Tools",
+    "active": true,
+    "order": 11,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701341"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "GAS_STOVE",
+    "name": "Gas Stove",
+    "active": true,
+    "order": 12,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701342"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "GENERATOR_SET",
+    "name": "Generator Set",
+    "active": true,
+    "order": 13,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701343"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "GLASSWARE",
+    "name": "Glassware",
+    "active": true,
+    "order": 14,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701344"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "GO_BAGS",
+    "name": "Go Bags",
+    "active": true,
+    "order": 15,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701345"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "GRASS_CUTTER",
+    "name": "Grass Cutter",
+    "active": true,
+    "order": 16,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701346"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "HANDHELD_RADIO",
+    "name": "Handheld Radio",
+    "active": true,
+    "order": 17,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701347"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "HARD_HATS",
+    "name": "Hard Hats",
+    "active": true,
+    "order": 18,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701348"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "HEAD_IMMOBILIZER",
+    "name": "Head Immobilizer",
+    "active": true,
+    "order": 19,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701349"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "KITCHEN_WARE",
+    "name": "Kitchen Ware",
+    "active": true,
+    "order": 20,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770134a"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "LADDER",
+    "name": "Ladder",
+    "active": true,
+    "order": 21,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770134b"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "LAMINATOR",
+    "name": "Laminator",
+    "active": true,
+    "order": 22,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770134c"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "LAPEL",
+    "name": "Lapel",
+    "active": true,
+    "order": 23,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770134d"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "LIFTING_ROPE",
+    "name": "Lifting Rope",
+    "active": true,
+    "order": 24,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770134e"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "MEGAPHONE",
+    "name": "Megaphone",
+    "active": true,
+    "order": 25,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770134f"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "METAL_DETECTOR",
+    "name": "Metal Detector",
+    "active": true,
+    "order": 26,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701350"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "MICROPHONE",
+    "name": "Microphone",
+    "active": true,
+    "order": 27,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701351"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "MUSICAL_INSTRUMENTS",
+    "name": "Musical Instruments",
+    "active": true,
+    "order": 28,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701352"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "OVEN",
+    "name": "Oven",
+    "active": true,
+    "order": 29,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701353"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "PAIL",
+    "name": "Pail",
+    "active": true,
+    "order": 30,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701354"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "POWER_STATION",
+    "name": "Power Station",
+    "active": true,
+    "order": 31,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701355"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "RADIO",
+    "name": "Radio",
+    "active": true,
+    "order": 32,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701356"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "RADIO_BROADCAST_EQUIPMENT",
+    "name": "Radio Broadcast Equipment",
+    "active": true,
+    "order": 33,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701357"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "RAIN_CATCHER",
+    "name": "Rain Catcher",
+    "active": true,
+    "order": 34,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701358"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "RISOGRAPH",
+    "name": "Risograph",
+    "active": true,
+    "order": 35,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701359"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "ROSTRUM_PODIUM",
+    "name": "Rostrum/podium",
+    "active": true,
+    "order": 36,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770135a"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "RUBBER_MAT",
+    "name": "Rubber Mat",
+    "active": true,
+    "order": 37,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770135b"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "SCIENCE_LABORATORY_EQUIPMENT",
+    "name": "Science Laboratory Equipment",
+    "active": true,
+    "order": 38,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770135c"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "SEWING_MACHINE",
+    "name": "Sewing Machine",
+    "active": true,
+    "order": 39,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770135d"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "SIREN",
+    "name": "Siren",
+    "active": true,
+    "order": 40,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770135e"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "SOLAR_LIGHT",
+    "name": "Solar Light",
+    "active": true,
+    "order": 41,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770135f"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "SOLAR_PANELS",
+    "name": "Solar Panels",
+    "active": true,
+    "order": 42,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701360"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "SOUND_SYSTEM",
+    "name": "Sound System",
+    "active": true,
+    "order": 43,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701361"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "SPINE_BOARD_WITH_STRAP",
+    "name": "Spine Board With Strap",
+    "active": true,
+    "order": 44,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701362"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "SPIRAL_MACHINE",
+    "name": "Spiral Machine",
+    "active": true,
+    "order": 45,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701363"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   },
+   {
+    "code": "SPORTS_EQUIPMENT",
+    "name": "Sports Equipment",
+    "active": true,
+    "order": 46,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701364"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.248Z"
+    }
+   }
+  ],
+  "name": "APPLIANCES AND EQUIPMENT",
+  "order": 1,
+  "updatedAt": {
+   "$date": "2026-12-07T05:45:23.491Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "6ac91500736fd37fd5439a6f"
+  },
+  "code": "APPLIANCES_AND_EQUIPMENT_2",
+  "__v": 0,
+  "active": true,
+  "createdAt": {
+   "$date": "2026-10-09T16:23:28.274Z"
+  },
+  "items": [
+   {
+    "code": "SPRINKLER",
+    "name": "Sprinkler",
+    "active": true,
+    "order": 0,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701395"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.274Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.274Z"
+    }
+   },
+   {
+    "code": "STERILIZATION_EQUIPMENT",
+    "name": "Sterilization Equipment",
+    "active": true,
+    "order": 1,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701396"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.274Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.274Z"
+    }
+   },
+   {
+    "code": "TENT",
+    "name": "Tent",
+    "active": true,
+    "order": 2,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701397"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.274Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.274Z"
+    }
+   },
+   {
+    "code": "TRAFFIC_VEST",
+    "name": "Traffic Vest",
+    "active": true,
+    "order": 3,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701398"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.274Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.274Z"
+    }
+   },
+   {
+    "code": "WATER_FILTER",
+    "name": "Water Filter",
+    "active": true,
+    "order": 4,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701399"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.274Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.274Z"
+    }
+   },
+   {
+    "code": "WEIGHING_SCALE",
+    "name": "Weighing Scale",
+    "active": true,
+    "order": 5,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770139a"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.274Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.274Z"
+    }
+   },
+   {
+    "code": "WELDING_MACHINE",
+    "name": "Welding Machine",
+    "active": true,
+    "order": 6,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770139b"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.274Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.274Z"
+    }
+   },
+   {
+    "code": "WHISTLE",
+    "name": "Whistle",
+    "active": true,
+    "order": 7,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770139c"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.274Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.274Z"
+    }
+   }
+  ],
+  "name": "APPLIANCES AND EQUIPMENT(2)",
+  "order": 2,
+  "updatedAt": {
+   "$date": "2026-10-09T16:23:28.274Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "6ac91500736fd37fd5439a71"
+  },
+  "code": "CONSTRUCTION_MATERIALS",
+  "__v": 0,
+  "active": true,
+  "createdAt": {
+   "$date": "2026-10-09T16:23:28.283Z"
+  },
+  "items": [
+   {
+    "code": "ANGLE_BAR",
+    "name": "Angle Bar",
+    "active": true,
+    "order": 0,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013a6"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "CEMENT",
+    "name": "Cement",
+    "active": true,
+    "order": 1,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013a7"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "CULVERT",
+    "name": "Culvert",
+    "active": true,
+    "order": 2,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013a8"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "DEFORMED_BAR",
+    "name": "Deformed Bar",
+    "active": true,
+    "order": 3,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013a9"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "ELECTRICAL_WIRE",
+    "name": "Electrical Wire",
+    "active": true,
+    "order": 4,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013aa"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "ENAMEL_PAINT",
+    "name": "Enamel Paint",
+    "active": true,
+    "order": 5,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013ab"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "FLOURESCENT_LED",
+    "name": "Flourescent (led)",
+    "active": true,
+    "order": 6,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013ac"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "GI_CORRUGATED_SHEET",
+    "name": "GI Corrugated Sheet",
+    "active": true,
+    "order": 7,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013ad"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "GI_PLAIN_SHEET",
+    "name": "GI Plain Sheet",
+    "active": true,
+    "order": 8,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013ae"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "GI_PIPE",
+    "name": "GI Pipe",
+    "active": true,
+    "order": 9,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013af"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "GI_SHEETS",
+    "name": "GI Sheets",
+    "active": true,
+    "order": 10,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013b0"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "GI_TUBULAR_POLE",
+    "name": "GI Tubular Pole",
+    "active": true,
+    "order": 11,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013b1"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "GRAVEL",
+    "name": "Gravel",
+    "active": true,
+    "order": 12,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013b2"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "HOLLOW_BLOCKS",
+    "name": "Hollow blocks",
+    "active": true,
+    "order": 13,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013b3"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "HOSE",
+    "name": "Hose",
+    "active": true,
+    "order": 14,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013b4"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "LACQUER_THINNER",
+    "name": "Lacquer Thinner",
+    "active": true,
+    "order": 15,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013b5"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "LATEX_PAINT",
+    "name": "Latex Paint",
+    "active": true,
+    "order": 16,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013b6"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "LIGHT_BULB_LED",
+    "name": "Light Bulb (LED)",
+    "active": true,
+    "order": 17,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013b7"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "LUMBER",
+    "name": "Lumber",
+    "active": true,
+    "order": 18,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013b8"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "NAILS",
+    "name": "Nails",
+    "active": true,
+    "order": 19,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013b9"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "PAINT_BRUSH",
+    "name": "Paint Brush",
+    "active": true,
+    "order": 20,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013ba"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "PAINT_PADS",
+    "name": "Paint Pads",
+    "active": true,
+    "order": 21,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013bb"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "PAINT_ROLLER",
+    "name": "Paint Roller",
+    "active": true,
+    "order": 22,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013bc"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "PLYWOOD",
+    "name": "Plywood",
+    "active": true,
+    "order": 23,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013bd"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "POLYETHYLENE_PIPE",
+    "name": "Polyethylene Pipe",
+    "active": true,
+    "order": 24,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013be"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "PVC_PIPE",
+    "name": "PVC Pipe",
+    "active": true,
+    "order": 25,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013bf"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "ROOF_PAINT",
+    "name": "Roof Paint",
+    "active": true,
+    "order": 26,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013c0"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "SAND",
+    "name": "Sand",
+    "active": true,
+    "order": 27,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013c1"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "STRUCTURAL_ADHESIVE",
+    "name": "Structural Adhesive",
+    "active": true,
+    "order": 28,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013c2"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "TIE_WIRE",
+    "name": "Tie Wire",
+    "active": true,
+    "order": 29,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013c3"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "TILES",
+    "name": "Tiles",
+    "active": true,
+    "order": 30,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013c4"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   },
+   {
+    "code": "WATERPROOFING_SEALANT",
+    "name": "Waterproofing Sealant",
+    "active": true,
+    "order": 31,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013c5"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.283Z"
+    }
+   }
+  ],
+  "name": "CONSTRUCTION MATERIALS",
+  "order": 3,
+  "updatedAt": {
+   "$date": "2026-10-09T16:23:28.283Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "6ac91500736fd37fd5439a73"
+  },
+  "code": "DIRECT_ASSISTANCE",
+  "__v": 0,
+  "active": true,
+  "createdAt": {
+   "$date": "2026-10-09T16:23:28.302Z"
+  },
+  "items": [
+   {
+    "code": "ALLOWANCE",
+    "name": "Allowance",
+    "active": true,
+    "order": 0,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013e7"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.302Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.302Z"
+    }
+   },
+   {
+    "code": "STIPENDS",
+    "name": "Stipends",
+    "active": true,
+    "order": 1,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013e8"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.302Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.302Z"
+    }
+   }
+  ],
+  "name": "DIRECT ASSISTANCE",
+  "order": 4,
+  "updatedAt": {
+   "$date": "2026-10-09T16:23:28.302Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "6ac91500736fd37fd5439a75"
+  },
+  "code": "FURNITURE",
+  "__v": 1,
+  "active": true,
+  "createdAt": {
+   "$date": "2026-10-09T16:23:28.316Z"
+  },
+  "items": [
+   {
+    "code": "ARMCHAIRS",
+    "name": "Armchairs",
+    "active": true,
+    "order": 0,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013ec"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.316Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.316Z"
+    }
+   },
+   {
+    "code": "BLACKBOARD",
+    "name": "Blackboard",
+    "active": true,
+    "order": 1,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013ed"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.316Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.316Z"
+    }
+   },
+   {
+    "code": "DESKS",
+    "name": "Desks",
+    "active": true,
+    "order": 2,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013ee"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.316Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.316Z"
+    }
+   },
+   {
+    "code": "DOOR",
+    "name": "Door",
+    "active": true,
+    "order": 3,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013ef"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.316Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.316Z"
+    }
+   },
+   {
+    "code": "MONOBLOCK_CHAIRS",
+    "name": "Monoblock Chairs",
+    "active": true,
+    "order": 4,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013f0"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.316Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.316Z"
+    }
+   },
+   {
+    "code": "SHELVES_CABINETS",
+    "name": "Shelves/cabinets",
+    "active": true,
+    "order": 5,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013f1"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.316Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.316Z"
+    }
+   },
+   {
+    "code": "SOFA_SALA_SETS",
+    "name": "Sofa/sala Sets",
+    "active": true,
+    "order": 6,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013f2"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.316Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.316Z"
+    }
+   },
+   {
+    "code": "TABLES",
+    "name": "Tables",
+    "active": true,
+    "order": 7,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013f3"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.316Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.316Z"
+    }
+   },
+   {
+    "code": "TEACHERS_CHAIR",
+    "name": "Teachers Chair",
+    "active": true,
+    "order": 8,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013f4"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.316Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.316Z"
+    }
+   },
+   {
+    "code": "TEACHERS_TABLE",
+    "name": "Teachers Table",
+    "active": true,
+    "order": 9,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013f5"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.316Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.316Z"
+    }
+   },
+   {
+    "code": "WINDOW_PANELS",
+    "name": "Window/panels",
+    "active": true,
+    "order": 10,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577013f6"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.316Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.316Z"
+    }
+   },
+   {
+    "code": "STUDY_TABLE",
+    "name": "Study Table",
+    "active": true,
+    "order": 11,
+    "_id": {
+     "$oid": "6aca38b37288a1cf03a91fee"
+    },
+    "createdAt": {
+     "$date": "2026-10-10T13:08:03.543Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-10T13:08:03.543Z"
+    }
+   }
+  ],
+  "name": "FURNITURE",
+  "order": 5,
+  "updatedAt": {
+   "$date": "2026-10-10T13:08:03.543Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "6ac91500736fd37fd5439a77"
+  },
+  "code": "HEALTH_AND_NUTRITION",
+  "__v": 0,
+  "active": true,
+  "createdAt": {
+   "$date": "2026-10-09T16:23:28.336Z"
+  },
+  "items": [
+   {
+    "code": "ASSISTIVE_DEVICES",
+    "name": "Assistive Devices",
+    "active": true,
+    "order": 0,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701403"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    }
+   },
+   {
+    "code": "BOTTLED_WATER",
+    "name": "Bottled Water",
+    "active": true,
+    "order": 1,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701404"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    }
+   },
+   {
+    "code": "CANNED_GOODS",
+    "name": "Canned Goods",
+    "active": true,
+    "order": 2,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701405"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    }
+   },
+   {
+    "code": "DENTAL_SERVICES",
+    "name": "Dental Services",
+    "active": true,
+    "order": 3,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701406"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    }
+   },
+   {
+    "code": "EYEGLASSES",
+    "name": "Eyeglasses",
+    "active": true,
+    "order": 4,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701407"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    }
+   },
+   {
+    "code": "FEEDING_PROGRAM",
+    "name": "Feeding Program",
+    "active": true,
+    "order": 5,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701408"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    }
+   },
+   {
+    "code": "FIRST_AID_EMERGENCY_KITS",
+    "name": "First Aid/emergency Kits",
+    "active": true,
+    "order": 6,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701409"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    }
+   },
+   {
+    "code": "FOOD_PACKS",
+    "name": "Food Packs",
+    "active": true,
+    "order": 7,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770140a"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    }
+   },
+   {
+    "code": "GERMICIDAL_SOAP",
+    "name": "Germicidal Soap",
+    "active": true,
+    "order": 8,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770140b"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    }
+   },
+   {
+    "code": "HANDWASHING_HYGIENE_INFO_MATERIALS",
+    "name": "Handwashing Hygiene Info Materials",
+    "active": true,
+    "order": 9,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770140c"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    }
+   },
+   {
+    "code": "MEDICAL_CHECK_UP",
+    "name": "Medical Check-up",
+    "active": true,
+    "order": 10,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770140d"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    }
+   },
+   {
+    "code": "MEDICINE",
+    "name": "Medicine",
+    "active": true,
+    "order": 11,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770140e"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    }
+   },
+   {
+    "code": "MHPSS_KITS",
+    "name": "MHPSS Kits",
+    "active": true,
+    "order": 12,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770140f"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    }
+   },
+   {
+    "code": "MILK",
+    "name": "Milk",
+    "active": true,
+    "order": 13,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701410"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    }
+   },
+   {
+    "code": "MULTIVITAMINS",
+    "name": "Multivitamins",
+    "active": true,
+    "order": 14,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701411"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    }
+   },
+   {
+    "code": "NOODLES",
+    "name": "Noodles",
+    "active": true,
+    "order": 15,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701412"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    }
+   },
+   {
+    "code": "PACKED_MEALS",
+    "name": "Packed Meals",
+    "active": true,
+    "order": 16,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701413"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    }
+   },
+   {
+    "code": "PERSONAL_HYGIENE_KIT",
+    "name": "Personal Hygiene Kit",
+    "active": true,
+    "order": 17,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701414"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    }
+   },
+   {
+    "code": "RICE",
+    "name": "Rice",
+    "active": true,
+    "order": 18,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701415"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    }
+   },
+   {
+    "code": "SEEDLINGS_SAPLINGS",
+    "name": "Seedlings/saplings",
+    "active": true,
+    "order": 19,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701416"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    }
+   },
+   {
+    "code": "SEEDS",
+    "name": "Seeds",
+    "active": true,
+    "order": 20,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701417"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    }
+   },
+   {
+    "code": "SNACK",
+    "name": "Snack",
+    "active": true,
+    "order": 21,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701418"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    }
+   },
+   {
+    "code": "SPORTS_CLINIC",
+    "name": "Sports Clinic",
+    "active": true,
+    "order": 22,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701419"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    }
+   },
+   {
+    "code": "TABLEWARES",
+    "name": "Tablewares",
+    "active": true,
+    "order": 23,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770141a"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    }
+   },
+   {
+    "code": "VITAMINS",
+    "name": "Vitamins",
+    "active": true,
+    "order": 24,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770141b"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    }
+   },
+   {
+    "code": "WHEELCHAIR",
+    "name": "Wheelchair",
+    "active": true,
+    "order": 25,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770141c"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.336Z"
+    }
+   }
+  ],
+  "name": "HEALTH AND NUTRITION",
+  "order": 6,
+  "updatedAt": {
+   "$date": "2026-10-09T16:23:28.336Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "6ac91500736fd37fd5439a79"
+  },
+  "code": "INFRASTRUCTURE",
+  "__v": 0,
+  "active": true,
+  "createdAt": {
+   "$date": "2026-10-09T16:23:28.359Z"
+  },
+  "items": [
+   {
+    "code": "CLASSROOM_PIPELINE_INSTALLATION",
+    "name": "Classroom Pipeline Installation",
+    "active": true,
+    "order": 0,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701438"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "CLASSROOM_PIPELINE_REPAIR",
+    "name": "Classroom Pipeline Repair",
+    "active": true,
+    "order": 1,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701439"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "CLASSROOM_REPAIR",
+    "name": "Classroom Repair",
+    "active": true,
+    "order": 2,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770143a"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "CLINIC_REPAIR",
+    "name": "Clinic Repair",
+    "active": true,
+    "order": 3,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770143b"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "COMFORT_ROOM_CONSTRUCTION",
+    "name": "Comfort Room Construction",
+    "active": true,
+    "order": 4,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770143c"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "COMFORT_ROOM_REPAIR",
+    "name": "Comfort Room Repair",
+    "active": true,
+    "order": 5,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770143d"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "CONSTRUCTION_OF_EMERGENCY_FIRE_EXIT",
+    "name": "Construction of Emergency/Fire Exit",
+    "active": true,
+    "order": 6,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770143e"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "CONSTRUCTION_OF_FENCE",
+    "name": "Construction Of Fence",
+    "active": true,
+    "order": 7,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770143f"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "CONSTRUCTION_OF_GATE",
+    "name": "Construction Of Gate",
+    "active": true,
+    "order": 8,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701440"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "CONSTRUCTION_OF_MATERIALS_RECOVERY_FACILITY",
+    "name": "Construction of Materials Recovery Facility",
+    "active": true,
+    "order": 9,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701441"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "CONSTRUCTION_OF_MULTIPURPOSE_BUILDING",
+    "name": "Construction Of Multipurpose Building",
+    "active": true,
+    "order": 10,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701442"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "CONSTRUCTION_OF_READING_CENTER",
+    "name": "Construction Of Reading Center",
+    "active": true,
+    "order": 11,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701443"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "CONSTRUCTION_OF_SCHOOL_CANTEEN",
+    "name": "Construction Of E2E Stakeholder 052",
+    "active": true,
+    "order": 12,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701444"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "CONSTRUCTION_OF_SCHOOL_LANDMARK",
+    "name": "Construction Of School Landmark",
+    "active": true,
+    "order": 13,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701445"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "CONSTRUCTION_OF_SCHOOL_PARK",
+    "name": "Construction Of School Park",
+    "active": true,
+    "order": 14,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701446"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "CONSTRUCTION_OF_SCHOOL_SIGNAGE",
+    "name": "Construction Of School Signage",
+    "active": true,
+    "order": 15,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701447"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "CONSTRUCTION_OF_SPORTS_FACILITIES",
+    "name": "Construction Of Sports Facilities",
+    "active": true,
+    "order": 16,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701448"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "COVERED_COURT_REPAIR",
+    "name": "Covered Court Repair",
+    "active": true,
+    "order": 17,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701449"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "DRAINAGE_SYSTEM",
+    "name": "Drainage System",
+    "active": true,
+    "order": 18,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770144a"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "DEMOLITION_WORK",
+    "name": "Demolition Work",
+    "active": true,
+    "order": 19,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770144b"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "ELECTRICAL_INSTALLATION",
+    "name": "Electrical Installation",
+    "active": true,
+    "order": 20,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770144c"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "ELECTRICAL_FACILITIES_REPAIR",
+    "name": "Electrical Facilities Repair",
+    "active": true,
+    "order": 21,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770144d"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "FEEDING_CENTER",
+    "name": "Feeding Center",
+    "active": true,
+    "order": 22,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770144e"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "GLASS_INSTALLATION",
+    "name": "Glass Installation",
+    "active": true,
+    "order": 23,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770144f"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "GRILLS",
+    "name": "Grills",
+    "active": true,
+    "order": 24,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701450"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "HANDWASHING_FACILITY_REPAIR",
+    "name": "Handwashing Facility Repair",
+    "active": true,
+    "order": 25,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701451"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "HARDWARE_CONSTRUCTION_MATERIALS",
+    "name": "Hardware/construction Materials",
+    "active": true,
+    "order": 26,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701452"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "HE_BUILDING_REPAIR",
+    "name": "HE Building Repair",
+    "active": true,
+    "order": 27,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701453"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "LABORATORY_REPAIR",
+    "name": "Laboratory Repair",
+    "active": true,
+    "order": 28,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701454"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "LAND_REAL_PROPERTY_DONATION",
+    "name": "Land/real Property Donation",
+    "active": true,
+    "order": 29,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701455"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "LANDSCAPING",
+    "name": "Landscaping",
+    "active": true,
+    "order": 30,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701456"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "LEARNING_CONTINUITY_SPACES",
+    "name": "Learning Continuity Spaces",
+    "active": true,
+    "order": 31,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701457"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "LIBRARY_REPAIR",
+    "name": "Library Repair",
+    "active": true,
+    "order": 32,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701458"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "NEW_CLASSROOM_CONSTRUCTION",
+    "name": "New Classroom Construction",
+    "active": true,
+    "order": 33,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701459"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "NEW_COVERED_COURT_CONSTRUCTION",
+    "name": "New Covered Court Construction",
+    "active": true,
+    "order": 34,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770145a"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "NEW_DORMITORY_CONSTRUCTION",
+    "name": "New Dormitory Construction",
+    "active": true,
+    "order": 35,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770145b"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "NEW_HANDWASHING_FACILITY_CONSTRUCTION",
+    "name": "New Handwashing Facility Construction",
+    "active": true,
+    "order": 36,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770145c"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "NEW_LABORATORY_CONSTRUCTIONS",
+    "name": "New Laboratory Constructions",
+    "active": true,
+    "order": 37,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770145d"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "NEW_LIBRARY_CONSTRUCTION",
+    "name": "New Library Construction",
+    "active": true,
+    "order": 38,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770145e"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "NEW_PATHWALK_CONSTRUCTION",
+    "name": "New Pathwalk Construction",
+    "active": true,
+    "order": 39,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770145f"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "NEW_STAGE_CONSTRUCTION",
+    "name": "New Stage Construction",
+    "active": true,
+    "order": 40,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701460"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "OFFICE_REPAIR",
+    "name": "Office Repair",
+    "active": true,
+    "order": 41,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701461"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "READING_CENTER_REPAIR",
+    "name": "Reading Center Repair",
+    "active": true,
+    "order": 42,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701462"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "REPAIR_OF_FENCE",
+    "name": "Repair of Fence",
+    "active": true,
+    "order": 43,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701463"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "REPAIR_OF_GATE",
+    "name": "Repair of Gate",
+    "active": true,
+    "order": 44,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701464"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "REPAIR_OF_SPORTS_FACILITIES",
+    "name": "Repair Of Sports Facilities",
+    "active": true,
+    "order": 45,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701465"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   },
+   {
+    "code": "WATER_SYSTEM",
+    "name": "Water System",
+    "active": true,
+    "order": 46,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701466"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.359Z"
+    }
+   }
+  ],
+  "name": "INFRASTRUCTURE",
+  "order": 7,
+  "updatedAt": {
+   "$date": "2026-10-09T16:23:28.359Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "6ac91500736fd37fd5439a7b"
+  },
+  "code": "LEARNERS_TRAINING_NEEDS",
+  "__v": 0,
+  "active": true,
+  "createdAt": {
+   "$date": "2026-10-09T16:23:28.404Z"
+  },
+  "items": [
+   {
+    "code": "ADOLESCENT_REPRODUCTIVE_HEALTH",
+    "name": "Adolescent Reproductive Health",
+    "active": true,
+    "order": 0,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701497"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.404Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.404Z"
+    }
+   },
+   {
+    "code": "DRRM",
+    "name": "DRRM",
+    "active": true,
+    "order": 1,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701498"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.404Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.404Z"
+    }
+   },
+   {
+    "code": "DRUG_PREVENTION_TRAINING",
+    "name": "Drug Prevention Training",
+    "active": true,
+    "order": 2,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701499"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.404Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.404Z"
+    }
+   },
+   {
+    "code": "FIRST_AID_TRAINING",
+    "name": "First Aid Training",
+    "active": true,
+    "order": 3,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770149a"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.404Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.404Z"
+    }
+   },
+   {
+    "code": "JOURNALISM",
+    "name": "Journalism",
+    "active": true,
+    "order": 4,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770149b"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.404Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.404Z"
+    }
+   },
+   {
+    "code": "LEADERSHIP_TRAINING",
+    "name": "Leadership Training",
+    "active": true,
+    "order": 5,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770149c"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.404Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.404Z"
+    }
+   },
+   {
+    "code": "MENTAL_HEALTH",
+    "name": "Mental Health",
+    "active": true,
+    "order": 6,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770149d"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.404Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.404Z"
+    }
+   },
+   {
+    "code": "PERSONAL_GROWTH_DEVELOPMENT_SESSIONS",
+    "name": "Personal Growth & Development Sessions",
+    "active": true,
+    "order": 7,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770149e"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.404Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.404Z"
+    }
+   },
+   {
+    "code": "SPONSOR_FOR_LEARNERS_TRAINING_ACTIVITY_VENUE",
+    "name": "Sponsor for Learners Training/Activity Venue",
+    "active": true,
+    "order": 8,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770149f"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.404Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.404Z"
+    }
+   }
+  ],
+  "name": "LEARNERS TRAINING NEEDS",
+  "order": 8,
+  "updatedAt": {
+   "$date": "2026-10-09T16:23:28.404Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "6ac91500736fd37fd5439a7d"
+  },
+  "code": "MISCELLANEOUS",
+  "__v": 0,
+  "active": true,
+  "createdAt": {
+   "$date": "2026-10-09T16:23:28.418Z"
+  },
+  "items": [
+   {
+    "code": "PAYMENT_FOR_CLOUD_STORAGE",
+    "name": "Payment For Cloud Storage",
+    "active": true,
+    "order": 0,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014aa"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.418Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.418Z"
+    }
+   },
+   {
+    "code": "PAYMENT_FOR_ELECTRICITY",
+    "name": "Payment For Electricity",
+    "active": true,
+    "order": 1,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014ab"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.418Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.418Z"
+    }
+   },
+   {
+    "code": "PAYMENT_FOR_FENCING_PERMIT",
+    "name": "Payment for Fencing Permit",
+    "active": true,
+    "order": 2,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014ac"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.418Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.418Z"
+    }
+   },
+   {
+    "code": "PAYMENT_FOR_INTERNET",
+    "name": "Payment For Internet",
+    "active": true,
+    "order": 3,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014ad"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.418Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.418Z"
+    }
+   },
+   {
+    "code": "PAYMENT_FOR_TITLING",
+    "name": "Payment for Titling",
+    "active": true,
+    "order": 4,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014ae"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.418Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.418Z"
+    }
+   },
+   {
+    "code": "PAYMENT_FOR_WATER",
+    "name": "Payment For Water",
+    "active": true,
+    "order": 5,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014af"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.418Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.418Z"
+    }
+   },
+   {
+    "code": "SALARY_FOR_JOB_ORDERS",
+    "name": "Salary For Job Orders",
+    "active": true,
+    "order": 6,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014b0"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.418Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.418Z"
+    }
+   },
+   {
+    "code": "SALARY_FOR_LABOR",
+    "name": "Salary For Labor",
+    "active": true,
+    "order": 7,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014b1"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.418Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.418Z"
+    }
+   }
+  ],
+  "name": "MISCELLANEOUS",
+  "order": 9,
+  "updatedAt": {
+   "$date": "2026-10-09T16:23:28.418Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "6ac91500736fd37fd5439a80"
+  },
+  "code": "OFFICE_SUPPLIES",
+  "__v": 0,
+  "active": true,
+  "createdAt": {
+   "$date": "2026-10-09T16:23:28.427Z"
+  },
+  "items": [
+   {
+    "code": "BOND_PAPER",
+    "name": "Bond Paper",
+    "active": true,
+    "order": 0,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014bc"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.427Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.427Z"
+    }
+   },
+   {
+    "code": "CURTAIN",
+    "name": "Curtain",
+    "active": true,
+    "order": 1,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014bd"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.427Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.427Z"
+    }
+   },
+   {
+    "code": "ENVELOPE",
+    "name": "Envelope",
+    "active": true,
+    "order": 2,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014be"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.427Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.427Z"
+    }
+   },
+   {
+    "code": "FOLDER",
+    "name": "Folder",
+    "active": true,
+    "order": 3,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014bf"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.427Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.427Z"
+    }
+   },
+   {
+    "code": "INK",
+    "name": "Ink",
+    "active": true,
+    "order": 4,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014c0"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.427Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.427Z"
+    }
+   },
+   {
+    "code": "TEXTILES",
+    "name": "Textiles",
+    "active": true,
+    "order": 5,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014c1"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.427Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.427Z"
+    }
+   }
+  ],
+  "name": "OFFICE SUPPLIES",
+  "order": 10,
+  "updatedAt": {
+   "$date": "2026-10-09T16:23:28.427Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "6ac91500736fd37fd5439a82"
+  },
+  "code": "PERSONAL_PROTECTIVE_EQUIPMENT",
+  "__v": 0,
+  "active": true,
+  "createdAt": {
+   "$date": "2026-10-09T16:23:28.432Z"
+  },
+  "items": [
+   {
+    "code": "ALCOHOL_70",
+    "name": "Alcohol(70%)",
+    "active": true,
+    "order": 0,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014c9"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.432Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.432Z"
+    }
+   },
+   {
+    "code": "DISINFECTANT_SPRAY_DISINFECTING_BLEACH",
+    "name": "Disinfectant Spray/disinfecting Bleach",
+    "active": true,
+    "order": 1,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014ca"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.432Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.432Z"
+    }
+   },
+   {
+    "code": "FACE_MASK",
+    "name": "Face Mask",
+    "active": true,
+    "order": 2,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014cb"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.432Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.432Z"
+    }
+   },
+   {
+    "code": "FACE_SHIELD",
+    "name": "Face Shield",
+    "active": true,
+    "order": 3,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014cc"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.432Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.432Z"
+    }
+   },
+   {
+    "code": "HAND_SOAP",
+    "name": "Hand Soap",
+    "active": true,
+    "order": 4,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014cd"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.432Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.432Z"
+    }
+   },
+   {
+    "code": "SURGICAL_GLOVES",
+    "name": "Surgical Gloves",
+    "active": true,
+    "order": 5,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014ce"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.432Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.432Z"
+    }
+   },
+   {
+    "code": "THERMAL_SCANNER",
+    "name": "Thermal Scanner",
+    "active": true,
+    "order": 6,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014cf"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.432Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.432Z"
+    }
+   }
+  ],
+  "name": "PERSONAL PROTECTIVE EQUIPMENT",
+  "order": 11,
+  "updatedAt": {
+   "$date": "2026-10-09T16:23:28.432Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "6ac91500736fd37fd5439a84"
+  },
+  "code": "PERSONNEL_SUPPORT",
+  "__v": 0,
+  "active": true,
+  "createdAt": {
+   "$date": "2026-10-09T16:23:28.487Z"
+  },
+  "items": [
+   {
+    "code": "TEACHING_AND_LEARNING_AIDS_AND_DEVICES",
+    "name": "Teaching And Learning Aids And Devices",
+    "active": true,
+    "order": 0,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014d8"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.487Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.487Z"
+    }
+   },
+   {
+    "code": "TRAINING_SKILLS_DEVELOPMENT_AND_SCHOLARSHIP",
+    "name": "Training Skills Development And Scholarship",
+    "active": true,
+    "order": 1,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014d9"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.487Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.487Z"
+    }
+   },
+   {
+    "code": "SPONSOR_FOR_PERSONNEL_TRAINING_ACTIVITY_VENUE",
+    "name": "Sponsor for Personnel Training/Activity Venue",
+    "active": true,
+    "order": 2,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014da"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.487Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.487Z"
+    }
+   }
+  ],
+  "name": "PERSONNEL SUPPORT",
+  "order": 12,
+  "updatedAt": {
+   "$date": "2026-10-09T16:23:28.487Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "6ac91500736fd37fd5439a86"
+  },
+  "code": "SCHOOL_SUPPLIES_AND_UNIFORMS",
+  "__v": 0,
+  "active": true,
+  "createdAt": {
+   "$date": "2026-10-09T16:23:28.500Z"
+  },
+  "items": [
+   {
+    "code": "BAGS",
+    "name": "Bags",
+    "active": true,
+    "order": 0,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014df"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.500Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.500Z"
+    }
+   },
+   {
+    "code": "BICYCLES",
+    "name": "Bicycles",
+    "active": true,
+    "order": 1,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014e0"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.500Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.500Z"
+    }
+   },
+   {
+    "code": "BOATS",
+    "name": "Boats",
+    "active": true,
+    "order": 2,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014e1"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.500Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.500Z"
+    }
+   },
+   {
+    "code": "BOOKS",
+    "name": "Books",
+    "active": true,
+    "order": 3,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014e2"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.500Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.500Z"
+    }
+   },
+   {
+    "code": "FOOTWEAR",
+    "name": "Footwear",
+    "active": true,
+    "order": 4,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014e3"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.500Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.500Z"
+    }
+   },
+   {
+    "code": "LAMPS",
+    "name": "Lamps",
+    "active": true,
+    "order": 5,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014e4"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.500Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.500Z"
+    }
+   },
+   {
+    "code": "LEARNING_MODULES",
+    "name": "Learning Modules",
+    "active": true,
+    "order": 6,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014e5"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.500Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.500Z"
+    }
+   },
+   {
+    "code": "RAINCOAT",
+    "name": "Raincoat",
+    "active": true,
+    "order": 7,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014e6"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.500Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.500Z"
+    }
+   },
+   {
+    "code": "REFERENCE_MATERIALS",
+    "name": "Reference Materials",
+    "active": true,
+    "order": 8,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014e7"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.500Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.500Z"
+    }
+   },
+   {
+    "code": "SCHOOL_SUPPLIES",
+    "name": "School Supplies",
+    "active": true,
+    "order": 9,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014e8"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.500Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.500Z"
+    }
+   },
+   {
+    "code": "UNIFORM",
+    "name": "Uniform",
+    "active": true,
+    "order": 10,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014e9"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.500Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.500Z"
+    }
+   }
+  ],
+  "name": "SCHOOL SUPPLIES AND UNIFORMS",
+  "order": 13,
+  "updatedAt": {
+   "$date": "2026-10-09T16:23:28.500Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "6ac91500736fd37fd5439a88"
+  },
+  "code": "SPECIAL_NEEDS",
+  "__v": 0,
+  "active": true,
+  "createdAt": {
+   "$date": "2026-10-09T16:23:28.507Z"
+  },
+  "items": [
+   {
+    "code": "BRAILLE",
+    "name": "Braille",
+    "active": true,
+    "order": 0,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014f6"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.507Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.507Z"
+    }
+   },
+   {
+    "code": "CRUTCHES",
+    "name": "Crutches",
+    "active": true,
+    "order": 1,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014f7"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.507Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.507Z"
+    }
+   },
+   {
+    "code": "HEARING_AID",
+    "name": "Hearing Aid",
+    "active": true,
+    "order": 2,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014f8"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.507Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.507Z"
+    }
+   },
+   {
+    "code": "WHEELCHAIR",
+    "name": "Wheelchair",
+    "active": true,
+    "order": 3,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014f9"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.507Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.507Z"
+    }
+   }
+  ],
+  "name": "SPECIAL NEEDS",
+  "order": 14,
+  "updatedAt": {
+   "$date": "2026-10-09T16:23:28.507Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "6ac91500736fd37fd5439a8b"
+  },
+  "code": "TECHNICAL_SUPPORT",
+  "__v": 0,
+  "active": true,
+  "createdAt": {
+   "$date": "2026-10-09T16:23:28.515Z"
+  },
+  "items": [
+   {
+    "code": "SCHOOL_TITLING",
+    "name": "School Titling",
+    "active": true,
+    "order": 0,
+    "_id": {
+     "$oid": "6ac91500ec5c98f6577014ff"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.515Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.515Z"
+    }
+   }
+  ],
+  "name": "TECHNICAL SUPPORT",
+  "order": 15,
+  "updatedAt": {
+   "$date": "2026-10-09T16:23:28.515Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "6ac91500736fd37fd5439a8d"
+  },
+  "code": "TECHNOLOGY",
+  "__v": 0,
+  "active": true,
+  "createdAt": {
+   "$date": "2026-10-09T16:23:28.521Z"
+  },
+  "items": [
+   {
+    "code": "CELLPHONE",
+    "name": "Cellphone",
+    "active": true,
+    "order": 0,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701502"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    }
+   },
+   {
+    "code": "COMPUTER_PERIPHERALS",
+    "name": "Computer Peripherals",
+    "active": true,
+    "order": 1,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701503"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    }
+   },
+   {
+    "code": "COMPUTERS",
+    "name": "Computers",
+    "active": true,
+    "order": 2,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701504"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    }
+   },
+   {
+    "code": "DIGITAL_CAMERA",
+    "name": "Digital Camera",
+    "active": true,
+    "order": 3,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701505"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    }
+   },
+   {
+    "code": "E_BOOKS",
+    "name": "E-books",
+    "active": true,
+    "order": 4,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701506"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    }
+   },
+   {
+    "code": "E_CHANNEL_SUBSCRIPTION",
+    "name": "E-channel Subscription",
+    "active": true,
+    "order": 5,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701507"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    }
+   },
+   {
+    "code": "FLASH_DRIVE",
+    "name": "Flash Drive",
+    "active": true,
+    "order": 6,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701508"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    }
+   },
+   {
+    "code": "FREE_AIRTIME_ON_CABLE_TV",
+    "name": "Free Airtime On Cable/tv",
+    "active": true,
+    "order": 7,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701509"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    }
+   },
+   {
+    "code": "FREE_AIRTIME_ON_RADIO",
+    "name": "Free Airtime On Radio",
+    "active": true,
+    "order": 8,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770150a"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    }
+   },
+   {
+    "code": "GRASS_CUTTER",
+    "name": "Grass Cutter",
+    "active": true,
+    "order": 9,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770150b"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    }
+   },
+   {
+    "code": "INTERNET_CONNECTIVITY",
+    "name": "Internet Connectivity",
+    "active": true,
+    "order": 10,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770150c"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    }
+   },
+   {
+    "code": "LAPTOPS",
+    "name": "Laptops",
+    "active": true,
+    "order": 11,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770150d"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    }
+   },
+   {
+    "code": "LCD_PROJECTOR",
+    "name": "Lcd Projector",
+    "active": true,
+    "order": 12,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770150e"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    }
+   },
+   {
+    "code": "PHOTOCOPIER",
+    "name": "Photocopier",
+    "active": true,
+    "order": 13,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770150f"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    }
+   },
+   {
+    "code": "PRINTER",
+    "name": "Printer",
+    "active": true,
+    "order": 14,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701510"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    }
+   },
+   {
+    "code": "SCANNER",
+    "name": "Scanner",
+    "active": true,
+    "order": 15,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701511"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    }
+   },
+   {
+    "code": "SIM_CARD",
+    "name": "Sim Card",
+    "active": true,
+    "order": 16,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701512"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    }
+   },
+   {
+    "code": "SMART_TV",
+    "name": "Smart TV",
+    "active": true,
+    "order": 17,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701513"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    }
+   },
+   {
+    "code": "SMS_COMMUNICATION",
+    "name": "SMS Communication",
+    "active": true,
+    "order": 18,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701514"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    }
+   },
+   {
+    "code": "SOFTWARE",
+    "name": "Software",
+    "active": true,
+    "order": 19,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701515"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    }
+   },
+   {
+    "code": "SYSTEM_SUBSCRIPTION",
+    "name": "System Subscription",
+    "active": true,
+    "order": 20,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701516"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    }
+   },
+   {
+    "code": "TABLET",
+    "name": "Tablet",
+    "active": true,
+    "order": 21,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701517"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    }
+   },
+   {
+    "code": "TABLETS",
+    "name": "Tablets",
+    "active": true,
+    "order": 22,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701518"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    }
+   },
+   {
+    "code": "TELEPHONE_LINE",
+    "name": "Telephone Line",
+    "active": true,
+    "order": 23,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701519"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    }
+   },
+   {
+    "code": "TOUCH_BOARD",
+    "name": "Touch Board",
+    "active": true,
+    "order": 24,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770151a"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    }
+   },
+   {
+    "code": "WHITE_SCREEN",
+    "name": "White Screen",
+    "active": true,
+    "order": 25,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770151b"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.521Z"
+    }
+   }
+  ],
+  "name": "TECHNOLOGY",
+  "order": 16,
+  "updatedAt": {
+   "$date": "2026-10-09T16:23:28.521Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "6ac91500736fd37fd5439a8f"
+  },
+  "code": "TUTORIALS",
+  "__v": 0,
+  "active": true,
+  "createdAt": {
+   "$date": "2026-10-09T16:23:28.531Z"
+  },
+  "items": [
+   {
+    "code": "FACE_TO_FACE_TUTORIALS",
+    "name": "Face-to-Face Tutorials",
+    "active": true,
+    "order": 0,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701537"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.531Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.531Z"
+    }
+   },
+   {
+    "code": "ONLINE_TUTORIALS",
+    "name": "Online Tutorials",
+    "active": true,
+    "order": 1,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701538"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.531Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.531Z"
+    }
+   }
+  ],
+  "name": "TUTORIALS",
+  "order": 17,
+  "updatedAt": {
+   "$date": "2026-10-09T16:23:28.531Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "6ac91500736fd37fd5439a91"
+  },
+  "code": "VOLUNTEER_HOURS",
+  "__v": 0,
+  "active": true,
+  "createdAt": {
+   "$date": "2026-10-09T16:23:28.549Z"
+  },
+  "items": [
+   {
+    "code": "CARPENTRY",
+    "name": "Carpentry",
+    "active": true,
+    "order": 0,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770153c"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.549Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.549Z"
+    }
+   },
+   {
+    "code": "ELECTRICAL_ELECTRONICS",
+    "name": "Electrical/electronics",
+    "active": true,
+    "order": 1,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770153d"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.549Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.549Z"
+    }
+   },
+   {
+    "code": "LANDSCAPING_GARDENING",
+    "name": "Landscaping/gardening",
+    "active": true,
+    "order": 2,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770153e"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.549Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.549Z"
+    }
+   },
+   {
+    "code": "MASONRY",
+    "name": "Masonry",
+    "active": true,
+    "order": 3,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770153f"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.549Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.549Z"
+    }
+   },
+   {
+    "code": "ORDINARY_LABOR",
+    "name": "Ordinary Labor",
+    "active": true,
+    "order": 4,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701540"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.549Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.549Z"
+    }
+   },
+   {
+    "code": "PAINTING",
+    "name": "Painting",
+    "active": true,
+    "order": 5,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701541"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.549Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.549Z"
+    }
+   },
+   {
+    "code": "PLUMBING",
+    "name": "Plumbing",
+    "active": true,
+    "order": 6,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701542"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.549Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.549Z"
+    }
+   },
+   {
+    "code": "READING_VOLUNTEER",
+    "name": "Reading Volunteer",
+    "active": true,
+    "order": 7,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701543"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.549Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.549Z"
+    }
+   }
+  ],
+  "name": "VOLUNTEER HOURS",
+  "order": 18,
+  "updatedAt": {
+   "$date": "2026-10-09T16:23:28.549Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "6ac91500736fd37fd5439a93"
+  },
+  "code": "WORK_IMMERSION",
+  "__v": 0,
+  "active": true,
+  "createdAt": {
+   "$date": "2026-10-09T16:23:28.555Z"
+  },
+  "items": [
+   {
+    "code": "AESTHETIC_WELLNESS_HUMAN_CARE",
+    "name": "Aesthetic, Wellness, & Human Care",
+    "active": true,
+    "order": 0,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770154d"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.555Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.555Z"
+    }
+   },
+   {
+    "code": "AGRI_FISHERY_BUSINESS_FOOD_INNOVATION",
+    "name": "Agri-Fishery Business & Food Innovation",
+    "active": true,
+    "order": 1,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770154e"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.555Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.555Z"
+    }
+   },
+   {
+    "code": "ARTISANRY_CREATIVE_ENTERPRISE",
+    "name": "Artisanry & Creative Enterprise",
+    "active": true,
+    "order": 2,
+    "_id": {
+     "$oid": "6ac91500ec5c98f65770154f"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.555Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.555Z"
+    }
+   },
+   {
+    "code": "AUTOMOTIVE_SMALL_ENGINE_TECHNOLOGIES",
+    "name": "Automotive & Small Engine Technologies",
+    "active": true,
+    "order": 3,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701550"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.555Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.555Z"
+    }
+   },
+   {
+    "code": "CONSTRUCTION_BUILDING_TECHNOLOGY",
+    "name": "Construction & Building Technology",
+    "active": true,
+    "order": 4,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701551"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.555Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.555Z"
+    }
+   },
+   {
+    "code": "CREATIVE_ARTS_DESIGN_TECHNOLOGIES",
+    "name": "Creative Arts & Design Technologies",
+    "active": true,
+    "order": 5,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701552"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.555Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.555Z"
+    }
+   },
+   {
+    "code": "HOSPITALITY_TOURISM",
+    "name": "Hospitality & Tourism",
+    "active": true,
+    "order": 6,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701553"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.555Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.555Z"
+    }
+   },
+   {
+    "code": "ICT_SUPPORT_COMPUTER_PROGRAMMING_TECHNOLOGIES",
+    "name": "ICT Support & Computer Programming Technologies",
+    "active": true,
+    "order": 7,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701554"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.555Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.555Z"
+    }
+   },
+   {
+    "code": "INDUSTRIAL_TECHNOLOGIES",
+    "name": "Industrial Technologies",
+    "active": true,
+    "order": 8,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701555"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.555Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.555Z"
+    }
+   },
+   {
+    "code": "MARITIME_TRANSPORT",
+    "name": "Maritime Transport",
+    "active": true,
+    "order": 9,
+    "_id": {
+     "$oid": "6ac91500ec5c98f657701556"
+    },
+    "createdAt": {
+     "$date": "2026-10-09T16:23:28.555Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-09T16:23:28.555Z"
+    }
+   }
+  ],
+  "name": "WORK IMMERSION",
+  "order": 19,
+  "updatedAt": {
+   "$date": "2026-10-09T16:23:28.555Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "6aca1ffc6d02351f8484b996"
+  },
+  "code": "LEGAL_SERVICES",
+  "name": "LEGAL SERVICES",
+  "items": [
+   {
+    "code": "LEGAL_CONSULTATION",
+    "name": "Legal Consultation",
+    "active": true,
+    "order": 0,
+    "_id": {
+     "$oid": "6aca20376d02351f8484b999"
+    },
+    "createdAt": {
+     "$date": "2026-10-10T11:23:35.755Z"
+    },
+    "updatedAt": {
+     "$date": "2026-10-10T11:23:35.755Z"
+    }
+   }
+  ],
+  "active": true,
+  "order": 0,
+  "createdAt": {
+   "$date": "2026-10-10T11:22:36.739Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-10T11:28:12.044Z"
+  },
+  "__v": 3
+ },
+ {
+  "_id": {
+   "$oid": "6b16479c0818d5d98c6258f5"
+  },
+  "code": "BEDDING_LINENS",
+  "name": "BEDDING & LINENS",
+  "items": [
+   {
+    "code": "BEDROLLS",
+    "name": "Bedrolls",
+    "active": true,
+    "order": 1,
+    "_id": {
+     "$oid": "6b1647bb0818d5d98c6258fe"
+    },
+    "createdAt": {
+     "$date": "2026-12-07T05:44:27.574Z"
+    },
+    "updatedAt": {
+     "$date": "2026-12-07T05:46:21.131Z"
+    }
+   },
+   {
+    "code": "PILLOWS",
+    "name": "Pillows",
+    "active": true,
+    "order": 2,
+    "_id": {
+     "$oid": "6b1647c40818d5d98c625906"
+    },
+    "createdAt": {
+     "$date": "2026-12-07T05:44:36.567Z"
+    },
+    "updatedAt": {
+     "$date": "2026-12-07T05:44:36.567Z"
+    }
+   },
+   {
+    "code": "BLANKETS",
+    "name": "Blankets",
+    "active": true,
+    "order": 2,
+    "_id": {
+     "$oid": "6b1649a20818d5d98c625a5c"
+    },
+    "createdAt": {
+     "$date": "2026-12-07T05:52:34.171Z"
+    },
+    "updatedAt": {
+     "$date": "2026-12-07T05:52:34.171Z"
+    }
+   }
+  ],
+  "active": true,
+  "order": 21,
+  "createdAt": {
+   "$date": "2026-12-07T05:43:56.942Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-07T05:52:34.172Z"
+  },
+  "__v": 5
+ }
+]

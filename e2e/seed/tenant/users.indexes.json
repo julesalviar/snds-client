@@ -1,0 +1,36 @@
+[
+ {
+  "key": {
+   "roles": 1
+  },
+  "name": "roles_1"
+ },
+ {
+  "key": {
+   "tags": 1
+  },
+  "name": "tags_1"
+ },
+ {
+  "key": {
+   "tags.$**": 1
+  },
+  "name": "tags.$**_1"
+ },
+ {
+  "key": {
+   "userName": 1
+  },
+  "name": "userName_1",
+  "background": true,
+  "unique": true
+ },
+ {
+  "key": {
+   "stakeholderKey": 1
+  },
+  "name": "stakeholderKey_1",
+  "unique": true,
+  "sparse": true
+ }
+]

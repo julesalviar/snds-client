@@ -1,0 +1,21 @@
+[
+ {
+  "_id": {
+   "$oid": "e2e0000000000000000000ff"
+  },
+  "tenantName": "E2E Testing",
+  "tenantCode": "e2e",
+  "active": true,
+  "production": false,
+  "url": "http://e2e.local:4300",
+  "region": "E2E TESTING",
+  "calendarType": "schoolYear",
+  "createdAt": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "__v": 0
+ }
+]

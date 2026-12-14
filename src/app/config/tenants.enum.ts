@@ -1,6 +1,8 @@
 export enum Tenant {
   COTABATO = 'cotabato',
   DEV = 'dev',
+  /** Full-stack e2e tests only: backend tenant database snds_e2e. */
+  E2E = 'e2e',
   GENSAN = 'gensan',
   KIDAPAWAN = 'kidapawan',
   KORONADAL = 'koronadal',

@@ -1,0 +1,25 @@
+[
+ {
+  "key": {
+   "schoolId": 1,
+   "schoolYear": 1
+  },
+  "name": "schoolId_1_schoolYear_1",
+  "background": true,
+  "unique": true
+ },
+ {
+  "key": {
+   "schoolYear": 1
+  },
+  "name": "schoolYear_1",
+  "background": true
+ },
+ {
+  "key": {
+   "schoolId": 1
+  },
+  "name": "schoolId_1",
+  "background": true
+ }
+]

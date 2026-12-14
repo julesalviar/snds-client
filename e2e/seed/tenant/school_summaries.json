@@ -1,0 +1,991 @@
+[
+ {
+  "_id": {
+   "$oid": "68f0ec5746348b5e3956dd3b"
+  },
+  "schoolYear": "2025-2026",
+  "schoolId": {
+   "$oid": "6854e7069f59b713df9e3057"
+  },
+  "__v": 0,
+  "accomplishmentPercentage": 32.04,
+  "aipCount": 7,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:07.512Z"
+  },
+  "engagementCount": 7,
+  "needCount": 25,
+  "totalEngagementQuantity": 17.3,
+  "totalNeedQuantity": 54,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:07.512Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec5746348b5e3956dd3c"
+  },
+  "schoolId": {
+   "$oid": "6854e7069f59b713df9e3057"
+  },
+  "schoolYear": "ALL_TIME",
+  "__v": 0,
+  "accomplishmentPercentage": 32.04,
+  "aipCount": 7,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:07.803Z"
+  },
+  "engagementCount": 7,
+  "needCount": 25,
+  "totalEngagementQuantity": 17.3,
+  "totalNeedQuantity": 54,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:07.803Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec5846348b5e3956dd3d"
+  },
+  "schoolYear": "ALL_TIME",
+  "schoolId": {
+   "$oid": "688a36572de00d91002119ef"
+  },
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:08.153Z"
+  },
+  "engagementCount": 0,
+  "needCount": 0,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 0,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:08.153Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec5846348b5e3956dd3e"
+  },
+  "schoolYear": "2025-2026",
+  "schoolId": {
+   "$oid": "688a3828b5f2ed041f3150ec"
+  },
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:08.489Z"
+  },
+  "engagementCount": 0,
+  "needCount": 2,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 501,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:08.489Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec5846348b5e3956dd3f"
+  },
+  "schoolYear": "ALL_TIME",
+  "schoolId": {
+   "$oid": "688a3828b5f2ed041f3150ec"
+  },
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:08.767Z"
+  },
+  "engagementCount": 0,
+  "needCount": 2,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 501,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:08.767Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec5946348b5e3956dd40"
+  },
+  "schoolYear": "ALL_TIME",
+  "schoolId": {
+   "$oid": "688b3afc5d35b4fb9b4f2df6"
+  },
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:09.105Z"
+  },
+  "engagementCount": 0,
+  "needCount": 0,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 0,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:09.105Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec5946348b5e3956dd41"
+  },
+  "schoolId": {
+   "$oid": "68d3e47bb4e6005c3d2ed213"
+  },
+  "schoolYear": "ALL_TIME",
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:09.443Z"
+  },
+  "engagementCount": 0,
+  "needCount": 0,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 0,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:09.443Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec5946348b5e3956dd42"
+  },
+  "schoolId": {
+   "$oid": "68db302122ce41d50ffde6b6"
+  },
+  "schoolYear": "ALL_TIME",
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:09.793Z"
+  },
+  "engagementCount": 0,
+  "needCount": 0,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 0,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:09.793Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec5a46348b5e3956dd43"
+  },
+  "schoolId": {
+   "$oid": "68db31b522ce41d50ffde72c"
+  },
+  "schoolYear": "ALL_TIME",
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:10.134Z"
+  },
+  "engagementCount": 0,
+  "needCount": 0,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 0,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:10.134Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec5a46348b5e3956dd44"
+  },
+  "schoolId": {
+   "$oid": "68db4a7622ce41d50ffdeb6f"
+  },
+  "schoolYear": "ALL_TIME",
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:10.478Z"
+  },
+  "engagementCount": 0,
+  "needCount": 0,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 0,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:10.478Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec5a46348b5e3956dd45"
+  },
+  "schoolId": {
+   "$oid": "68db720e22ce41d50ffdef6a"
+  },
+  "schoolYear": "2025-2026",
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:10.836Z"
+  },
+  "engagementCount": 0,
+  "needCount": 5,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 112,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:10.836Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec5b46348b5e3956dd46"
+  },
+  "schoolYear": "ALL_TIME",
+  "schoolId": {
+   "$oid": "68db720e22ce41d50ffdef6a"
+  },
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:11.111Z"
+  },
+  "engagementCount": 0,
+  "needCount": 5,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 112,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:11.111Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec5b46348b5e3956dd47"
+  },
+  "schoolYear": "ALL_TIME",
+  "schoolId": {
+   "$oid": "68db763522ce41d50ffdf022"
+  },
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:11.467Z"
+  },
+  "engagementCount": 0,
+  "needCount": 0,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 0,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:11.467Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec5b46348b5e3956dd48"
+  },
+  "schoolId": {
+   "$oid": "68db8c0322ce41d50ffdf087"
+  },
+  "schoolYear": "ALL_TIME",
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:11.819Z"
+  },
+  "engagementCount": 0,
+  "needCount": 0,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 0,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:11.819Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec5c46348b5e3956dd49"
+  },
+  "schoolId": {
+   "$oid": "68db8fd322ce41d50ffdf0bc"
+  },
+  "schoolYear": "ALL_TIME",
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:12.160Z"
+  },
+  "engagementCount": 0,
+  "needCount": 0,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 0,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:12.160Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec5c46348b5e3956dd4a"
+  },
+  "schoolId": {
+   "$oid": "68dc037f22ce41d50ffdf2be"
+  },
+  "schoolYear": "ALL_TIME",
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:12.503Z"
+  },
+  "engagementCount": 0,
+  "needCount": 0,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 0,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:12.503Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec5c46348b5e3956dd4b"
+  },
+  "schoolId": {
+   "$oid": "68dc7bcf22ce41d50ffdf40d"
+  },
+  "schoolYear": "ALL_TIME",
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:12.842Z"
+  },
+  "engagementCount": 0,
+  "needCount": 0,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 0,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:12.842Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec5d46348b5e3956dd4c"
+  },
+  "schoolYear": "ALL_TIME",
+  "schoolId": {
+   "$oid": "68dc84f522ce41d50ffdf43b"
+  },
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:13.184Z"
+  },
+  "engagementCount": 0,
+  "needCount": 0,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 0,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:13.184Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec5d46348b5e3956dd4d"
+  },
+  "schoolId": {
+   "$oid": "68dd0692f5aebe60da44a185"
+  },
+  "schoolYear": "2025-2026",
+  "__v": 0,
+  "accomplishmentPercentage": 66.67,
+  "aipCount": 1,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:13.521Z"
+  },
+  "engagementCount": 1,
+  "needCount": 1,
+  "totalEngagementQuantity": 2,
+  "totalNeedQuantity": 3,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:13.521Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec5d46348b5e3956dd4e"
+  },
+  "schoolYear": "ALL_TIME",
+  "schoolId": {
+   "$oid": "68dd0692f5aebe60da44a185"
+  },
+  "__v": 0,
+  "accomplishmentPercentage": 66.67,
+  "aipCount": 1,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:13.804Z"
+  },
+  "engagementCount": 1,
+  "needCount": 1,
+  "totalEngagementQuantity": 2,
+  "totalNeedQuantity": 3,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:13.804Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec5e46348b5e3956dd4f"
+  },
+  "schoolYear": "ALL_TIME",
+  "schoolId": {
+   "$oid": "68dd0bcef5aebe60da44a1f1"
+  },
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:14.143Z"
+  },
+  "engagementCount": 0,
+  "needCount": 0,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 0,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:14.143Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec5e46348b5e3956dd50"
+  },
+  "schoolId": {
+   "$oid": "68dd0f69f5aebe60da44a2e9"
+  },
+  "schoolYear": "2025-2026",
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:14.499Z"
+  },
+  "engagementCount": 0,
+  "needCount": 1,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 10,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:14.499Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec5e46348b5e3956dd51"
+  },
+  "schoolId": {
+   "$oid": "68dd0f69f5aebe60da44a2e9"
+  },
+  "schoolYear": "ALL_TIME",
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:14.794Z"
+  },
+  "engagementCount": 0,
+  "needCount": 1,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 10,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:14.794Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec5f46348b5e3956dd52"
+  },
+  "schoolId": {
+   "$oid": "68de1795f5aebe60da44aafd"
+  },
+  "schoolYear": "ALL_TIME",
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:15.127Z"
+  },
+  "engagementCount": 0,
+  "needCount": 0,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 0,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:15.127Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec5f46348b5e3956dd53"
+  },
+  "schoolId": {
+   "$oid": "68de21fff5aebe60da44ab26"
+  },
+  "schoolYear": "2025-2026",
+  "__v": 0,
+  "accomplishmentPercentage": 31.25,
+  "aipCount": 1,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:15.467Z"
+  },
+  "engagementCount": 1,
+  "needCount": 3,
+  "totalEngagementQuantity": 5,
+  "totalNeedQuantity": 16,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:15.467Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec5f46348b5e3956dd54"
+  },
+  "schoolId": {
+   "$oid": "68de21fff5aebe60da44ab26"
+  },
+  "schoolYear": "ALL_TIME",
+  "__v": 0,
+  "accomplishmentPercentage": 31.25,
+  "aipCount": 1,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:15.742Z"
+  },
+  "engagementCount": 1,
+  "needCount": 3,
+  "totalEngagementQuantity": 5,
+  "totalNeedQuantity": 16,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:15.742Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec6046348b5e3956dd55"
+  },
+  "schoolId": {
+   "$oid": "68de3f20f5aebe60da44afcb"
+  },
+  "schoolYear": "2025-2026",
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:16.080Z"
+  },
+  "engagementCount": 0,
+  "needCount": 1,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 100,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:16.080Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec6046348b5e3956dd56"
+  },
+  "schoolYear": "ALL_TIME",
+  "schoolId": {
+   "$oid": "68de3f20f5aebe60da44afcb"
+  },
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:16.363Z"
+  },
+  "engagementCount": 0,
+  "needCount": 1,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 100,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:16.363Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec6046348b5e3956dd57"
+  },
+  "schoolId": {
+   "$oid": "68de6379f5aebe60da44b1ef"
+  },
+  "schoolYear": "2025-2026",
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:16.700Z"
+  },
+  "engagementCount": 0,
+  "needCount": 3,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 78,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:16.700Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec6146348b5e3956dd58"
+  },
+  "schoolId": {
+   "$oid": "68de6379f5aebe60da44b1ef"
+  },
+  "schoolYear": "ALL_TIME",
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:16.985Z"
+  },
+  "engagementCount": 0,
+  "needCount": 3,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 78,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:16.985Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec6146348b5e3956dd59"
+  },
+  "schoolYear": "2025-2026",
+  "schoolId": {
+   "$oid": "68e3968929c2beb27a9b6d08"
+  },
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:17.330Z"
+  },
+  "engagementCount": 0,
+  "needCount": 4,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 107,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:17.330Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec6146348b5e3956dd5a"
+  },
+  "schoolId": {
+   "$oid": "68e3968929c2beb27a9b6d08"
+  },
+  "schoolYear": "ALL_TIME",
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:17.614Z"
+  },
+  "engagementCount": 0,
+  "needCount": 4,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 107,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:17.614Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec6246348b5e3956dd5b"
+  },
+  "schoolYear": "ALL_TIME",
+  "schoolId": {
+   "$oid": "68e5f6d6bb13d216db5808a2"
+  },
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:17.962Z"
+  },
+  "engagementCount": 0,
+  "needCount": 0,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 0,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:17.962Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec6246348b5e3956dd5c"
+  },
+  "schoolYear": "2025-2026",
+  "schoolId": {
+   "$oid": "68eb95ed7b99d1ac41eb0920"
+  },
+  "__v": 0,
+  "accomplishmentPercentage": 100,
+  "aipCount": 1,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:18.316Z"
+  },
+  "engagementCount": 1,
+  "needCount": 1,
+  "totalEngagementQuantity": 1,
+  "totalNeedQuantity": 1,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:18.316Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec6246348b5e3956dd5d"
+  },
+  "schoolId": {
+   "$oid": "68eb95ed7b99d1ac41eb0920"
+  },
+  "schoolYear": "ALL_TIME",
+  "__v": 0,
+  "accomplishmentPercentage": 100,
+  "aipCount": 1,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:18.629Z"
+  },
+  "engagementCount": 1,
+  "needCount": 1,
+  "totalEngagementQuantity": 1,
+  "totalNeedQuantity": 1,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:18.629Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec6346348b5e3956dd5e"
+  },
+  "schoolId": {
+   "$oid": "68ecf9778667c12bafa8b68c"
+  },
+  "schoolYear": "ALL_TIME",
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:18.977Z"
+  },
+  "engagementCount": 0,
+  "needCount": 0,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 0,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:18.977Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec6346348b5e3956dd5f"
+  },
+  "schoolYear": "ALL_TIME",
+  "schoolId": {
+   "$oid": "68edf7b41fe73983f94e83c9"
+  },
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:19.318Z"
+  },
+  "engagementCount": 0,
+  "needCount": 0,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 0,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:19.318Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec6346348b5e3956dd60"
+  },
+  "schoolId": {
+   "$oid": "68ef185ce102a395ef104f34"
+  },
+  "schoolYear": "ALL_TIME",
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:19.653Z"
+  },
+  "engagementCount": 0,
+  "needCount": 0,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 0,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:19.653Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec6446348b5e3956dd61"
+  },
+  "schoolId": {
+   "$oid": "68ef1e4ee102a395ef105080"
+  },
+  "schoolYear": "ALL_TIME",
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:19.983Z"
+  },
+  "engagementCount": 0,
+  "needCount": 0,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 0,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:19.983Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec6446348b5e3956dd62"
+  },
+  "schoolYear": "2025-2026",
+  "schoolId": {
+   "$oid": "68ef4d43e102a395ef10693e"
+  },
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:20.315Z"
+  },
+  "engagementCount": 0,
+  "needCount": 10,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 391,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:20.315Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec6446348b5e3956dd63"
+  },
+  "schoolId": {
+   "$oid": "68ef4d43e102a395ef10693e"
+  },
+  "schoolYear": "ALL_TIME",
+  "__v": 0,
+  "accomplishmentPercentage": 0,
+  "aipCount": 0,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:20.585Z"
+  },
+  "engagementCount": 0,
+  "needCount": 10,
+  "totalEngagementQuantity": 0,
+  "totalNeedQuantity": 391,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:20.585Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec6546348b5e3956dd64"
+  },
+  "schoolYear": "2025-2026",
+  "schoolId": {
+   "$oid": "68f06a8de102a395ef109668"
+  },
+  "__v": 0,
+  "accomplishmentPercentage": 100,
+  "aipCount": 1,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:20.925Z"
+  },
+  "engagementCount": 1,
+  "needCount": 1,
+  "totalEngagementQuantity": 5,
+  "totalNeedQuantity": 5,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:20.925Z"
+  },
+  "version": 1
+ },
+ {
+  "_id": {
+   "$oid": "68f0ec6546348b5e3956dd65"
+  },
+  "schoolId": {
+   "$oid": "68f06a8de102a395ef109668"
+  },
+  "schoolYear": "ALL_TIME",
+  "__v": 0,
+  "accomplishmentPercentage": 100,
+  "aipCount": 1,
+  "createdAt": {
+   "$date": "2025-10-16T13:00:21.194Z"
+  },
+  "engagementCount": 1,
+  "needCount": 1,
+  "totalEngagementQuantity": 5,
+  "totalNeedQuantity": 5,
+  "updatedAt": {
+   "$date": "2025-10-16T13:00:21.194Z"
+  },
+  "version": 1
+ }
+]

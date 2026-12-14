@@ -1,0 +1,92 @@
+[
+ {
+  "_id": {
+   "$oid": "6a1c48b0d77500ae5dc3de92"
+  },
+  "key": "aipLock",
+  "value": {
+   "schoolYears": [
+    "2025-2026"
+   ],
+   "locked": true,
+   "scheduledLockAt": null,
+   "scheduleSuppressed": false
+  },
+  "active": true,
+  "createdAt": {
+   "$date": "2026-05-31T14:41:52.773Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-31T14:54:41.805Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a3000478f650e8f8d209f6a"
+  },
+  "key": "openrouterAi",
+  "active": true,
+  "value": {
+   "defaultModelRef": "seedream-4-5",
+   "features": {
+    "announcement.generate": {
+     "modelRef": "gemini-3.1-flash-image-preview"
+    }
+   }
+  }
+ },
+ {
+  "_id": {
+   "$oid": "6a3ad0e62e73318d9782205c"
+  },
+  "key": "activeVisitorExcludeLocalDev",
+  "value": {
+   "excludeLocalhost": true,
+   "excludeDeveloperTesting": false
+  },
+  "active": true
+ },
+ {
+  "_id": {
+   "$oid": "6a559f0416decf7925560d07"
+  },
+  "key": "activePartnersWidget",
+  "__v": 0,
+  "active": true,
+  "createdAt": {
+   "$date": "2026-07-14T02:29:21.642Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-14T02:29:21.642Z"
+  },
+  "value": {
+   "minEngagementAmount": 0,
+   "defaultSchoolYear": null,
+   "excludedTagKeys": [],
+   "excludedSectors": [],
+   "excludePreInstalledStakeholders": true,
+   "rotateIntervalSeconds": 6
+  }
+ },
+ {
+  "_id": {
+   "$oid": "6a657c33534c53f3b31aed62"
+  },
+  "key": "schoolNeedLock",
+  "__v": 0,
+  "active": true,
+  "createdAt": {
+   "$date": "2026-07-26T03:17:07.060Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-29T10:17:57.937Z"
+  },
+  "value": {
+   "schoolYears": {
+    "2025-2026": "2026-07-25T16:00:00.000Z",
+    "2027-2028": "2028-07-15T16:00:00.000Z"
+   }
+  }
+ }
+]

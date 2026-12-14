@@ -1,0 +1,59 @@
+[
+ {
+  "_id": {
+   "$oid": "695e784ddcdf21aa0fcd3a6f"
+  },
+  "modelName": "Engagement",
+  "queries": [
+   {
+    "type": "find",
+    "filter": {
+     "schoolYear": "{{schoolYear}}",
+     "schoolId": "{{schoolId}}"
+    },
+    "populate": [
+     {
+      "path": "schoolNeedId",
+      "select": "personnelBeneficiaries studentBeneficiaries specificContribution contributionType"
+     },
+     {
+      "path": "stakeholderUserId",
+      "select": "name contactNumber sector subsector"
+     }
+    ],
+    "sort": {},
+    "skip": {},
+    "limit": {}
+   }
+  ]
+ },
+ {
+  "_id": {
+   "$oid": "6a25850b92fa5463b320522f"
+  },
+  "modelName": "Engagement",
+  "queries": [
+   {
+    "type": "find",
+    "filter": {
+     "schoolYear": "{{schoolYear}}"
+    },
+    "populate": [
+     {
+      "path": "schoolId",
+      "select": "schoolName"
+     },
+     {
+      "path": "schoolNeedId",
+      "select": "personnelBeneficiaries studentBeneficiaries specificContribution contributionType"
+     },
+     {
+      "path": "stakeholderUserId",
+      "select": "name contactNumber sector subsector"
+     }
+    ]
+   }
+  ],
+  "__v": 0
+ }
+]

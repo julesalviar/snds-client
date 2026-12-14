@@ -1,0 +1,1311 @@
+[
+ {
+  "_id": {
+   "$oid": "68d025c416dc19b7fff5006a"
+  },
+  "key": "region",
+  "value": [
+   {
+    "name": "National Capital Region",
+    "code": "NCR",
+    "active": false,
+    "display": false,
+    "divisions": [
+     {
+      "name": "Caloocan City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Las Piñas City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Makati City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Malabon City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Mandaluyong City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Manila",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Marikina City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Muntinlupa City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Navotas City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Parañaque City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Pasay City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Pasig City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Quezon City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "San Juan City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Taguig City – Pateros",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Valenzuela City",
+      "active": false,
+      "display": false
+     }
+    ]
+   },
+   {
+    "name": "Cordillera Administrative Region",
+    "code": "CAR",
+    "active": false,
+    "display": false,
+    "divisions": [
+     {
+      "name": "Abra",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Apayao",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Baguio City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Ifugao",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Kalinga",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Mountain Province",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Tabuk City",
+      "active": false,
+      "display": false
+     }
+    ]
+   },
+   {
+    "name": "Ilocos Region",
+    "code": "Region I",
+    "active": false,
+    "display": false,
+    "divisions": [
+     {
+      "name": "Ilocos Norte",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Ilocos Sur",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "La Union",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Pangasinan I",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Pangasinan II",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Alaminos City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Batac City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Candon City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Dagupan City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Laoag City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "San Carlos City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "San Fernando City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Urdaneta City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Vigan City",
+      "active": false,
+      "display": false
+     }
+    ]
+   },
+   {
+    "name": "Cagayan Valley",
+    "code": "Region II",
+    "active": false,
+    "display": false,
+    "divisions": [
+     {
+      "name": "Batanes",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Cagayan",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Isabela",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Nueva Vizcaya",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Quirino",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Cauayan City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Ilagan City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Santiago City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Tuguegarao City",
+      "active": false,
+      "display": false
+     }
+    ]
+   },
+   {
+    "name": "Central Luzon",
+    "code": "Region III",
+    "active": false,
+    "display": false,
+    "divisions": [
+     {
+      "name": "Aurora",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Bataan",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Bulacan",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Nueva Ecija",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Pampanga",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Tarlac",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Zambales",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Angeles City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Balanga City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Cabanatuan City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Gapan City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Malolos City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Olongapo City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Palayan City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "San Fernando City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "San Jose City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Tarlac City",
+      "active": false,
+      "display": false
+     }
+    ]
+   },
+   {
+    "name": "CALABARZON",
+    "code": "Region IV-A",
+    "active": false,
+    "display": false,
+    "divisions": [
+     {
+      "name": "Batangas",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Cavite",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Laguna",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Quezon",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Rizal",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Antipolo City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Batangas City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Lipa City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Lucena City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "San Pablo City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Tanauan City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Trece Martires City",
+      "active": false,
+      "display": false
+     }
+    ]
+   },
+   {
+    "name": "MIMAROPA",
+    "code": "Region IV-B",
+    "active": false,
+    "display": false,
+    "divisions": [
+     {
+      "name": "Marinduque",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Occidental Mindoro",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Oriental Mindoro",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Palawan",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Romblon",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Puerto Princesa City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Calapan City",
+      "active": false,
+      "display": false
+     }
+    ]
+   },
+   {
+    "name": "Bicol Region",
+    "code": "Region V",
+    "active": false,
+    "display": false,
+    "divisions": [
+     {
+      "name": "Albay",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Camarines Norte",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Camarines Sur",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Catanduanes",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Masbate",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Sorsogon",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Iriga City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Ligao City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Naga City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Tabaco City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Masbate City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Sorsogon City",
+      "active": false,
+      "display": false
+     }
+    ]
+   },
+   {
+    "name": "Western Visayas",
+    "code": "Region VI",
+    "active": false,
+    "display": false,
+    "divisions": [
+     {
+      "name": "Aklan",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Antique",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Capiz",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Guimaras",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Iloilo",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Negros Occidental",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Bacolod City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Bago City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Cadiz City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Escalante City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Himamaylan City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Kabankalan City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "La Carlota City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Passi City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Roxas City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "San Carlos City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Sagay City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Silay City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Sipalay City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Talisay City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Victorias City",
+      "active": false,
+      "display": false
+     }
+    ]
+   },
+   {
+    "name": "Central Visayas",
+    "code": "Region VII",
+    "active": false,
+    "display": false,
+    "divisions": [
+     {
+      "name": "Bohol",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Cebu",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Negros Oriental",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Siquijor",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Cebu City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Lapu-Lapu City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Mandaue City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Tagbilaran City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Bayawan City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Bais City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Canlaon City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Dumaguete City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Guihulngan City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Tanjay City",
+      "active": false,
+      "display": false
+     }
+    ]
+   },
+   {
+    "name": "Eastern Visayas",
+    "code": "Region VIII",
+    "active": false,
+    "display": false,
+    "divisions": [
+     {
+      "name": "Biliran",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Eastern Samar",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Leyte",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Northern Samar",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Samar",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Southern Leyte",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Baybay City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Borongan City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Calbayog City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Catbalogan City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Maasin City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Ormoc City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Tacloban City",
+      "active": false,
+      "display": false
+     }
+    ]
+   },
+   {
+    "name": "Zamboanga Peninsula",
+    "code": "Region IX",
+    "active": false,
+    "display": false,
+    "divisions": [
+     {
+      "name": "Zamboanga del Norte",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Zamboanga del Sur",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Zamboanga Sibugay",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Dapitan City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Dipolog City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Pagadian City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Zamboanga City",
+      "active": false,
+      "display": false
+     }
+    ]
+   },
+   {
+    "name": "Northern Mindanao",
+    "code": "Region X",
+    "active": false,
+    "display": false,
+    "divisions": [
+     {
+      "name": "Bukidnon",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Camiguin",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Lanao del Norte",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Misamis Occidental",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Misamis Oriental",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Cagayan de Oro City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "El Salvador City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Gingoog City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Iligan City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Malaybalay City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Oroquieta City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Ozamiz City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Tangub City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Valencia City",
+      "active": false,
+      "display": false
+     }
+    ]
+   },
+   {
+    "name": "Davao Region",
+    "code": "Region XI",
+    "active": true,
+    "display": true,
+    "divisions": [
+     {
+      "name": "Davao del Norte",
+      "active": true,
+      "display": true
+     },
+     {
+      "name": "Davao del Sur",
+      "active": true,
+      "display": true
+     },
+     {
+      "name": "Davao Oriental",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Davao Occidental",
+      "active": true,
+      "display": true
+     },
+     {
+      "name": "Compostela Valley",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Davao City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Panabo City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Tagum City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Island Garden City of Samal",
+      "active": false,
+      "display": false
+     }
+    ]
+   },
+   {
+    "name": "SOCCSKSARGEN",
+    "code": "Region XII",
+    "active": true,
+    "display": true,
+    "divisions": [
+     {
+      "name": "Cotabato",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Sarangani",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "South Cotabato",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Sultan Kudarat",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "General Santos City",
+      "clusters": [
+       "DISTRICT 1",
+       "DISTRICT 2",
+       "DISTRICT 3",
+       "DISTRICT 4",
+       "DISTRICT 5",
+       "DISTRICT 6",
+       "DISTRICT 7",
+       "DISTRICT 8",
+       "DISTRICT 9",
+       "DISTRICT 10"
+      ],
+      "active": true,
+      "display": true
+     },
+     {
+      "name": "Kidapawan City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Koronadal City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Tacurong City",
+      "active": true,
+      "display": true,
+      "clusters": [
+       "CENTRAL",
+       "NORTH",
+       "EAST",
+       "WEST",
+       "SOUTH"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Caraga",
+    "code": "Region XIII",
+    "active": false,
+    "display": false,
+    "divisions": [
+     {
+      "name": "Agusan del Norte",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Agusan del Sur",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Dinagat Islands",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Surigao del Norte",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Surigao del Sur",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Bislig City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Bayugan City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Butuan City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Cabadbaran City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Surigao City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Tandag City",
+      "active": false,
+      "display": false
+     }
+    ]
+   },
+   {
+    "name": "Bangsamoro Autonomous Region in Muslim Mindanao",
+    "code": "BARMM",
+    "active": false,
+    "display": false,
+    "divisions": [
+     {
+      "name": "Basilan",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Lanao del Sur",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Maguindanao",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Sulu",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Tawi-Tawi",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Cotabato City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Lamitan City",
+      "active": false,
+      "display": false
+     },
+     {
+      "name": "Marawi City",
+      "active": false,
+      "display": false
+     }
+    ]
+   },
+   {
+    "name": "PRACTICE SITE",
+    "code": "DEV",
+    "active": false,
+    "display": false
+   }
+  ],
+  "active": true
+ },
+ {
+  "_id": {
+   "$oid": "68d54ddc16dc19b7fff5008f"
+  },
+  "key": "units",
+  "value": [
+   "Bags",
+   "Board Feet",
+   "Bottles",
+   "Boxes",
+   "Cans",
+   "Classrooms",
+   "Cubic Feet",
+   "Cubic Meters",
+   "Feet",
+   "Gallons",
+   "Hectares",
+   "Hours",
+   "Kilograms",
+   "Learners",
+   "Lengths",
+   "Linear Meters",
+   "Liters",
+   "Lots",
+   "Months",
+   "Meters",
+   "Packs",
+   "Pairs",
+   "Personnel",
+   "Pieces",
+   "Pints",
+   "Reams",
+   "Rolls",
+   "Sacks",
+   "Sets",
+   "Sheets",
+   "Square Meters",
+   "Spans",
+   "Units"
+  ],
+  "active": true
+ },
+ {
+  "_id": {
+   "$oid": "68d54e6916dc19b7fff50090"
+  },
+  "key": "pillars",
+  "value": [
+   "Access",
+   "Equity",
+   "Governance (enabling mechanism)",
+   "Learners Resiliency & Well-Being",
+   "Quality"
+  ],
+  "active": false
+ },
+ {
+  "_id": {
+   "$oid": "68df1c0e16dc19b7fff500d9"
+  },
+  "key": "schoolOffering",
+  "value": [
+   "Elementary",
+   "Junior High School",
+   "Complete High School (Junior & Senior)",
+   "Stand Alone Senior High School",
+   "Integrated School"
+  ],
+  "active": true
+ },
+ {
+  "_id": {
+   "$oid": "6941627b7ab07c0f2a203f12"
+  },
+  "key": "sector",
+  "value": [
+   {
+    "Private Sector": [
+     "Alumni Association",
+     "Corporate Foundation",
+     "Private Company",
+     "Private Individual",
+     "Private School",
+     "PTA"
+    ]
+   },
+   {
+    "Public Sector": [
+     "Congress",
+     "Government-Owned and Controlled Corporation",
+     "E2E Stakeholder 040",
+     "LGU - City",
+     "LGU - Municipality",
+     "LGU - Province",
+     "National Government Agency",
+     "Senate",
+     "State University"
+    ]
+   },
+   {
+    "Civil Society Organization": [
+     "Cooperative",
+     "Faith-Based Organization",
+     "Media Association",
+     "Non-Government Organization",
+     "Peoples Organization",
+     "Professional Association",
+     "Trade Unions"
+    ]
+   },
+   {
+    "International": [
+     "Foreign Government",
+     "International Non-Government Organization"
+    ]
+   }
+  ],
+  "active": true
+ },
+ {
+  "_id": {
+   "$oid": "694f211f7ab07c0f2a203f4c"
+  },
+  "key": "projectCategory",
+  "value": [
+   "Adopt-a-School",
+   "Brigada Eskwela",
+   "Grant"
+  ],
+  "active": true
+ },
+ {
+  "_id": {
+   "$oid": "694fc87c163b9fce72b30f25"
+  },
+  "key": "agreementType",
+  "value": [
+   "Memorandom of Agreement",
+   "Memorandom of Understanding",
+   "Deed of Donation",
+   "Usufruct"
+  ],
+  "active": true
+ }
+]

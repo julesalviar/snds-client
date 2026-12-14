@@ -1,12 +1,8 @@
 import {Tenant} from "./tenants.enum";
 import {Injectable} from "@angular/core";
 
-@Injectable({
-  providedIn: 'root'
-})
-export class TenantService {
-  getCurrentDomainTenant(): Tenant {
-    const domain = window.location.hostname;
+/** Maps a hostname to its tenant. Unknown hosts fall back to DEV. */
+export function resolveTenantFromHostname(domain: string): Tenant {
     switch (domain) {
       case 'cotabato.local' :
       case 'cotabato.mysnds.com':
@@ -48,11 +44,20 @@ export class TenantService {
       case 'davaooccidental.mysnds.com':
       case 'sdodavaooccidental.mysnds.com':
         return Tenant.DAVAO_OCCIDENTAL;
+      case 'e2e.local':
+        return Tenant.E2E;
       case 'dev.local':
       case 'dev.mysnds.com':
       default:
         return Tenant.DEV;
     }
-  }
 }
 
+@Injectable({
+  providedIn: 'root'
+})
+export class TenantService {
+  getCurrentDomainTenant(): Tenant {
+    return resolveTenantFromHostname(window.location.hostname);
+  }
+}

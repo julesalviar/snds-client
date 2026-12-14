@@ -1,0 +1,18 @@
+[
+ {
+  "key": {
+   "name": 1
+  },
+  "name": "name_1",
+  "background": true,
+  "unique": true
+ },
+ {
+  "key": {
+   "code": 1
+  },
+  "name": "code_1",
+  "background": true,
+  "unique": true
+ }
+]

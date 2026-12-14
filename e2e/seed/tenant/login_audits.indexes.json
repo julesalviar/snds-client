@@ -1,0 +1,38 @@
+[
+ {
+  "key": {
+   "tenantCode": 1,
+   "createdAt": -1
+  },
+  "name": "tenantCode_1_createdAt_-1"
+ },
+ {
+  "key": {
+   "userId": 1,
+   "createdAt": -1
+  },
+  "name": "userId_1_createdAt_-1"
+ },
+ {
+  "key": {
+   "clientIp": 1,
+   "outcome": 1,
+   "createdAt": -1
+  },
+  "name": "clientIp_1_outcome_1_createdAt_-1"
+ },
+ {
+  "key": {
+   "attemptedUserName": 1,
+   "createdAt": -1
+  },
+  "name": "attemptedUserName_1_createdAt_-1"
+ },
+ {
+  "key": {
+   "clientIp": 1,
+   "createdAt": -1
+  },
+  "name": "clientIp_1_createdAt_-1"
+ }
+]

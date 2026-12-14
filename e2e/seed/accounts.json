@@ -1,0 +1,83 @@
+{
+  "password": "E2eTest!2026",
+  "accounts": [
+    {
+      "key": "systemAdmin",
+      "userName": "e2e.systemadmin",
+      "email": "e2e.systemadmin@e2e.test",
+      "activeRole": "systemAdmin",
+      "roles": [
+        "systemAdmin"
+      ]
+    },
+    {
+      "key": "divisionAdmin",
+      "userName": "e2e.divisionadmin",
+      "email": "e2e.divisionadmin@e2e.test",
+      "activeRole": "divisionAdmin",
+      "roles": [
+        "divisionAdmin"
+      ]
+    },
+    {
+      "key": "schoolAdmin",
+      "userName": "e2e.schooladmin",
+      "email": "e2e.schooladmin@e2e.test",
+      "activeRole": "schoolAdmin",
+      "roles": [
+        "schoolAdmin"
+      ]
+    },
+    {
+      "key": "stakeholder",
+      "userName": "e2e.stakeholder",
+      "email": "e2e.stakeholder@e2e.test",
+      "activeRole": "stakeholder",
+      "roles": [
+        "stakeholder"
+      ]
+    },
+    {
+      "key": "programHolder",
+      "userName": "e2e.programholder",
+      "email": "e2e.programholder@e2e.test",
+      "activeRole": "programHolder",
+      "roles": [
+        "programHolder"
+      ]
+    },
+    {
+      "key": "officeAdmin",
+      "userName": "e2e.officeadmin",
+      "email": "e2e.officeadmin@e2e.test",
+      "activeRole": "officeAdmin",
+      "roles": [
+        "officeAdmin"
+      ]
+    },
+    {
+      "key": "officeAdminAssistant",
+      "userName": "e2e.officeadminassistant",
+      "email": "e2e.officeadminassistant@e2e.test",
+      "activeRole": "officeAdminAssistant",
+      "roles": [
+        "officeAdminAssistant"
+      ]
+    },
+    {
+      "key": "multiRole",
+      "userName": "e2e.multirole",
+      "email": "e2e.multirole@e2e.test",
+      "activeRole": "divisionAdmin",
+      "roles": [
+        "divisionAdmin",
+        "stakeholder",
+        "systemAdmin",
+        "officeAdmin",
+        "programHolder",
+        "officeAdminAssistant",
+        "schoolAdmin"
+      ]
+    }
+  ]
+}

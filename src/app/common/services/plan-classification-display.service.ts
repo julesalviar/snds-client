@@ -16,7 +16,7 @@ export class PlanClassificationDisplayService {
 
   private get useGensanDisplay(): boolean {
     const t = this.tenantService.getCurrentDomainTenant();
-    return t === Tenant.GENSAN || t === Tenant.DEV;
+    return t === Tenant.GENSAN || t === Tenant.DEV || t === Tenant.E2E;
   }
 
   /** Display text for a classification value (e.g. in table cells and dropdowns). */

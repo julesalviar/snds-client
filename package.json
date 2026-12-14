@@ -18,7 +18,11 @@
     "test:coverage": "ng test --watch=false --browsers=ChromeHeadless --code-coverage",
     "e2e": "playwright test",
     "e2e:ui": "playwright test --ui",
-    "e2e:report": "playwright show-report"
+    "e2e:report": "playwright show-report",
+    "e2e:full": "playwright test --config playwright.full.config.ts",
+    "e2e:preflight": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON e2e/full/preflight-cli.ts",
+    "e2e:db": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON e2e/full/db-cli.ts",
+    "e2e:setup": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON e2e/full/setup-cli.ts"
   },
   "private": true,
   "dependencies": {

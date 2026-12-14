@@ -1,0 +1,107 @@
+[
+ {
+  "_id": {
+   "$oid": "6991a24e6988a054d438bd8a"
+  },
+  "name": "Araling Panlipunan",
+  "division": "Curriculum Implementation Division",
+  "createdAt": {
+   "$date": "2026-02-15T10:39:10.073Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-16T09:32:30.527Z"
+  },
+  "__v": 0,
+  "code": "CID - Araling Panlipunan"
+ },
+ {
+  "_id": {
+   "$oid": "6991b389b912c89e1be41309"
+  },
+  "name": "English",
+  "division": "Curriculum Implementation Division",
+  "createdAt": {
+   "$date": "2026-02-15T10:39:10.073Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-16T09:32:36.762Z"
+  },
+  "__v": 0,
+  "code": "CID - English"
+ },
+ {
+  "_id": {
+   "$oid": "6991f004e05ab7a01988cad0"
+  },
+  "name": "Accounting",
+  "division": "Office of the Schools Division Superintendent",
+  "createdAt": {
+   "$date": "2026-02-15T16:10:44.857Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-16T09:32:22.076Z"
+  },
+  "__v": 0,
+  "code": "OSDS - Accounting"
+ },
+ {
+  "_id": {
+   "$oid": "6991f124e05ab7a01988cb16"
+  },
+  "name": "Social Mobilization & Networking",
+  "division": "School Governance & Operations Division",
+  "createdAt": {
+   "$date": "2026-02-15T16:15:32.930Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-16T09:32:44.489Z"
+  },
+  "__v": 0,
+  "code": "SGOD - SMN"
+ },
+ {
+  "_id": {
+   "$oid": "6999c1630f37971152f74b40"
+  },
+  "name": "School Titling",
+  "code": "SGOD-PAPs",
+  "division": "School Governance & Operations Division",
+  "createdAt": {
+   "$date": "2026-02-21T14:29:55.560Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-21T14:30:33.920Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "699a32060f37971152f756e4"
+  },
+  "name": "Anna Rizza Salvador",
+  "code": "SGOD-PLRO",
+  "division": "School Governance & Operations Division",
+  "createdAt": {
+   "$date": "2026-02-21T22:30:30.442Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-21T22:30:30.442Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69af992a3792d14f97a2f088"
+  },
+  "name": "Administrtive Services",
+  "code": "OSDS",
+  "division": "Office of the School Division Superintendent",
+  "createdAt": {
+   "$date": "2026-03-10T04:08:10.834Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-10T04:08:10.834Z"
+  },
+  "__v": 0
+ }
+]
