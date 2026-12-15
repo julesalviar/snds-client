@@ -48,3 +48,7 @@ node_modules
 /blob-report/
 /playwright/.cache/
 /playwright-report-full/
+
+# Leftovers if npm run e2e:db -- generate is interrupted mid-swap
+/e2e/.seed-staging-*
+/e2e/seed.previous-*

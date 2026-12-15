@@ -6,8 +6,8 @@ import { E2E_APP_HOST, E2E_APP_ORIGIN, E2E_APP_PORT } from './e2e/full/config';
  * from local development.
  *
  * - The app (`ng serve --configuration e2e`) is served at http://e2e.local:4300 and
- *   calls the e2e backend at http://localhost:3001. The frontend maps e2e.local to
- *   tenant `e2e`; Chrome resolves e2e.local to 127.0.0.1 itself (no /etc/hosts).
+ *   calls the e2e backend at http://localhost:3001 as tenant `e2e` (set by
+ *   environment.e2e.ts); Chrome resolves e2e.local to 127.0.0.1 itself (no /etc/hosts).
  * - globalSetup (e2e/full/global-setup.ts) runs the preflight, starts the e2e backend
  *   against the dedicated e2e Mongo server (port 27018), and resets both e2e
  *   databases from e2e/seed. Teardown resets them again and stops the backend.

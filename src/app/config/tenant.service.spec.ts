@@ -3,10 +3,6 @@ import { resolveTenantFromHostname, TenantService } from './tenant.service';
 import { Tenant } from './tenants.enum';
 
 describe('resolveTenantFromHostname', () => {
-  it('maps the e2e test host to the E2E tenant', () => {
-    expect(resolveTenantFromHostname('e2e.local')).toBe(Tenant.E2E);
-  });
-
   it('maps each production host form to its tenant', () => {
     expect(resolveTenantFromHostname('gensan.mysnds.com')).toBe(Tenant.GENSAN);
     expect(resolveTenantFromHostname('sdogensan.mysnds.com')).toBe(Tenant.GENSAN);
@@ -22,6 +18,9 @@ describe('resolveTenantFromHostname', () => {
   it('falls back to DEV for unknown hosts, including localhost', () => {
     expect(resolveTenantFromHostname('localhost')).toBe(Tenant.DEV);
     expect(resolveTenantFromHostname('e2e.mysnds.com')).toBe(Tenant.DEV);
+    // The e2e build is served on e2e.local and behaves as DEV (its seed comes from snds_dev);
+    // its API tenant comes from environment.e2e.ts, not from the hostname.
+    expect(resolveTenantFromHostname('e2e.local')).toBe(Tenant.DEV);
   });
 });
 

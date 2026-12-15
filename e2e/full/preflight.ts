@@ -178,30 +178,48 @@ export function describeFetchError(err: unknown): string {
 }
 
 /**
+ * Reply that proves the backend accepted the e2e tenant on GET /widgets/health.
+ * The tenant middleware runs first and answers 401 "Tenant not found" for an
+ * unknown tenant; a known tenant reaches JwtAuthGuard, which answers 401
+ * "Unauthorized" because the call carries no token. Anything else (5xx, 404,
+ * a proxy page, another 401 message) means the check proved nothing: fail.
+ */
+export const TENANT_ACCEPTED_REPLY = { status: 401, message: 'Unauthorized' } as const;
+
+/**
  * After seeding: the backend accepts tenant `e2e` (routes to snds_e2e).
  * Retries transient connection errors (e.g. a pooled keep-alive socket closed by
- * the server while the databases were being reset); a real rejection fails at once.
+ * the server while the databases were being reset); any HTTP reply is final.
  */
-export async function verifyTenant(attempts = 3): Promise<CheckResult> {
+export async function verifyTenant(attempts = 3, apiUrl = E2E_API_URL): Promise<CheckResult> {
+  const name = 'e2e tenant';
   const errors: string[] = [];
   for (let i = 1; i <= attempts; i++) {
     try {
-      const res = await fetch(`${E2E_API_URL}/widgets/health`, {
+      const res = await fetch(`${apiUrl}/widgets/health`, {
         headers: { tenant: E2E_TENANT, Accept: 'application/json', Connection: 'close' },
         signal: AbortSignal.timeout(5_000),
       });
-      const body = (await res.json().catch(() => ({}))) as { message?: string };
-      if (body.message === 'Tenant not found') {
-        return { name: 'e2e tenant', ok: false, detail: `backend rejects tenant "${E2E_TENANT}"` };
+      const body = (await res.json().catch(() => ({}))) as { message?: unknown };
+      const message = typeof body.message === 'string' ? body.message : '(no JSON message)';
+      if (message === 'Tenant not found') {
+        return { name, ok: false, detail: `backend rejects tenant "${E2E_TENANT}"` };
+      }
+      if (res.status !== TENANT_ACCEPTED_REPLY.status || message !== TENANT_ACCEPTED_REPLY.message) {
+        return {
+          name,
+          ok: false,
+          detail: `unexpected reply ${res.status} "${message}"; expected ${TENANT_ACCEPTED_REPLY.status} "${TENANT_ACCEPTED_REPLY.message}". See test-results/e2e-backend.log.`,
+        };
       }
       const retried = errors.length ? ` after ${errors.length} retried error(s): ${errors.join('; ')}` : '';
-      return { name: 'e2e tenant', ok: true, detail: `backend accepts tenant "${E2E_TENANT}"${retried}` };
+      return { name, ok: true, detail: `backend accepts tenant "${E2E_TENANT}"${retried}` };
     } catch (err) {
       errors.push(describeFetchError(err));
       if (i < attempts) await new Promise((r) => setTimeout(r, 1_000));
     }
   }
-  return { name: 'e2e tenant', ok: false, detail: errors.join('; ') };
+  return { name, ok: false, detail: errors.join('; ') };
 }
 
 export function formatResults(results: CheckResult[]): string {

@@ -44,8 +44,6 @@ export function resolveTenantFromHostname(domain: string): Tenant {
       case 'davaooccidental.mysnds.com':
       case 'sdodavaooccidental.mysnds.com':
         return Tenant.DAVAO_OCCIDENTAL;
-      case 'e2e.local':
-        return Tenant.E2E;
       case 'dev.local':
       case 'dev.mysnds.com':
       default:

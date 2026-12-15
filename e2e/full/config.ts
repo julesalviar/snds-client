@@ -24,7 +24,7 @@ export const ALLOWED_DATABASES = ['admin', 'config', 'local', SHARED_DB, E2E_DB]
 export const E2E_API_PORT = 3001;
 export const E2E_API_URL = `http://localhost:${E2E_API_PORT}`;
 
-/** Where the app is served for the suite; the frontend maps e2e.local to tenant `e2e`. */
+/** Where the app is served for the suite. The e2e build sends tenant `e2e` (environment.e2e.ts API_TENANT). */
 export const E2E_APP_HOST = 'e2e.local';
 export const E2E_APP_PORT = 4300;
 export const E2E_APP_ORIGIN = `http://${E2E_APP_HOST}:${E2E_APP_PORT}`;

@@ -10,8 +10,8 @@
  * The Mongo scripts in e2e/full/mongo/ run inside the container with mongosh.
  */
 import { execFileSync } from 'node:child_process';
-import { existsSync, mkdirSync, readFileSync, rmSync } from 'node:fs';
-import { resolve } from 'node:path';
+import { existsSync, mkdirSync, readFileSync, renameSync, rmSync } from 'node:fs';
+import { dirname, resolve } from 'node:path';
 import { ALLOWED_DATABASES, E2E_APP_ORIGIN, E2E_DB, E2E_MONGO_CONTAINER, E2E_TENANT, SHARED_DB, TENANT_SOURCE_DB } from './config.ts';
 
 /** Shared password of every seeded user. Test data only, local databases only. */
@@ -42,8 +42,8 @@ export interface SeedAccount {
   roles: string[];
 }
 
-export function readSeedManifest(): SeedManifest | null {
-  const file = resolve(seedDir(), 'manifest.json');
+export function readSeedManifest(dir: string = seedDir()): SeedManifest | null {
+  const file = resolve(dir, 'manifest.json');
   return existsSync(file) ? (JSON.parse(readFileSync(file, 'utf8')) as SeedManifest) : null;
 }
 
@@ -143,8 +143,58 @@ export function generateSeed(sourceContainer: string): SeedManifest {
     e2eTenant: E2E_TENANT,
     e2eAppOrigin: E2E_APP_ORIGIN,
   });
-  rmSync(seedDir(), { recursive: true, force: true });
-  mkdirSync(seedDir(), { recursive: true });
-  docker(['cp', `${sourceContainer}:${GENERATE_OUT_IN_CONTAINER}/.`, seedDir()]);
-  return readSeedManifest()!;
+  // Copy into a staging folder next to the seed, so a failed copy never touches e2e/seed.
+  const staging = resolve(dirname(seedDir()), `.seed-staging-${process.pid}`);
+  rmSync(staging, { recursive: true, force: true });
+  mkdirSync(staging, { recursive: true });
+  try {
+    docker(['cp', `${sourceContainer}:${GENERATE_OUT_IN_CONTAINER}/.`, staging]);
+    return installSeed(staging, seedDir());
+  } finally {
+    rmSync(staging, { recursive: true, force: true });
+  }
+}
+
+/** Problems that make `dir` an incomplete seed; empty when it is complete. */
+export function seedProblems(dir: string): string[] {
+  const manifest = (() => {
+    try {
+      return readSeedManifest(dir);
+    } catch {
+      return null;
+    }
+  })();
+  if (!manifest) return ['manifest.json missing or unreadable'];
+  const problems: string[] = [];
+  if (!existsSync(resolve(dir, 'accounts.json'))) problems.push('accounts.json missing');
+  for (const [part, counts] of [['tenant', manifest.tenant], ['shared', manifest.shared]] as const) {
+    for (const name of Object.keys(counts ?? {})) {
+      if (!existsSync(resolve(dir, part, `${name}.json`))) problems.push(`${part}/${name}.json missing`);
+    }
+  }
+  return problems;
+}
+
+/**
+ * Replace `target` with the seed in `staging`, only if the staging seed is complete.
+ * The old seed is kept as a backup until the swap succeeds and restored if it fails.
+ * `staging` and `target` must be on the same filesystem (renames are used).
+ */
+export function installSeed(staging: string, target: string): SeedManifest {
+  const problems = seedProblems(staging);
+  if (problems.length) {
+    throw new Error(`Generated seed is incomplete; ${target} was left unchanged: ${problems.join('; ')}`);
+  }
+  const backup = `${target}.previous-${process.pid}`;
+  rmSync(backup, { recursive: true, force: true });
+  const hadTarget = existsSync(target);
+  if (hadTarget) renameSync(target, backup);
+  try {
+    renameSync(staging, target);
+  } catch (err) {
+    if (hadTarget) renameSync(backup, target);
+    throw err;
+  }
+  rmSync(backup, { recursive: true, force: true });
+  return readSeedManifest(target)!;
 }

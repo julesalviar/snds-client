@@ -2,7 +2,8 @@ import { readFileSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
 import { environment } from '../src/environments/environment';
 import { environment as e2eEnvironment } from '../src/environments/environment.e2e';
-import { E2E_API_URL } from './full/config';
+import { environment as prodEnvironment } from '../src/environments/environment.prod';
+import { E2E_API_URL, E2E_TENANT } from './full/config';
 import { unexpectedDatabases } from './full/db';
 import { outboundLocalPorts, parseDockerPs, servesMongoOnPort } from './full/preflight';
 
@@ -66,4 +67,11 @@ test('e2e index.html matches index.html except the CSP API origin', () => {
 // The e2e build reads the API URL at build time, so it must match the backend port the suite uses.
 test('environment.e2e.ts points at the e2e backend', () => {
   expect(e2eEnvironment.API_URL).toBe(E2E_API_URL);
+});
+
+// The e2e tenant lives in the e2e build only; production and dev resolve the tenant from the hostname.
+test('only the e2e build overrides the API tenant', () => {
+  expect(e2eEnvironment.API_TENANT).toBe(E2E_TENANT);
+  expect(environment.API_TENANT).toBeUndefined();
+  expect(prodEnvironment.API_TENANT).toBeUndefined();
 });

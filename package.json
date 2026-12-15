@@ -26,6 +26,9 @@
     "e2e:setup": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON e2e/full/setup-cli.ts"
   },
   "private": true,
+  "engines": {
+    "node": ">=22.18.0"
+  },
   "dependencies": {
     "@angular/animations": "^19.2.19",
     "@angular/cdk": "^19.2.19",
