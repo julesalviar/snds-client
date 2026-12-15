@@ -8,7 +8,12 @@ This is the go-to guide for running, understanding and writing the tests in `snd
 - how to set up a new machine;
 - how to recover when something goes wrong.
 
-The rules for *which* tests a change must include are in [`CLAUDE.md`](../CLAUDE.md) ("Test coverage rules"). This document is about *how*.
+Who runs what:
+
+- **Developers** run the unit, integration and mocked e2e suites. They must pass before every PR (see [§9.0](#90-which-tests-a-change-needs)).
+- **QA** owns the full-stack suite (§6): real backend, real database, real create/update/delete. A developer who wants it locally can follow §3.2 and §6.
+
+The same rules, written as terse instructions for Claude Code, are in [`CLAUDE.md`](../CLAUDE.md) ("Test rules").
 
 ---
 
@@ -48,8 +53,9 @@ The rules for *which* tests a change must include are in [`CLAUDE.md`](../CLAUDE
 |---|---|
 | While coding | `npm test` (watch mode) |
 | Before every commit | `npm run test:ci` and `npm run e2e` |
-| Before opening a PR, or after changing API calls, auth or data flows | All of the above plus `npm run e2e:full` |
-| Before finishing a change (CLAUDE.md rule) | `npm run test:coverage`; check coverage did not drop for the files you changed |
+| Before opening a PR (**required**) | `npm run test:ci`, `npm run e2e` and `npm run build`; put the results in the PR description |
+| Before finishing a change | `npm run test:coverage`; check coverage did not drop for the files you changed |
+| QA verification, dependency upgrades, or changes to API calls, auth or data flows | `npm run e2e:full` (QA; developers optionally) |
 
 ---
 
@@ -166,14 +172,18 @@ npm run e2e:report       # open the last HTML report
 - `e2e/preflight-utils.spec.ts`: pure checks of the full-stack safety helpers, plus checks that `src/index.e2e.html` and `environment.e2e.ts` stay in sync with `src/index.html` and `e2e/full/config.ts`.
 - `e2e/full-stack-setup.spec.ts`: the order and clean-up guarantees of the full-stack setup (preflight fail ⇒ nothing runs; any later failure ⇒ backend stopped; teardown always stops the backend), with every step faked.
 - `e2e/seed-audit.spec.ts`: the personal-data guard for `e2e/seed/`: no non-test emails, real phone numbers, tokens or non-test passwords. Reports counts only, never values.
+- `e2e/seed-install.spec.ts`: regenerating the seed replaces `e2e/seed/` only when the new seed is complete; a failed or partial copy leaves the old one in place.
+- `e2e/verify-tenant.spec.ts`: the post-seed tenant check passes only on the backend's 401 "Unauthorized" reply (tenant accepted, no token); "Tenant not found", 5xx, 404, other 401s and non-JSON replies fail it. Runs against a local stub server.
 
-The last three need no browser, Docker or backend.
+The last five need no Docker or backend.
 
 ---
 
 ## 6. SOP: Full-stack e2e tests
 
 **Purpose:** prove a feature works end to end against the real backend and a real database, including create/update/delete, without any risk to development data.
+
+**Owner:** QA. Developers don't need it to open a PR, but can set it up locally with §3.2 and run it the same way.
 
 ### 6.1 How it is isolated
 
@@ -317,6 +327,8 @@ These commands only affect `snds-e2e-mongo` and its volume. Never use `docker sy
 | `e2e backend did not answer … within 180s` or `exited with code …` | Backend compile or start error. | Read `test-results/e2e-backend.log`. Common causes: `npm install` missing in `snds-service`, a TypeScript error on the current `snds-service` branch, or a missing `.env` key. |
 | `FAIL backend uses e2e Mongo` | The backend connected to a Mongo other than :27018. | Stop. Don't seed by hand. Check that nothing in your shell sets `MONGO_URI` differently, and read the log. |
 | `e2e databases do not match the seed` | A reset didn't fully load (often disk full). | Free disk space, then `npm run e2e:db -- reset`. |
+| `FAIL e2e tenant: unexpected reply <status> "<message>"` | The backend answered the tenant check with something other than 401 "Unauthorized" (e.g. a 500 or 404), so the check can't prove the tenant works. | Read `test-results/e2e-backend.log`. A 404 means `/widgets/health` was renamed or removed in `snds-service`: update `verifyTenant` in `e2e/full/preflight.ts`. |
+| `Generated seed is incomplete; … was left unchanged` | `npm run e2e:db -- generate` copied a partial seed out of the container. The committed seed was not touched. | Check disk space and that the dev Mongo container is running, then generate again. |
 | `ENOSPC` / Docker errors about space | The disk is full. Docker build cache is often the cause. | Check `df -h`. `docker builder prune` frees build cache only. **Do not** prune volumes. |
 | Sign-in page shows "Login failed. Please try again." in a full-stack test | (a) The browser couldn't reach :3001: the console shows `violates the following Content Security Policy directive`. (b) Login rate limit. | (a) `src/index.e2e.html` must allow `http://localhost:3001` in `connect-src`; `e2e/preflight-utils.spec.ts` checks this. (b) Wait one minute; see [§9.3](#93-full-stack-e2e-tests). |
 | `Test timeout of 120000ms exceeded` | The flow is too long for one test, or the page is stuck. | Open the trace. Split long flows into several tests if they really need more time. |
@@ -328,6 +340,23 @@ These commands only affect `snds-e2e-mongo` and its volume. Never use `docker sy
 ---
 
 ## 9. Writing new tests
+
+### 9.0 Which tests a change needs
+
+| Change | Required tests |
+|---|---|
+| Logic: utils, services, auth, interceptors | Unit specs: happy path, error paths (HTTP 4xx/5xx), edge cases (empty/null, invalid school year, missing fields) |
+| Component behaviour | The above, plus a `*.flow.spec.ts`: role branching, validation, payload sent, error snackbars |
+| A route, menu link, role access or multi-page flow | The above, plus a mocked e2e test: the main path for each role and one access-denied case |
+| Bug fix | First a test that reproduces the bug and fails, named `regression #<issue>: …`; then the fix |
+| Refactor (no behaviour change) | Existing tests pass unchanged; add tests only where none exist |
+| Aesthetic only: CSS/SCSS, layout, colours, icons, fixed text | No new tests; existing suites and `npm run build` must pass. Changes to `*ngIf`/`@if`, bindings, validators, routes or text that tests select on are **not** aesthetic. |
+| Dependency or Angular upgrade | Every pre-PR check, plus a full-stack run by QA |
+| Feature removed | Delete its tests in the same PR and list them under "Removed tests" in the PR description |
+
+**Mock data comes from the ticket.** Every feature ticket gives at least the expected request and response for each endpoint it uses; unit, flow and e2e mocks follow them. If a ticket has none, ask for them, or state the shape you assumed in the PR. Type mocks with the interfaces in `src/app/common/model/`.
+
+If something can't be tested (e.g. ECharts or jsPDF rendering), say so in the PR.
 
 ### 9.1 Unit and integration specs
 
@@ -398,7 +427,7 @@ Rules:
 | `e2e/full/db.ts`, `e2e/full/mongo/*.mongosh.js` | Seed load/reset and seed generation (anonymization). |
 | `e2e/docker-compose.yml` | The `snds-e2e-mongo` container (mongo:7.0, port 27018, own volume). |
 | `e2e/seed/` | The committed, anonymized baseline data. |
-| `src/environments/environment.e2e.ts` | API URL `http://localhost:3001` for the e2e build. |
+| `src/environments/environment.e2e.ts` | API URL `http://localhost:3001` and `API_TENANT: 'e2e'` for the e2e build. |
 | `src/index.e2e.html` | Copy of `src/index.html` whose CSP allows `http://localhost:3001`. |
 
 ### 10.2 Keep in sync
@@ -406,7 +435,7 @@ Rules:
 - **`src/index.html` ↔ `src/index.e2e.html`:** any edit to `index.html` (CSP, scripts, meta tags) must be copied to `index.e2e.html`. The two may differ **only** in `localhost:3000` → `localhost:3001`. `e2e/preflight-utils.spec.ts` fails if they drift.
 - **API port:** 3001 is fixed (`E2E_API_PORT` in `e2e/full/config.ts`, not overridable) because the app reads it at build time from `environment.e2e.ts` and `index.e2e.html`. `e2e/preflight-utils.spec.ts` fails if either file drifts from `config.ts`.
 - **Other e2e values** (app host/port/origin, tenant code, database names) live only in `e2e/full/config.ts`; `playwright.full.config.ts`, the specs and the seed generator import or receive them from there.
-- **New tenant code paths:** the e2e tenant is `Tenant.E2E` (`e2e.local`). Where code branches per tenant (e.g. `plan-classification-display.service.ts`), decide whether `E2E` should behave like `DEV`.
+- **e2e tenant:** the e2e build sends tenant `e2e` to the API through `API_TENANT` in `environment.e2e.ts`; the app itself resolves `e2e.local` as `DEV`, so tenant-specific UI matches the `snds_dev` seed. There is no e2e tenant in app code. `e2e/preflight-utils.spec.ts` checks that only the e2e build sets `API_TENANT` and that it matches `E2E_TENANT`.
 
 ### 10.3 Regenerating the seed (rare)
 
@@ -417,7 +446,13 @@ Do this only when the backend schema changes, or the tests need data that isn't 
    ```bash
    npm run e2e:db -- generate --container <your dev mongo container name>
    ```
-   It refuses to use `snds-e2e-mongo` as the source.
+   It refuses to use `snds-e2e-mongo` as the source. It copies the result into a staging folder and replaces `e2e/seed/` only if the new seed is complete, so a failed copy never deletes the committed seed.
+
+   The generator (`e2e/full/mongo/generate.mongosh.js`) keeps structure, `_id`s, links between records and indexes, and:
+   - gives every user a synthetic name, a lowercase `userName`/email (`<role>.NNN@e2e.test`) and the test password; drops avatars and tokens;
+   - replaces school contacts, AIP responsible persons, signatories, immersion and division contacts; replaces known real person names wherever they appear in free text; scrubs emails and PH phone numbers in free text; points school-need images to `/assets/deped.png`;
+   - empties `login_audits`, `openrouter_usage`, `registration_tokens`, `image_uploads` and `active_visitors` (indexes kept); keeps only tenant `e2e` in shared `tenants`;
+   - adds the test accounts in [§6.7](#67-seeded-test-accounts).
 3. **Audit for personal data before committing.** No real names, emails, phone numbers or tokens may appear in `e2e/seed/`. `e2e/seed-audit.spec.ts` checks emails, phone numbers, tokens and passwords automatically (`npx playwright test e2e/seed-audit.spec.ts`); it can't recognise real **names**, so also review the diff for those. For manual checks, print **counts only**, never values:
    ```bash
    cd e2e/seed
@@ -440,4 +475,4 @@ Do this only when the backend schema changes, or the tests need data that isn't 
 5. Never run e2e tests against deployed sites (`*.mysnds.com`).
 6. Never prune Docker volumes to free space; it would destroy your development databases. Prune build cache only.
 7. The seed must contain no real personal data. Audit it with count-only checks.
-8. Never delete or weaken an existing test to make a change pass.
+8. Never delete or weaken a test whose feature still exists. When a feature is removed, its tests go in the same PR and are listed under "Removed tests" in the PR description.
