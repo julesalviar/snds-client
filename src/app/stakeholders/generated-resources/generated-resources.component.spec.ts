@@ -1,6 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { GeneratedResourcesComponent } from './generated-resources.component';
+import { provideTestDefaults } from '../../../testing/test-providers';
 
 describe('GeneratedResourcesComponent', () => {
   let component: GeneratedResourcesComponent;
@@ -8,7 +9,8 @@ describe('GeneratedResourcesComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [GeneratedResourcesComponent]
+      imports: [GeneratedResourcesComponent],
+      providers: [provideTestDefaults()]
     })
     .compileComponents();
 

@@ -1,0 +1,837 @@
+[
+ {
+  "_id": {
+   "$oid": "68e85c206331666e805653d7"
+  },
+  "amount": 5000,
+  "quantity": 5,
+  "stakeholderUserId": {
+   "$oid": "68226e375c218242745a74a3"
+  },
+  "unit": "Gallons",
+  "signingDate": "2025-09-30T16:00:00.000Z",
+  "startDate": "2025-10-09T16:00:00.000Z",
+  "endDate": "2025-10-09T16:00:00.000Z",
+  "schoolNeedId": {
+   "$oid": "68e50b7c517cb24b152679f9"
+  },
+  "schoolId": "68de21fff5aebe60da44ab26",
+  "schoolYear": "2025-2026",
+  "specificContribution": "Latex Paint",
+  "createdAt": {
+   "$date": "2025-10-10T01:06:40.910Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-10T01:06:40.910Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f07a58e102a395ef109906"
+  },
+  "amount": 1000,
+  "quantity": 5,
+  "stakeholderUserId": {
+   "$oid": "68226e375c218242745a74a3"
+  },
+  "unit": "Pieces",
+  "signingDate": "2025-10-14T16:00:00.000Z",
+  "startDate": "2025-10-15T16:00:00.000Z",
+  "endDate": "2025-10-15T16:00:00.000Z",
+  "schoolNeedId": {
+   "$oid": "68f07550e102a395ef1097bb"
+  },
+  "schoolId": "68f06a8de102a395ef109668",
+  "schoolYear": "2025-2026",
+  "specificContribution": "School Supplies",
+  "createdAt": {
+   "$date": "2025-10-16T04:53:44.185Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T04:53:44.185Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f1f0b2250e947fed66101f"
+  },
+  "amount": 1000,
+  "quantity": 5,
+  "stakeholderUserId": {
+   "$oid": "68226e375c218242745a74a3"
+  },
+  "unit": "Sets",
+  "signingDate": "2025-09-30T16:00:00.000Z",
+  "startDate": "2025-10-16T16:00:00.000Z",
+  "endDate": "2025-10-16T16:00:00.000Z",
+  "schoolNeedId": {
+   "$oid": "68f07550e102a395ef1097bb"
+  },
+  "schoolId": "68f06a8de102a395ef109668",
+  "schoolYear": "2025-2026",
+  "specificContribution": "Uniform",
+  "createdAt": {
+   "$date": "2025-10-17T07:30:58.559Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-17T07:30:58.559Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "692e2f3a7e98a7e235083a8c"
+  },
+  "amount": 9997,
+  "quantity": 100,
+  "stakeholderUserId": {
+   "$oid": "68f2a79c16dc19b7fff5022a"
+  },
+  "unit": "Pieces",
+  "signingDate": "2025-12-02T16:00:00.000Z",
+  "startDate": "2025-12-09T16:00:00.000Z",
+  "endDate": "2025-12-24T16:00:00.000Z",
+  "schoolNeedId": {
+   "$oid": "68ed0f035ef2832807f103b8"
+  },
+  "schoolId": "68e3968929c2beb27a9b6d08",
+  "schoolYear": "2025-2026",
+  "specificContribution": "Cement",
+  "createdAt": {
+   "$date": "2025-12-02T00:13:46.290Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-02T00:13:46.290Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "694819b179acd18731ca7e73"
+  },
+  "amount": 20000,
+  "quantity": 20,
+  "stakeholderUserId": {
+   "$oid": "68cffb82b147d8a1d98f8ded"
+  },
+  "unit": "Pieces",
+  "signingDate": "2025-12-22T16:00:00.000Z",
+  "startDate": null,
+  "endDate": null,
+  "schoolNeedId": {
+   "$oid": "68ed0f035ef2832807f103b8"
+  },
+  "schoolId": "68e3968929c2beb27a9b6d08",
+  "schoolYear": "2025-2026",
+  "specificContribution": "Cement",
+  "createdAt": {
+   "$date": "2025-12-21T16:00:49.835Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-21T16:00:49.835Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69505421a1e740387ede4f41"
+  },
+  "amount": 1,
+  "quantity": 10,
+  "stakeholderUserId": {
+   "$oid": "68226e375c218242745a74a3"
+  },
+  "unit": "Bags",
+  "signingDate": "2025-12-27T16:00:00.000Z",
+  "startDate": "2025-12-27T16:00:00.000Z",
+  "endDate": "2025-12-27T16:00:00.000Z",
+  "schoolNeedId": {
+   "$oid": "695053e5a1e740387ede4eb0"
+  },
+  "schoolId": "6854e7069f59b713df9e3057",
+  "schoolYear": "2025-2026",
+  "specificContribution": "Flyers",
+  "stakeholderRepCount": 3,
+  "agreementType": "Memorandom of Understanding",
+  "signatoryName": "E2E Signatory",
+  "signatoryDesignation": "Project Officer",
+  "projectCategory": "Adopt-a-School",
+  "projectName": "test",
+  "agreementStatus": "Ongoing",
+  "initiatedBy": "central_office",
+  "createdAt": {
+   "$date": "2025-12-27T21:48:17.478Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-27T21:48:17.478Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "695b2d5f0e287ba3662ce0e2"
+  },
+  "amount": 200000,
+  "quantity": 1,
+  "stakeholderUserId": {
+   "$oid": "68226e375c218242745a74a3"
+  },
+  "unit": "Sets",
+  "signingDate": "2026-01-06T16:00:00.000Z",
+  "startDate": "2026-01-08T16:00:00.000Z",
+  "endDate": "2026-01-12T16:00:00.000Z",
+  "schoolNeedId": {
+   "$oid": "695b2ce00e287ba3662ce04b"
+  },
+  "schoolId": "695b2b2e0e287ba3662cdf65",
+  "schoolYear": "2025-2026",
+  "specificContribution": "Training Skills Development And Scholarship",
+  "stakeholderRepCount": 1,
+  "agreementType": "Memorandom of Agreement",
+  "signatoryName": "E2E Signatory",
+  "signatoryDesignation": "Executive Director",
+  "projectCategory": "Adopt-a-School",
+  "projectName": "PROJECT SMN",
+  "agreementStatus": "Ongoing",
+  "initiatedBy": "school",
+  "createdAt": {
+   "$date": "2026-01-05T03:17:51.157Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-05T03:17:51.157Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "696100de88891a986cfa39ab"
+  },
+  "amount": 8750,
+  "quantity": 35,
+  "stakeholderUserId": {
+   "$oid": "6960fae588891a986cfa37a4"
+  },
+  "unit": "Bags",
+  "signingDate": "2026-01-13T16:00:00.000Z",
+  "startDate": "2026-01-18T16:00:00.000Z",
+  "endDate": "2026-01-18T16:00:00.000Z",
+  "schoolNeedId": {
+   "$oid": "6961000388891a986cfa3950"
+  },
+  "schoolId": "6960fd3488891a986cfa3876",
+  "schoolYear": "2025-2026",
+  "specificContribution": "Cement",
+  "stakeholderRepCount": 1,
+  "agreementType": "Deed of Donation",
+  "signatoryName": "E2E Signatory",
+  "signatoryDesignation": "President",
+  "projectCategory": "Brigada Eskwela",
+  "projectName": "Iwas Init",
+  "agreementStatus": "Completed",
+  "initiatedBy": "school",
+  "createdAt": {
+   "$date": "2026-01-09T13:21:34.774Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-09T13:21:34.774Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6979790494dac03b3291ddfa"
+  },
+  "amount": 800,
+  "quantity": 5,
+  "stakeholderUserId": {
+   "$oid": "68226e375c218242745a74a3"
+  },
+  "unit": "Lengths",
+  "signingDate": "2026-01-03T16:00:00.000Z",
+  "startDate": "2026-01-27T16:00:00.000Z",
+  "endDate": "2026-01-27T16:00:00.000Z",
+  "schoolNeedId": {
+   "$oid": "6979747994dac03b3291d960"
+  },
+  "schoolId": "68eb95ed7b99d1ac41eb0920",
+  "schoolYear": "2025-2026",
+  "specificContribution": "Deformed Bar",
+  "stakeholderRepCount": 2,
+  "agreementType": "Deed of Donation",
+  "signatoryName": "E2E Signatory",
+  "signatoryDesignation": "Donor",
+  "projectCategory": "Adopt-a-School",
+  "projectName": "Tinabangay",
+  "agreementStatus": "Completed",
+  "initiatedBy": "school",
+  "createdAt": {
+   "$date": "2026-01-28T02:48:36.875Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-28T02:48:36.875Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69a8bf816a7bb236c2c632e8"
+  },
+  "amount": 200,
+  "quantity": 12,
+  "stakeholderUserId": {
+   "$oid": "683679315c218242745a74f6"
+  },
+  "unit": "Pieces",
+  "signingDate": "2026-03-04T16:00:00.000Z",
+  "startDate": "2026-03-05T16:00:00.000Z",
+  "endDate": "2026-03-10T16:00:00.000Z",
+  "schoolNeedId": {
+   "$oid": "68ed0f035ef2832807f103b8"
+  },
+  "schoolId": "68e3968929c2beb27a9b6d08",
+  "schoolYear": "2025-2026",
+  "specificContribution": "Cement",
+  "stakeholderRepCount": null,
+  "agreementType": "",
+  "signatoryName": "",
+  "signatoryDesignation": "",
+  "projectCategory": "",
+  "projectName": "",
+  "agreementStatus": "",
+  "initiatedBy": "",
+  "createdAt": {
+   "$date": "2026-03-04T23:25:53.534Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-04T23:25:53.534Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69a9203d6a7bb236c2c697e6"
+  },
+  "amount": 5000,
+  "quantity": 2,
+  "stakeholderUserId": {
+   "$oid": "68f2a79c16dc19b7fff5024a"
+  },
+  "unit": "Units",
+  "signingDate": "2026-03-03T16:00:00.000Z",
+  "startDate": "2026-03-04T16:00:00.000Z",
+  "endDate": "2026-03-04T16:00:00.000Z",
+  "schoolNeedId": {
+   "$oid": "693faa392aa9f807b1c01390"
+  },
+  "schoolId": "68eb95ed7b99d1ac41eb0920",
+  "schoolYear": "2025-2026",
+  "specificContribution": "Fire Extinguisher",
+  "stakeholderRepCount": null,
+  "agreementType": "",
+  "signatoryName": "",
+  "signatoryDesignation": "",
+  "projectCategory": "",
+  "projectName": "",
+  "agreementStatus": "",
+  "initiatedBy": "",
+  "createdAt": {
+   "$date": "2026-03-05T06:18:37.984Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-05T06:18:37.984Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69a920f66a7bb236c2c6991f"
+  },
+  "amount": 5000,
+  "quantity": 2,
+  "stakeholderUserId": {
+   "$oid": "68226e375c218242745a74a3"
+  },
+  "unit": "Units",
+  "signingDate": "2026-03-03T16:00:00.000Z",
+  "startDate": "2026-03-04T16:00:00.000Z",
+  "endDate": "2026-03-04T16:00:00.000Z",
+  "schoolNeedId": {
+   "$oid": "693faa392aa9f807b1c01390"
+  },
+  "schoolId": "68eb95ed7b99d1ac41eb0920",
+  "schoolYear": "2025-2026",
+  "specificContribution": "Fire Extinguisher",
+  "stakeholderRepCount": 2,
+  "agreementType": "Deed of Donation",
+  "signatoryName": "E2E Signatory",
+  "signatoryDesignation": "Donor",
+  "projectCategory": "Brigada Eskwela",
+  "projectName": "Tulong para sayo",
+  "agreementStatus": "Completed",
+  "initiatedBy": "school",
+  "createdAt": {
+   "$date": "2026-03-05T06:21:42.908Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-05T06:21:42.908Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69d0f093f50eca78df881c8d"
+  },
+  "amount": 20000,
+  "quantity": 200,
+  "stakeholderUserId": {
+   "$oid": "68226e375c218242745a74a3"
+  },
+  "unit": "Pieces",
+  "signingDate": "2026-04-02T16:00:00.000Z",
+  "startDate": "2026-04-05T16:00:00.000Z",
+  "endDate": "2026-04-17T16:00:00.000Z",
+  "schoolNeedId": {
+   "$oid": "68ed0f035ef2832807f103b8"
+  },
+  "schoolId": "68e3968929c2beb27a9b6d08",
+  "schoolYear": "2025-2026",
+  "specificContribution": "Cement",
+  "stakeholderRepCount": null,
+  "agreementType": "",
+  "signatoryName": "",
+  "signatoryDesignation": "",
+  "projectCategory": "",
+  "projectName": "",
+  "agreementStatus": "",
+  "initiatedBy": "",
+  "createdAt": {
+   "$date": "2026-04-04T11:05:55.239Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-04T11:05:55.239Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69d0f138f50eca78df881d86"
+  },
+  "amount": 20000,
+  "quantity": 200,
+  "stakeholderUserId": {
+   "$oid": "68cffb82b147d8a1d98f8ded"
+  },
+  "unit": "Pieces",
+  "signingDate": "2026-04-02T16:00:00.000Z",
+  "startDate": "2026-04-03T16:00:00.000Z",
+  "endDate": "2026-04-05T16:00:00.000Z",
+  "schoolNeedId": {
+   "$oid": "68ed0f035ef2832807f103b8"
+  },
+  "schoolId": "68e3968929c2beb27a9b6d08",
+  "schoolYear": "2025-2026",
+  "specificContribution": "Cement",
+  "stakeholderRepCount": null,
+  "agreementType": "",
+  "signatoryName": "",
+  "signatoryDesignation": "",
+  "projectCategory": "",
+  "projectName": "",
+  "agreementStatus": "",
+  "initiatedBy": "",
+  "createdAt": {
+   "$date": "2026-04-04T11:08:40.129Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-04T11:08:40.129Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69d183d1f50eca78df886d11"
+  },
+  "amount": 10000,
+  "quantity": 200,
+  "stakeholderUserId": {
+   "$oid": "68f2a79c16dc19b7fff50223"
+  },
+  "unit": "Bags",
+  "signingDate": "2026-04-06T16:00:00.000Z",
+  "startDate": "2026-04-06T16:00:00.000Z",
+  "endDate": "2026-04-07T16:00:00.000Z",
+  "schoolNeedId": {
+   "$oid": "69c660586efa24553c4556d3"
+  },
+  "schoolId": "6854e7069f59b713df9e3057",
+  "schoolYear": "2025-2026",
+  "specificContribution": "Flyers",
+  "stakeholderRepCount": null,
+  "agreementType": "",
+  "signatoryName": "",
+  "signatoryDesignation": "",
+  "projectCategory": "",
+  "projectName": "",
+  "agreementStatus": "",
+  "initiatedBy": "",
+  "createdAt": {
+   "$date": "2026-04-04T21:34:09.169Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-04T21:34:09.169Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a2f4707e18689a9d13a2066"
+  },
+  "amount": 25000,
+  "quantity": 1,
+  "stakeholderUserId": {
+   "$oid": "68cffb82b147d8a1d98f8ded"
+  },
+  "unit": "Pieces",
+  "signingDate": "2026-06-14T16:00:00.000Z",
+  "startDate": "2026-06-15T16:00:00.000Z",
+  "endDate": "2026-06-16T16:00:00.000Z",
+  "schoolNeedId": {
+   "$oid": "6a2f3c4188e972b45e2c2139"
+  },
+  "schoolId": "68e3968929c2beb27a9b6d08",
+  "schoolYear": "2026-2027",
+  "specificContribution": "Air-conditioning Units",
+  "stakeholderRepCount": null,
+  "agreementType": "",
+  "signatoryName": "",
+  "signatoryDesignation": "",
+  "projectCategory": "",
+  "projectName": "",
+  "agreementStatus": "",
+  "initiatedBy": "",
+  "createdAt": {
+   "$date": "2026-06-15T00:27:51.002Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-15T00:27:51.002Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a2f4a023c19dd9884dfd07a"
+  },
+  "amount": 25000,
+  "quantity": 1,
+  "stakeholderUserId": {
+   "$oid": "68cffac1b147d8a1d98f8de7"
+  },
+  "unit": "Pieces",
+  "signingDate": "2026-06-15T16:00:00.000Z",
+  "startDate": "2026-06-16T16:00:00.000Z",
+  "endDate": "2026-06-17T16:00:00.000Z",
+  "schoolNeedId": {
+   "$oid": "6a2f3c4188e972b45e2c2139"
+  },
+  "schoolId": "68e3968929c2beb27a9b6d08",
+  "schoolYear": "2026-2027",
+  "specificContribution": "Air-conditioning Units",
+  "stakeholderRepCount": null,
+  "agreementType": "",
+  "signatoryName": "",
+  "signatoryDesignation": "",
+  "projectCategory": "",
+  "projectName": "",
+  "agreementStatus": "",
+  "initiatedBy": "",
+  "createdAt": {
+   "$date": "2026-06-15T00:40:34.747Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-15T00:40:34.747Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a2ff73f280161b3e50c2554"
+  },
+  "amount": 20000,
+  "quantity": 1,
+  "stakeholderUserId": {
+   "$oid": "68cd3f6df50b12ff104fae04"
+  },
+  "unit": "Pieces",
+  "signingDate": "2026-06-15T16:00:00.000Z",
+  "startDate": "2026-06-15T16:00:00.000Z",
+  "endDate": "2026-06-17T16:00:00.000Z",
+  "schoolNeedId": {
+   "$oid": "6a2f3c4188e972b45e2c2139"
+  },
+  "schoolId": "68e3968929c2beb27a9b6d08",
+  "schoolYear": "2026-2027",
+  "specificContribution": "Air-conditioning Units",
+  "stakeholderRepCount": null,
+  "agreementType": "",
+  "signatoryName": "",
+  "signatoryDesignation": "",
+  "projectCategory": "",
+  "projectName": "",
+  "agreementStatus": "",
+  "initiatedBy": "",
+  "createdAt": {
+   "$date": "2026-06-15T12:59:43.981Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-15T12:59:43.981Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a34ed2c185afabd58adabbf"
+  },
+  "amount": 5000,
+  "quantity": 1,
+  "stakeholderUserId": {
+   "$oid": "682414d95c218242745a74ab"
+  },
+  "unit": "Pieces",
+  "signingDate": "2026-06-18T16:00:00.000Z",
+  "startDate": "2026-06-18T16:00:00.000Z",
+  "endDate": "2026-06-21T16:00:00.000Z",
+  "schoolNeedId": {
+   "$oid": "6a2f3c4188e972b45e2c2139"
+  },
+  "schoolId": "68e3968929c2beb27a9b6d08",
+  "schoolYear": "2026-2027",
+  "specificContribution": "Air-conditioning Units",
+  "stakeholderRepCount": null,
+  "agreementType": "",
+  "signatoryName": "",
+  "signatoryDesignation": "",
+  "projectCategory": "",
+  "projectName": "",
+  "agreementStatus": "",
+  "initiatedBy": "",
+  "createdAt": {
+   "$date": "2026-06-19T07:18:04.598Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-19T07:18:04.598Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a364226185afabd58adcff5"
+  },
+  "amount": 10000,
+  "quantity": 1,
+  "stakeholderUserId": {
+   "$oid": "682414d95c218242745a74ab"
+  },
+  "unit": "Pieces",
+  "signingDate": "2026-06-19T16:00:00.000Z",
+  "startDate": "2026-06-21T16:00:00.000Z",
+  "endDate": "2026-06-23T16:00:00.000Z",
+  "schoolNeedId": {
+   "$oid": "6a2eb0f4265954af2ed66d51"
+  },
+  "schoolId": "68e3968929c2beb27a9b6d08",
+  "schoolYear": "2026-2027",
+  "specificContribution": "Air-conditioning Units",
+  "stakeholderRepCount": null,
+  "agreementType": "",
+  "signatoryName": "",
+  "signatoryDesignation": "",
+  "projectCategory": "",
+  "projectName": "",
+  "agreementStatus": "",
+  "initiatedBy": "",
+  "createdAt": {
+   "$date": "2026-06-20T07:32:54.504Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-20T07:32:54.504Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a36426a185afabd58add09f"
+  },
+  "amount": 10000,
+  "quantity": 1,
+  "stakeholderUserId": {
+   "$oid": "68cffac1b147d8a1d98f8de7"
+  },
+  "unit": "Pieces",
+  "signingDate": "2026-06-21T16:00:00.000Z",
+  "startDate": "2026-06-21T16:00:00.000Z",
+  "endDate": "2026-06-22T16:00:00.000Z",
+  "schoolNeedId": {
+   "$oid": "6a2f3c4188e972b45e2c2139"
+  },
+  "schoolId": "68e3968929c2beb27a9b6d08",
+  "schoolYear": "2026-2027",
+  "specificContribution": "Air-conditioning Units",
+  "stakeholderRepCount": null,
+  "agreementType": "",
+  "signatoryName": "",
+  "signatoryDesignation": "",
+  "projectCategory": "",
+  "projectName": "",
+  "agreementStatus": "",
+  "initiatedBy": "",
+  "createdAt": {
+   "$date": "2026-06-20T07:34:02.653Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-20T07:34:02.653Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a36a06a185afabd58adfe20"
+  },
+  "amount": 10000,
+  "quantity": 1,
+  "stakeholderUserId": {
+   "$oid": "68cd3f6df50b12ff104fae04"
+  },
+  "unit": "Pieces",
+  "signingDate": "2026-06-18T16:00:00.000Z",
+  "startDate": "2026-06-21T16:00:00.000Z",
+  "endDate": "2026-06-22T16:00:00.000Z",
+  "schoolNeedId": {
+   "$oid": "6a2eb0f4265954af2ed66d51"
+  },
+  "schoolId": "68e3968929c2beb27a9b6d08",
+  "schoolYear": "2026-2027",
+  "specificContribution": "Air-conditioning Units",
+  "stakeholderRepCount": null,
+  "agreementType": "",
+  "signatoryName": "",
+  "signatoryDesignation": "",
+  "projectCategory": "",
+  "projectName": "",
+  "agreementStatus": "",
+  "initiatedBy": "",
+  "createdAt": {
+   "$date": "2026-06-20T14:15:06.955Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-20T14:15:06.955Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a36a0a6185afabd58adfe91"
+  },
+  "amount": 5000,
+  "quantity": 1,
+  "stakeholderUserId": {
+   "$oid": "683679315c218242745a74f6"
+  },
+  "unit": "Pieces",
+  "signingDate": "2026-06-21T16:00:00.000Z",
+  "startDate": "2026-06-21T16:00:00.000Z",
+  "endDate": "2026-06-22T16:00:00.000Z",
+  "schoolNeedId": {
+   "$oid": "6a2eb0f4265954af2ed66d51"
+  },
+  "schoolId": "68e3968929c2beb27a9b6d08",
+  "schoolYear": "2026-2027",
+  "specificContribution": "Air-conditioning Units",
+  "stakeholderRepCount": null,
+  "agreementType": "",
+  "signatoryName": "",
+  "signatoryDesignation": "",
+  "projectCategory": "",
+  "projectName": "",
+  "agreementStatus": "",
+  "initiatedBy": "",
+  "createdAt": {
+   "$date": "2026-06-20T14:16:06.669Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-20T14:16:06.669Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a3b9e5c47a2d1fca10163d4"
+  },
+  "amount": 1,
+  "quantity": 3,
+  "stakeholderUserId": {
+   "$oid": "68cd3f6df50b12ff104fae04"
+  },
+  "unit": "Bags",
+  "signingDate": "2026-06-23T16:00:00.000Z",
+  "startDate": "2026-06-23T16:00:00.000Z",
+  "endDate": "2026-06-23T16:00:00.000Z",
+  "schoolNeedId": {
+   "$oid": "6a107f12b3449da0dcf6a91c"
+  },
+  "schoolId": "6854e7069f59b713df9e3057",
+  "schoolYear": "2026-2027",
+  "specificContribution": "Air-conditioning Units",
+  "stakeholderRepCount": 1,
+  "agreementType": "Memorandom of Agreement",
+  "signatoryName": "E2E Signatory",
+  "signatoryDesignation": "CEO",
+  "projectCategory": "Adopt-a-School",
+  "projectName": "",
+  "agreementStatus": "Completed",
+  "initiatedBy": "school",
+  "createdAt": {
+   "$date": "2026-06-24T09:07:40.290Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-02T15:38:00.711Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a69d3a143c47d140dbf0ccf"
+  },
+  "amount": 1,
+  "quantity": 1,
+  "stakeholderUserId": {
+   "$oid": "68cd3f6df50b12ff104fae04"
+  },
+  "unit": "Bags",
+  "signingDate": "2026-07-28T16:00:00.000Z",
+  "startDate": "2026-07-28T16:00:00.000Z",
+  "endDate": "2026-07-28T16:00:00.000Z",
+  "schoolNeedId": {
+   "$oid": "6a10685971148fd98f99c9e9"
+  },
+  "schoolId": "6854e7069f59b713df9e3057",
+  "schoolYear": "2026-2027",
+  "specificContribution": "Flyers",
+  "stakeholderRepCount": 1,
+  "agreementType": "Memorandom of Agreement",
+  "signatoryName": "E2E Signatory",
+  "signatoryDesignation": "CEO",
+  "projectCategory": "Adopt-a-School",
+  "projectName": "test",
+  "agreementStatus": "Completed",
+  "initiatedBy": "central_office",
+  "createdAt": {
+   "$date": "2026-07-29T10:19:13.228Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-29T10:19:13.228Z"
+  },
+  "__v": 0
+ }
+]

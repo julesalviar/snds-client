@@ -1,0 +1,1641 @@
+[
+ {
+  "_id": {
+   "$oid": "68e50b7c517cb24b152679f9"
+  },
+  "projectId": [
+   "68e50851517cb24b15267962"
+  ],
+  "schoolId": "68de21fff5aebe60da44ab26",
+  "code": 61,
+  "description": "Our youngest students in Grade 1, Section 1 deserve a safe and inspiring place to learn. The classroom ceiling is damaged, posing a safety risk. We urgently need plywood to repair it!\nA repaired ceiling means a safe, conducive learning environment where our kids can focus on their studies. Your plywood donation, big or small, will make a HUGE difference. It's an investment in their future!\n",
+  "contributionType": "CONSTRUCTION MATERIALS",
+  "specificContribution": "Latex Paint",
+  "quantity": 10,
+  "unit": "Gallons",
+  "estimatedCost": 5000,
+  "studentBeneficiaries": 1000,
+  "personnelBeneficiaries": 2,
+  "targetDate": "2025-10-11T16:00:00.000Z",
+  "images": [
+   {
+    "id": "670c2d05-9aa3-4ae5-b61d-a1a62e52e6bf",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   },
+   {
+    "id": "22b5e2ce-9fe7-4346-9baa-ed5c5cc5246f",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   },
+   {
+    "id": "03a7a26b-80a1-461d-971b-2b02d5181fb4",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   },
+   {
+    "id": "5a16a258-0bf7-465a-b504-9a2f57ea1a70",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   },
+   {
+    "id": "c2cfc61f-311c-4ae2-8374-4ce57d99a9b5",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   }
+  ],
+  "engagement": [],
+  "schoolYear": "2025-2026",
+  "createdAt": "Tue Oct 07 2025 12:45:48 GMT+0000 (Coordinated Universal Time)",
+  "updatedAt": "Tue Oct 07 2025 12:54:01 GMT+0000 (Coordinated Universal Time)",
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ed0f035ef2832807f103b8"
+  },
+  "projectId": [
+   "68ed0e655ef2832807f10371"
+  ],
+  "schoolId": "68e3968929c2beb27a9b6d08",
+  "code": 78,
+  "description": "Any description. Sample description. Appearing sample description.",
+  "contributionType": "CONSTRUCTION MATERIALS",
+  "specificContribution": "Cement",
+  "quantity": 100,
+  "unit": "Pieces",
+  "estimatedCost": 10000,
+  "studentBeneficiaries": 100,
+  "personnelBeneficiaries": 10,
+  "targetDate": "2025-10-30T16:00:00.000Z",
+  "images": [
+   {
+    "id": "9ceb62b10895",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   }
+  ],
+  "schoolYear": "2025-2026",
+  "createdAt": "Mon Oct 13 2025 14:38:59 GMT+0000 (Coordinated Universal Time)",
+  "updatedAt": {
+   "$date": "2026-04-04T11:08:40.143Z"
+  },
+  "__v": 0,
+  "implementationStatus": "Completed"
+ },
+ {
+  "_id": {
+   "$oid": "68ef622ce102a395ef106d77"
+  },
+  "projectId": [
+   "68ef5491e102a395ef106c2a"
+  ],
+  "schoolId": "68ef4d43e102a395ef10693e",
+  "code": 87,
+  "description": "Cement  is necessary in this project more specifically on the rehabilitation of school fence, completion of covered court bleachers, school pathway and construction of additional classroom.",
+  "contributionType": "CONSTRUCTION MATERIALS",
+  "specificContribution": "Cement",
+  "quantity": 100,
+  "unit": "Sacks",
+  "estimatedCost": 150000,
+  "studentBeneficiaries": 1839,
+  "personnelBeneficiaries": 54,
+  "targetDate": "2025-10-30T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": "Wed Oct 15 2025 08:58:20 GMT+0000 (Coordinated Universal Time)",
+  "updatedAt": "Wed Oct 15 2025 08:58:20 GMT+0000 (Coordinated Universal Time)",
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ef64e7e102a395ef106ef2"
+  },
+  "projectId": [
+   "68ef5491e102a395ef106c2a"
+  ],
+  "schoolId": "68ef4d43e102a395ef10693e",
+  "code": 88,
+  "description": "Enamel Paint  is a need on this project  to repaint classroom buildings, classroom plant boxes, classroom furniture, comfort rooms and school administrative building.",
+  "contributionType": "CONSTRUCTION MATERIALS",
+  "specificContribution": "Enamel Paint",
+  "quantity": 30,
+  "unit": "Gallons",
+  "estimatedCost": 22500,
+  "studentBeneficiaries": 1839,
+  "personnelBeneficiaries": 54,
+  "targetDate": "2025-08-17T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": "Wed Oct 15 2025 09:09:59 GMT+0000 (Coordinated Universal Time)",
+  "updatedAt": "Wed Oct 15 2025 09:09:59 GMT+0000 (Coordinated Universal Time)",
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ef67b0e102a395ef106f35"
+  },
+  "projectId": [
+   "68ef5491e102a395ef106c2a"
+  ],
+  "schoolId": "68ef4d43e102a395ef10693e",
+  "code": 89,
+  "description": " RRC Project requires Paint  (Latex Paint)  to be used in repainting of school building ,plant boxes, comfort rooms and classroom walls. This need help to maintain the school cleanliness and beautification of learning environment.",
+  "contributionType": "CONSTRUCTION MATERIALS",
+  "specificContribution": "Latex Paint",
+  "quantity": 30,
+  "unit": "Gallons",
+  "estimatedCost": 18000,
+  "studentBeneficiaries": 1839,
+  "personnelBeneficiaries": 54,
+  "targetDate": "2025-08-17T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": "Wed Oct 15 2025 09:21:52 GMT+0000 (Coordinated Universal Time)",
+  "updatedAt": "Wed Oct 15 2025 09:21:52 GMT+0000 (Coordinated Universal Time)",
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ef6983e102a395ef106f74"
+  },
+  "projectId": [
+   "68ef5491e102a395ef106c2a"
+  ],
+  "schoolId": "68ef4d43e102a395ef10693e",
+  "code": 90,
+  "description": "Paint brush  requires in RRC Project because this need  is essential  to make learning environment  attractive to learners and parents. Making the school  beautiful and clean can encourage learners, parents and stakeholders to support the school.",
+  "contributionType": "CONSTRUCTION MATERIALS",
+  "specificContribution": "Paint Brush",
+  "quantity": 45,
+  "unit": "Pieces",
+  "estimatedCost": 3000,
+  "studentBeneficiaries": 1839,
+  "personnelBeneficiaries": 54,
+  "targetDate": "2025-08-17T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": "Wed Oct 15 2025 09:29:39 GMT+0000 (Coordinated Universal Time)",
+  "updatedAt": "Wed Oct 15 2025 09:29:39 GMT+0000 (Coordinated Universal Time)",
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ef6bebe102a395ef106fb3"
+  },
+  "projectId": [
+   "68ef5491e102a395ef106c2a"
+  ],
+  "schoolId": "68ef4d43e102a395ef10693e",
+  "code": 91,
+  "description": "The school is in need of 45 paint roller to make the work easier for the teachers. This is mostly need during repainting of classroom building, classroom, office and classroom furniture, plant boxes and other facilities of the school. Indeed the school is looking for partners to support in our needs hence the fund is insufficient .",
+  "contributionType": "CONSTRUCTION MATERIALS",
+  "specificContribution": "Paint Roller ",
+  "quantity": 45,
+  "unit": "Pieces",
+  "estimatedCost": 3000,
+  "studentBeneficiaries": 1839,
+  "personnelBeneficiaries": 54,
+  "targetDate": "2025-08-17T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": "Wed Oct 15 2025 09:39:55 GMT+0000 (Coordinated Universal Time)",
+  "updatedAt": "Wed Oct 15 2025 09:39:55 GMT+0000 (Coordinated Universal Time)",
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ef6ecde102a395ef107086"
+  },
+  "projectId": [
+   "68ef5491e102a395ef106c2a"
+  ],
+  "schoolId": "68ef4d43e102a395ef10693e",
+  "code": 92,
+  "description": "RRC project needs G.I. sheets to be used in E2E Stakeholder 052 improvement and other facilities of the school like construction of reading center  and dirty kitchen for our feeding program.",
+  "contributionType": "CONSTRUCTION MATERIALS",
+  "specificContribution": "G.i. Sheets",
+  "quantity": 50,
+  "unit": "Pieces",
+  "estimatedCost": 13000,
+  "studentBeneficiaries": 1839,
+  "personnelBeneficiaries": 54,
+  "targetDate": "2025-10-26T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": "Wed Oct 15 2025 09:52:13 GMT+0000 (Coordinated Universal Time)",
+  "updatedAt": "Wed Oct 15 2025 09:52:13 GMT+0000 (Coordinated Universal Time)",
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ef735de102a395ef1070dc"
+  },
+  "projectId": [
+   "68ef5491e102a395ef106c2a"
+  ],
+  "schoolId": "68ef4d43e102a395ef10693e",
+  "code": 93,
+  "description": "The school is in need of 9n classroom due to increase of school population  .Todays school year ,the school initiates shifting of classes due to lack of classrooms. Thus, any help will be highly appreciated in supporting the school regarding this necessity. The school is widely open for stakeholders(companies, foundation)to materialized this project.",
+  "contributionType": "INFRASTRUCTURE",
+  "specificContribution": "New Classroom Construction",
+  "quantity": 9,
+  "unit": "Units",
+  "estimatedCost": 10000000,
+  "studentBeneficiaries": 1839,
+  "personnelBeneficiaries": 54,
+  "targetDate": "2025-11-09T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": "Wed Oct 15 2025 10:11:41 GMT+0000 (Coordinated Universal Time)",
+  "updatedAt": "Wed Oct 15 2025 10:11:41 GMT+0000 (Coordinated Universal Time)",
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ef74d4e102a395ef10711b"
+  },
+  "projectId": [
+   "68ef5491e102a395ef106c2a"
+  ],
+  "schoolId": "68ef4d43e102a395ef10693e",
+  "code": 94,
+  "description": "Construction of fence at the left and right side of the school .It is the school’s priority since it is the responsibility to secure its properties most especially the learners’ welfare. As of now the school cannot guarantee a hundred percent security specifically at night and doing its part to assure that the learners won’t escape from school campus. Previous years, the school tries to mend the back fence using G.I. sheets but some residents dismantle and used as their way in going to the front area of the school where some stores are located.We do hope that we can have a kind hearted sponsor for this project.",
+  "contributionType": "INFRASTRUCTURE",
+  "specificContribution": "Construction Of Fence",
+  "quantity": 80,
+  "unit": "Spans",
+  "estimatedCost": 800000,
+  "studentBeneficiaries": 1839,
+  "personnelBeneficiaries": 54,
+  "targetDate": "2025-11-23T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": "Wed Oct 15 2025 10:17:56 GMT+0000 (Coordinated Universal Time)",
+  "updatedAt": "Wed Oct 15 2025 10:17:56 GMT+0000 (Coordinated Universal Time)",
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ef79d0e102a395ef107168"
+  },
+  "projectId": [
+   "68ef5491e102a395ef106c2a"
+  ],
+  "schoolId": "68ef4d43e102a395ef10693e",
+  "code": 95,
+  "description": "Construction of school  gate for the learners only. The school intended to have separate gate for the learners and vehicles to secure their safety .It is also  away of managing the pupils in going in -and-out of the school .",
+  "contributionType": "INFRASTRUCTURE",
+  "specificContribution": "Construction Of Gate",
+  "quantity": 1,
+  "unit": "Spans",
+  "estimatedCost": 50000,
+  "studentBeneficiaries": 1839,
+  "personnelBeneficiaries": 54,
+  "targetDate": "2025-11-23T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": "Wed Oct 15 2025 10:39:12 GMT+0000 (Coordinated Universal Time)",
+  "updatedAt": "Wed Oct 15 2025 10:39:12 GMT+0000 (Coordinated Universal Time)",
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ef7c27e102a395ef1071a7"
+  },
+  "projectId": [
+   "68ef5491e102a395ef106c2a"
+  ],
+  "schoolId": "68ef4d43e102a395ef10693e",
+  "code": 96,
+  "description": "Lagao 2nd Bo. Elementary School needs school landmark “I LOVE LSBES’ to give the school a unique identity and helps build pride among students, teachers, and the community. It makes the school easier to recognize and locate, especially for new students or visitors. Landmarks can also have cultural or historical meaning, telling the story of the school’s past and achievements. In addition, they often serve as meeting points for students and are useful during events or emergencies. Finally, a landmark adds beauty to the school environment, making it more welcoming and attractive.",
+  "contributionType": "INFRASTRUCTURE",
+  "specificContribution": "Construction Of School Landmark",
+  "quantity": 1,
+  "unit": "Spans",
+  "estimatedCost": 80000,
+  "studentBeneficiaries": 1839,
+  "personnelBeneficiaries": 54,
+  "targetDate": "2025-12-14T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": "Wed Oct 15 2025 10:49:11 GMT+0000 (Coordinated Universal Time)",
+  "updatedAt": "Wed Oct 15 2025 10:49:11 GMT+0000 (Coordinated Universal Time)",
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f07550e102a395ef1097bb"
+  },
+  "projectId": [
+   "68f07189e102a395ef10973f"
+  ],
+  "schoolId": "68f06a8de102a395ef109668",
+  "code": 113,
+  "description": "At our school, we recognize that many families face financial hardships that can prevent children from enrolling in school. To help overcome this barrier, we are launching a uniform provision program aimed at encouraging enrollment from Kindergarten to Grade 6. By providing uniforms to less fortunate learners, we hope to create a sense of belonging and boost their confidence.\nWe are reaching out to you, our compassionate partners, to join us in this mission. Your support will directly impact the lives of our students, ensuring that every child has the chance to learn and thrive.\nWe eagerly anticipate a collaborative and rewarding partnership. Please feel free to contact us at 090000000000 or email us at (school SNDS DepEd email) to discuss how you can get involved.\nGod bless.",
+  "contributionType": "SCHOOL SUPPLIES AND UNIFORMS",
+  "specificContribution": "Uniform",
+  "quantity": 5,
+  "unit": "Sets",
+  "estimatedCost": 1000,
+  "studentBeneficiaries": 5,
+  "personnelBeneficiaries": 0,
+  "targetDate": "2025-07-25T16:00:00.000Z",
+  "images": [
+   {
+    "id": "2927fd31",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   },
+   {
+    "id": "3845ef78",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   },
+   {
+    "id": "14381844",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   }
+  ],
+  "schoolYear": "2025-2026",
+  "createdAt": "Thu Oct 16 2025 04:32:16 GMT+0000 (Coordinated Universal Time)",
+  "updatedAt": {
+   "$date": "2025-10-17T07:30:58.580Z"
+  },
+  "__v": 0,
+  "implementationStatus": "Completed"
+ },
+ {
+  "_id": {
+   "$oid": "68f33d5a95f94d47791fe929"
+  },
+  "projectId": [
+   "68e47dcd118f503ca163c9dd"
+  ],
+  "schoolId": "6854e7069f59b713df9e3057",
+  "code": 128,
+  "description": "test",
+  "contributionType": "APPLIANCES AND EQUIPMENT",
+  "specificContribution": "Air-conditioning Units",
+  "quantity": 10,
+  "unit": "Bags",
+  "estimatedCost": 1,
+  "studentBeneficiaries": 1,
+  "personnelBeneficiaries": 1,
+  "targetDate": "2025-10-17T16:00:00.000Z",
+  "images": [
+   {
+    "id": "87b6c6917c91",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   },
+   {
+    "id": "94c8ace257b4",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   },
+   {
+    "id": "ad5136721fb3",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   },
+   {
+    "id": "a30b622abbea",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   },
+   {
+    "id": "ecb2a664e8f3",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   }
+  ],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2025-10-18T07:10:18.367Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-27T21:47:32.829Z"
+  },
+  "__v": 0,
+  "implementationStatus": "Looking for partner"
+ },
+ {
+  "_id": {
+   "$oid": "69114c4d8b6331383b7a5a4d"
+  },
+  "projectId": [
+   "691145598b6331383b7a588f"
+  ],
+  "schoolId": "68db4a7622ce41d50ffdeb6f",
+  "code": 638,
+  "description": "Increase the Proficiency level of K-6 learners in all learning areas by 80%.",
+  "contributionType": "INFRASTRUCTURE",
+  "specificContribution": "Library Repair",
+  "quantity": 1,
+  "unit": "Lots",
+  "estimatedCost": 160000,
+  "studentBeneficiaries": 915,
+  "personnelBeneficiaries": 35,
+  "targetDate": "2025-10-19T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2025-11-10T02:22:05.133Z"
+  },
+  "updatedAt": {
+   "$date": "2025-11-10T02:22:05.133Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "691559ad1265c380aa62ce49"
+  },
+  "projectId": [
+   "68f74363530853e994cf339d"
+  ],
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "code": 871,
+  "description": "To create a more comfortable, healthy, and productive learning environment. For cooling effect that benefits students, staff, and the school's operational efficiency",
+  "contributionType": "APPLIANCES AND EQUIPMENT",
+  "specificContribution": "Fans",
+  "quantity": 4,
+  "unit": "Pieces",
+  "estimatedCost": 20000,
+  "studentBeneficiaries": 1500,
+  "personnelBeneficiaries": 60,
+  "targetDate": "2025-12-30T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2025-11-13T04:08:13.879Z"
+  },
+  "updatedAt": {
+   "$date": "2025-11-13T04:08:13.879Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69155aeb1265c380aa62ceb8"
+  },
+  "projectId": [
+   "68f74331530853e994cf3379"
+  ],
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "code": 872,
+  "description": "To empower teachers with new tools and resources to make their lessons more dynamic and effective",
+  "contributionType": "TECHNOLOGY",
+  "specificContribution": "Computers",
+  "quantity": 40,
+  "unit": "Pieces",
+  "estimatedCost": 400000,
+  "studentBeneficiaries": 800,
+  "personnelBeneficiaries": 24,
+  "targetDate": "2026-03-30T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2025-11-13T04:13:31.436Z"
+  },
+  "updatedAt": {
+   "$date": "2025-11-13T04:13:31.436Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69155b581265c380aa62cf11"
+  },
+  "projectId": [
+   "68f74331530853e994cf3379"
+  ],
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "code": 873,
+  "description": "To empower teachers with new tools and resources to make their lessons more dynamic and effective",
+  "contributionType": "TECHNOLOGY",
+  "specificContribution": "Flash Drive",
+  "quantity": 10,
+  "unit": "Pieces",
+  "estimatedCost": 300,
+  "studentBeneficiaries": 300,
+  "personnelBeneficiaries": 24,
+  "targetDate": "2026-03-30T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2025-11-13T04:15:20.247Z"
+  },
+  "updatedAt": {
+   "$date": "2025-11-13T04:15:20.247Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69155bcd1265c380aa62cf74"
+  },
+  "projectId": [
+   "68f74331530853e994cf3379"
+  ],
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "code": 874,
+  "description": "To empower teachers with new tools and resources to make their lessons more dynamic and effective",
+  "contributionType": "TECHNOLOGY",
+  "specificContribution": "Laptops",
+  "quantity": 5,
+  "unit": "Pieces",
+  "estimatedCost": 1250000,
+  "studentBeneficiaries": 240,
+  "personnelBeneficiaries": 24,
+  "targetDate": "2026-03-30T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2025-11-13T04:17:17.364Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-03T02:07:53.590Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69155ce71265c380aa62d0d0"
+  },
+  "projectId": [
+   "68f70c7a530853e994cf2943"
+  ],
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "code": 875,
+  "description": " To upgrade Internet connection",
+  "contributionType": "TECHNOLOGY",
+  "specificContribution": "Internet Connectivity",
+  "quantity": 36,
+  "unit": "Months",
+  "estimatedCost": 50000,
+  "studentBeneficiaries": 2000,
+  "personnelBeneficiaries": 60,
+  "targetDate": "2026-03-30T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2025-11-13T04:21:59.911Z"
+  },
+  "updatedAt": {
+   "$date": "2025-11-13T04:21:59.911Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69155de31265c380aa62d177"
+  },
+  "projectId": [
+   "68f70bbc530853e994cf290d"
+  ],
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "code": 877,
+  "description": "To procure photocopy  and Riso machines and printers for instructional materials production",
+  "contributionType": "APPLIANCES AND EQUIPMENT",
+  "specificContribution": "Risograph",
+  "quantity": 1,
+  "unit": "Units",
+  "estimatedCost": 200000,
+  "studentBeneficiaries": 2000,
+  "personnelBeneficiaries": 60,
+  "targetDate": "2026-06-29T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2025-11-13T04:26:11.052Z"
+  },
+  "updatedAt": {
+   "$date": "2025-11-13T04:26:11.052Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69155ee61265c380aa62d2be"
+  },
+  "projectId": [
+   "68f70c31530853e994cf2931"
+  ],
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "code": 878,
+  "description": "To provide clean and potable water for the whole school community.",
+  "contributionType": "INFRASTRUCTURE",
+  "specificContribution": "Water System",
+  "quantity": 1,
+  "unit": "Lots",
+  "estimatedCost": 100000,
+  "studentBeneficiaries": 2000,
+  "personnelBeneficiaries": 60,
+  "targetDate": "2026-12-30T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2025-11-13T04:30:30.264Z"
+  },
+  "updatedAt": {
+   "$date": "2025-11-13T04:30:30.264Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "692f971d7e98a7e235085e66"
+  },
+  "projectId": [
+   "68f70bbc530853e994cf290d"
+  ],
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "code": 1125,
+  "description": "Support to Schools and Learners Program",
+  "contributionType": "OFFICE SUPPLIES",
+  "specificContribution": "Ink",
+  "quantity": 240,
+  "unit": "Bottles",
+  "estimatedCost": 100800,
+  "studentBeneficiaries": 500,
+  "personnelBeneficiaries": 60,
+  "targetDate": "2026-03-30T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2025-12-03T01:49:17.564Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-03T01:49:17.564Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "692f97ff7e98a7e235085e89"
+  },
+  "projectId": [
+   "68f70bf6530853e994cf291f"
+  ],
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "code": 1126,
+  "description": "To provide concrete and covered pathways and water drainage.",
+  "contributionType": "CONSTRUCTION MATERIALS",
+  "specificContribution": "Cement",
+  "quantity": 50,
+  "unit": "Bags",
+  "estimatedCost": 11000,
+  "studentBeneficiaries": 300,
+  "personnelBeneficiaries": 60,
+  "targetDate": "2026-03-30T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2025-12-03T01:53:03.138Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-03T01:53:03.138Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "692f9c747e98a7e235085f61"
+  },
+  "projectId": [
+   "68f70ad2530853e994cf28b3"
+  ],
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "code": 1127,
+  "description": "To ensure a safe, clean, and conducive learning environment for students and staff while protecting the school's physical assets",
+  "contributionType": "CONSTRUCTION MATERIALS",
+  "specificContribution": "Enamel Paint",
+  "quantity": 50,
+  "unit": "Gallons",
+  "estimatedCost": 40000,
+  "studentBeneficiaries": 2000,
+  "personnelBeneficiaries": 60,
+  "targetDate": "2026-03-30T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2025-12-03T02:12:04.644Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-03T02:12:04.644Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "692f9ccb7e98a7e235085f81"
+  },
+  "projectId": [
+   "68f70ad2530853e994cf28b3"
+  ],
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "code": 1128,
+  "description": "To ensure a safe, clean, and conducive learning environment for students and staff while protecting the school's physical assets",
+  "contributionType": "CONSTRUCTION MATERIALS",
+  "specificContribution": "Latex Paint",
+  "quantity": 40,
+  "unit": "Gallons",
+  "estimatedCost": 20000,
+  "studentBeneficiaries": 2000,
+  "personnelBeneficiaries": 60,
+  "targetDate": "2026-03-30T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2025-12-03T02:13:31.329Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-03T02:13:31.329Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "692f9d1a7e98a7e235085fa3"
+  },
+  "projectId": [
+   "68f70ad2530853e994cf28b3"
+  ],
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "code": 1129,
+  "description": "To ensure a safe, clean, and conducive learning environment for students and staff while protecting the school's physical assets",
+  "contributionType": "CONSTRUCTION MATERIALS",
+  "specificContribution": "Roof Paint",
+  "quantity": 20,
+  "unit": "Gallons",
+  "estimatedCost": 18000,
+  "studentBeneficiaries": 2000,
+  "personnelBeneficiaries": 60,
+  "targetDate": "2026-03-30T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2025-12-03T02:14:50.255Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-03T02:14:50.255Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "692f9e567e98a7e235085fca"
+  },
+  "projectId": [
+   "68f5f312530853e994cf1229"
+  ],
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "code": 1130,
+  "description": "t least 90% or 52 out of 58 teachers utilize the Division LMS portal to  access Learning Resources and enhance the teaching and learning process.",
+  "contributionType": "APPLIANCES AND EQUIPMENT",
+  "specificContribution": "Lapel",
+  "quantity": 35,
+  "unit": "Pieces",
+  "estimatedCost": 35000,
+  "studentBeneficiaries": 2000,
+  "personnelBeneficiaries": 35,
+  "targetDate": "2026-03-30T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2025-12-03T02:20:06.962Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-03T02:20:06.962Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "692f9edd7e98a7e235085fed"
+  },
+  "projectId": [
+   "68f70bf6530853e994cf291f"
+  ],
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "code": 1131,
+  "description": "Support to Schools and Learners Program",
+  "contributionType": "CONSTRUCTION MATERIALS",
+  "specificContribution": "Plywood",
+  "quantity": 60,
+  "unit": "Sheets",
+  "estimatedCost": 48000,
+  "studentBeneficiaries": 2000,
+  "personnelBeneficiaries": 6,
+  "targetDate": "2026-03-30T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2025-12-03T02:22:21.452Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-03T02:22:21.452Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "692f9fb17e98a7e23508604b"
+  },
+  "projectId": [
+   "68f70bbc530853e994cf290d"
+  ],
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "code": 1132,
+  "description": "Support to Schools and Learners Program",
+  "contributionType": "TECHNOLOGY",
+  "specificContribution": "Printer",
+  "quantity": 25,
+  "unit": "Pieces",
+  "estimatedCost": 325000,
+  "studentBeneficiaries": 2000,
+  "personnelBeneficiaries": 25,
+  "targetDate": "2026-03-30T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2025-12-03T02:25:53.679Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-03T02:25:53.679Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "692fa07b7e98a7e235086072"
+  },
+  "projectId": [
+   "68f5f717530853e994cf1352"
+  ],
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "code": 1133,
+  "description": "To enhance teaching quality and learners learning by empowering the 58 teachers through regular and effective SLAC sessions",
+  "contributionType": "TECHNOLOGY",
+  "specificContribution": "Smart TV",
+  "quantity": 9,
+  "unit": "Pieces",
+  "estimatedCost": 400000,
+  "studentBeneficiaries": 2000,
+  "personnelBeneficiaries": 9,
+  "targetDate": "2026-03-30T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2025-12-03T02:29:15.260Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-03T02:29:15.260Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "693a6ce72565732948e6ced6"
+  },
+  "projectId": [
+   "693a45ef2565732948e6c46b",
+   "693a42652565732948e6c319"
+  ],
+  "schoolId": "68eb95ed7b99d1ac41eb0920",
+  "code": 1239,
+  "description": "fjlskdfldkfsadkljfaslkdfjals;kdfjalskdfj;aslkdfja;slkdfjlas;dkfjalskdfjasldkfjasldk;fjalskdfjasldk",
+  "contributionType": "CONSTRUCTION MATERIALS",
+  "specificContribution": "Cement",
+  "quantity": 200,
+  "unit": "Bags",
+  "estimatedCost": 40000,
+  "studentBeneficiaries": 500,
+  "personnelBeneficiaries": 15,
+  "targetDate": "2025-12-14T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2025-12-11T07:04:07.199Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-30T00:42:37.439Z"
+  },
+  "__v": 0,
+  "implementationStatus": "Looking for partner"
+ },
+ {
+  "_id": {
+   "$oid": "693faa392aa9f807b1c01390"
+  },
+  "projectId": [
+   "693a45472565732948e6c44e"
+  ],
+  "schoolId": "68eb95ed7b99d1ac41eb0920",
+  "code": 1261,
+  "description": "kjdflasdkjf;lasdkjf;laskdfj;lkasdjf",
+  "contributionType": "APPLIANCES AND EQUIPMENT",
+  "specificContribution": "Fire Extinguisher",
+  "quantity": 4,
+  "unit": "Units",
+  "estimatedCost": 10000,
+  "studentBeneficiaries": 500,
+  "personnelBeneficiaries": 10,
+  "targetDate": "2025-12-29T16:00:00.000Z",
+  "images": [
+   {
+    "id": "06e3b8069c35",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   },
+   {
+    "id": "9bfd997195c6",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   }
+  ],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2025-12-15T06:27:05.597Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-05T06:21:42.923Z"
+  },
+  "__v": 0,
+  "implementationStatus": "Completed"
+ },
+ {
+  "_id": {
+   "$oid": "693fce7004db8fea9c4c52eb"
+  },
+  "projectId": [
+   "693fc9c004db8fea9c4c527f"
+  ],
+  "schoolId": "693a33962565732948e6be11",
+  "code": 1262,
+  "description": "The E2E Person 025 Integrated school has a total population of 1500 learners. .........",
+  "contributionType": "INFRASTRUCTURE",
+  "specificContribution": "Comfort Room Construction",
+  "quantity": 1,
+  "unit": "Units",
+  "estimatedCost": 40000,
+  "studentBeneficiaries": 40,
+  "personnelBeneficiaries": 1,
+  "targetDate": "2025-12-29T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2025-12-15T09:01:36.989Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-10T01:59:48.808Z"
+  },
+  "__v": 0,
+  "implementationStatus": "Looking for partner"
+ },
+ {
+  "_id": {
+   "$oid": "694877c679acd18731ca84e2"
+  },
+  "projectId": [
+   "693a44942565732948e6c3fe"
+  ],
+  "schoolId": "68eb95ed7b99d1ac41eb0920",
+  "code": 1263,
+  "description": "The project is......",
+  "contributionType": "APPLIANCES AND EQUIPMENT(2)",
+  "specificContribution": "Weighing Scale ",
+  "quantity": 2,
+  "unit": "Units",
+  "estimatedCost": 5000,
+  "studentBeneficiaries": 200,
+  "personnelBeneficiaries": 2,
+  "targetDate": "2025-12-29T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2025-12-21T22:42:14.923Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-28T02:44:14.075Z"
+  },
+  "__v": 0,
+  "implementationStatus": "Looking for partner"
+ },
+ {
+  "_id": {
+   "$oid": "695053e5a1e740387ede4eb0"
+  },
+  "projectId": [
+   "68e47dcd118f503ca163c9dd"
+  ],
+  "schoolId": "6854e7069f59b713df9e3057",
+  "code": 1269,
+  "description": "test",
+  "contributionType": "ADVOCACY & SIGNAGES",
+  "specificContribution": "Flyers",
+  "quantity": 10,
+  "unit": "Bags",
+  "estimatedCost": 20,
+  "studentBeneficiaries": 2,
+  "personnelBeneficiaries": 1,
+  "targetDate": "2025-12-27T16:00:00.000Z",
+  "images": [
+   {
+    "id": "61128c1c8572",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   }
+  ],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2025-12-27T21:47:17.313Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-04T20:44:39.591Z"
+  },
+  "__v": 0,
+  "implementationStatus": "Completed"
+ },
+ {
+  "_id": {
+   "$oid": "695b2ce00e287ba3662ce04b"
+  },
+  "projectId": [
+   "695b2c410e287ba3662cdfe5"
+  ],
+  "schoolId": "695b2b2e0e287ba3662cdf65",
+  "code": 1271,
+  "description": "The SMN project aims to strengthen the capacity of all SPFP coordinators to effectively mobilize and sustain partnerships with stakeholders, generating concrete support and resources that directly contribute to the delivery of quality, inclusive, and learner-centered education in line with the DepEd vision and mission.",
+  "contributionType": "PERSONNEL SUPPORT",
+  "specificContribution": "Training Skills Development And Scholarship",
+  "quantity": 1,
+  "unit": "Sets",
+  "estimatedCost": 100000,
+  "studentBeneficiaries": 25000,
+  "personnelBeneficiaries": 6000,
+  "targetDate": "2026-03-27T16:00:00.000Z",
+  "images": [
+   {
+    "id": "2f2e6917a6ee",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   }
+  ],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2026-01-05T03:15:44.229Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-05T03:19:40.139Z"
+  },
+  "__v": 0,
+  "implementationStatus": "Completed"
+ },
+ {
+  "_id": {
+   "$oid": "695b3f110e287ba3662ce37c"
+  },
+  "projectId": [
+   "695b3d430e287ba3662ce31c"
+  ],
+  "schoolId": "695b2b2e0e287ba3662cdf65",
+  "code": 1273,
+  "description": "Project MORENO is a capacity-building initiative focused on training trainers to strengthen schools’ partnership development capabilities. The project equips school leaders and coordinators with the knowledge and skills to effectively engage, mobilize, and sustain partnerships with stakeholders, enabling schools to generate resources and support that contribute to quality, inclusive, and learner-centered education in line with the DepEd vision and mission.",
+  "contributionType": "PERSONNEL SUPPORT",
+  "specificContribution": "Training Skills Development And Scholarship",
+  "quantity": 3,
+  "unit": "Personnel",
+  "estimatedCost": 500000,
+  "studentBeneficiaries": 25000,
+  "personnelBeneficiaries": 5000,
+  "targetDate": "2026-02-26T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2026-01-05T04:33:21.085Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-05T04:33:21.085Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6961000388891a986cfa3950"
+  },
+  "projectId": [
+   "6960fe6988891a986cfa38d8",
+   "6960fdec88891a986cfa38c1"
+  ],
+  "schoolId": "6960fd3488891a986cfa3876",
+  "code": 1302,
+  "description": "bakfoasncla",
+  "contributionType": "CONSTRUCTION MATERIALS",
+  "specificContribution": "Cement",
+  "quantity": 100,
+  "unit": "Bags",
+  "estimatedCost": 25000,
+  "studentBeneficiaries": 420,
+  "personnelBeneficiaries": 21,
+  "targetDate": "2026-01-18T16:00:00.000Z",
+  "images": [
+   {
+    "id": "3092ef34f8b8",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   }
+  ],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2026-01-09T13:17:55.581Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-09T13:24:08.566Z"
+  },
+  "__v": 0,
+  "implementationStatus": "35% Complete"
+ },
+ {
+  "_id": {
+   "$oid": "697193a49643a14e0925539a"
+  },
+  "projectId": [
+   "697190f89643a14e0925526b"
+  ],
+  "schoolId": "69718f549643a14e092551c2",
+  "code": 1579,
+  "description": "Gasa sa Pagbasa",
+  "contributionType": "INFRASTRUCTURE",
+  "specificContribution": "Comfort Room Construction",
+  "quantity": 3,
+  "unit": "Boxes",
+  "estimatedCost": 5000,
+  "studentBeneficiaries": 50,
+  "personnelBeneficiaries": 9,
+  "targetDate": "2026-01-30T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2026-01-22T03:04:04.023Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-22T03:04:04.023Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6979747994dac03b3291d960"
+  },
+  "projectId": [
+   "693a42652565732948e6c319",
+   "693a45ef2565732948e6c46b"
+  ],
+  "schoolId": "68eb95ed7b99d1ac41eb0920",
+  "code": 1655,
+  "description": "alkfdjsadalkfjasdlkfjasdslkf",
+  "contributionType": "CONSTRUCTION MATERIALS",
+  "specificContribution": "Deformed Bar",
+  "quantity": 10,
+  "unit": "Lengths",
+  "estimatedCost": 1600,
+  "studentBeneficiaries": 300,
+  "personnelBeneficiaries": 300,
+  "targetDate": "2026-01-28T16:00:00.000Z",
+  "images": [
+   {
+    "id": "608e86ff956c",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   },
+   {
+    "id": "f6298045f772",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   },
+   {
+    "id": "883b5fe76177",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   },
+   {
+    "id": "8c03cd9afef6",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   }
+  ],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2026-01-28T02:29:13.763Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-03T06:38:22.168Z"
+  },
+  "__v": 0,
+  "implementationStatus": "50% Complete"
+ },
+ {
+  "_id": {
+   "$oid": "6996b3400f37971152f7003c"
+  },
+  "projectId": [
+   "6965c82a88891a986cfaf645"
+  ],
+  "schoolId": "68eb95ed7b99d1ac41eb0920",
+  "code": 1922,
+  "description": "For our AO and PDO",
+  "contributionType": "TECHNOLOGY",
+  "specificContribution": "Laptops",
+  "quantity": 2,
+  "unit": "Pieces",
+  "estimatedCost": 1000,
+  "studentBeneficiaries": 100,
+  "personnelBeneficiaries": 2,
+  "targetDate": "2026-05-30T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2026-02-19T06:52:48.014Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-19T06:52:48.014Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69aebd7c02726c11910640bd"
+  },
+  "projectId": [
+   "69aebd1202726c1191063fea"
+  ],
+  "schoolId": "68db8fd322ce41d50ffdf0bc",
+  "code": 2148,
+  "description": "To provide security, safety, and proper boundary definition for the property. This project aims to build a durable and well-designed fence that will protect the area from unauthorized access and ensure the safety of the people and assets inside the premises.",
+  "contributionType": "CONSTRUCTION MATERIALS",
+  "specificContribution": "Cement",
+  "quantity": 55,
+  "unit": "Bags",
+  "estimatedCost": 12650,
+  "studentBeneficiaries": 142,
+  "personnelBeneficiaries": 9,
+  "targetDate": "2026-03-08T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2026-03-09T12:30:52.161Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-09T12:30:52.161Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69aebdd302726c119106418d"
+  },
+  "projectId": [
+   "69aebd1202726c1191063fea"
+  ],
+  "schoolId": "68db8fd322ce41d50ffdf0bc",
+  "code": 2149,
+  "description": "To provide security, safety, and proper boundary definition for the property. This project aims to build a durable and well-designed fence that will protect the area from unauthorized access and ensure the safety of the people and assets inside the premises.",
+  "contributionType": "CONSTRUCTION MATERIALS",
+  "specificContribution": "Hollow blocks",
+  "quantity": 1301,
+  "unit": "Pieces",
+  "estimatedCost": 13010,
+  "studentBeneficiaries": 142,
+  "personnelBeneficiaries": 9,
+  "targetDate": "2026-03-08T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2026-03-09T12:32:19.583Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-09T12:32:19.583Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69c660586efa24553c4556d3"
+  },
+  "projectId": [
+   "6949c97b36a73dcc591f2816"
+  ],
+  "schoolId": "6854e7069f59b713df9e3057",
+  "code": 2379,
+  "description": "test",
+  "contributionType": "ADVOCACY & SIGNAGES",
+  "specificContribution": "Flyers",
+  "quantity": 2,
+  "unit": "Bags",
+  "estimatedCost": 3,
+  "studentBeneficiaries": 1,
+  "personnelBeneficiaries": 1,
+  "targetDate": "2026-03-26T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2026-03-27T10:47:52.013Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-04T21:34:09.183Z"
+  },
+  "__v": 0,
+  "implementationStatus": "Completed"
+ },
+ {
+  "_id": {
+   "$oid": "69c660706efa24553c45575f"
+  },
+  "projectId": [
+   "6949c97b36a73dcc591f2816"
+  ],
+  "schoolId": "6854e7069f59b713df9e3057",
+  "code": 2380,
+  "description": "",
+  "contributionType": "ADVOCACY & SIGNAGES",
+  "specificContribution": "Free Radio Airtime",
+  "quantity": 1,
+  "unit": "Classrooms",
+  "estimatedCost": 1,
+  "studentBeneficiaries": 1,
+  "personnelBeneficiaries": 1,
+  "targetDate": "2026-03-26T16:00:00.000Z",
+  "images": [
+   {
+    "id": "bbbd4358f6cb",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   }
+  ],
+  "schoolYear": "2026-2027",
+  "createdAt": {
+   "$date": "2026-03-27T10:48:16.837Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-22T13:33:01.792Z"
+  },
+  "__v": 0,
+  "checkedByDivisionAdmin": false
+ },
+ {
+  "_id": {
+   "$oid": "6a01783e3a19393114a9e4d9"
+  },
+  "projectId": [
+   "68ed0e655ef2832807f10371"
+  ],
+  "schoolId": "68e3968929c2beb27a9b6d08",
+  "code": 2786,
+  "description": "",
+  "contributionType": "APPLIANCES AND EQUIPMENT",
+  "specificContribution": "Fans",
+  "quantity": 20,
+  "unit": "Pieces",
+  "estimatedCost": 20000,
+  "studentBeneficiaries": 500,
+  "personnelBeneficiaries": 10,
+  "targetDate": "2026-05-12T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2026-05-11T06:33:34.856Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-11T06:33:34.856Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a10685971148fd98f99c9e9"
+  },
+  "projectId": [
+   "6949c97b36a73dcc591f2816"
+  ],
+  "schoolId": "6854e7069f59b713df9e3057",
+  "code": 3151,
+  "description": "",
+  "contributionType": "ADVOCACY & SIGNAGES",
+  "specificContribution": "Flyers",
+  "quantity": 1,
+  "unit": "Bags",
+  "estimatedCost": 1,
+  "studentBeneficiaries": 1,
+  "personnelBeneficiaries": 1,
+  "targetDate": "2026-05-21T16:00:00.000Z",
+  "images": [
+   {
+    "id": "c707ecab9187",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   }
+  ],
+  "schoolYear": "2026-2027",
+  "createdAt": {
+   "$date": "2026-05-22T14:29:45.567Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-29T10:19:13.465Z"
+  },
+  "__v": 0,
+  "checkedByDivisionAdmin": false,
+  "implementationStatus": "Completed"
+ },
+ {
+  "_id": {
+   "$oid": "6a107f12b3449da0dcf6a91c"
+  },
+  "projectId": [
+   "6949c97b36a73dcc591f2816"
+  ],
+  "schoolId": "6854e7069f59b713df9e3057",
+  "code": 3153,
+  "description": "test",
+  "contributionType": "APPLIANCES AND EQUIPMENT",
+  "specificContribution": "Air-conditioning Units",
+  "quantity": 10,
+  "unit": "Bags",
+  "estimatedCost": 1,
+  "studentBeneficiaries": 1,
+  "personnelBeneficiaries": 1,
+  "targetDate": "2025-10-17T16:00:00.000Z",
+  "images": [
+   {
+    "id": "c00d47a37247",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   },
+   {
+    "id": "66d06a98786d",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   }
+  ],
+  "schoolYear": "2026-2027",
+  "createdAt": {
+   "$date": "2026-05-22T16:06:42.123Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-02T15:38:00.936Z"
+  },
+  "__v": 0,
+  "implementationStatus": "30% Complete",
+  "checkedByDivisionAdmin": false
+ },
+ {
+  "_id": {
+   "$oid": "6a1c3aabef52e6fc98d56cdb"
+  },
+  "projectId": [
+   "6a0819402851b71a7a0c0398"
+  ],
+  "schoolId": "6854e7069f59b713df9e3057",
+  "code": 3484,
+  "description": "",
+  "contributionType": "ADVOCACY & SIGNAGES",
+  "specificContribution": "Flyers",
+  "quantity": 1,
+  "unit": "Bags",
+  "estimatedCost": 1,
+  "studentBeneficiaries": 1,
+  "personnelBeneficiaries": 1,
+  "targetDate": "2026-05-30T16:00:00.000Z",
+  "images": [],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2026-05-31T13:42:03.295Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-31T13:42:03.295Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a2eb0f4265954af2ed66d51"
+  },
+  "projectId": [
+   "6a2eb06e265954af2ed66d12"
+  ],
+  "schoolId": "68e3968929c2beb27a9b6d08",
+  "code": 4020,
+  "description": "this is a sample note",
+  "contributionType": "APPLIANCES AND EQUIPMENT",
+  "specificContribution": "Air-conditioning Units",
+  "quantity": 4,
+  "unit": "Pieces",
+  "estimatedCost": 100000,
+  "studentBeneficiaries": 200,
+  "personnelBeneficiaries": 4,
+  "targetDate": "2026-06-15T16:00:00.000Z",
+  "images": [
+   {
+    "id": "15a76abd0fe3",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   },
+   {
+    "id": "2abfa5ddca1e",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   }
+  ],
+  "schoolYear": "2026-2027",
+  "createdAt": {
+   "$date": "2026-06-14T13:47:32.826Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-22T13:34:25.553Z"
+  },
+  "__v": 0,
+  "implementationStatus": "75% Complete",
+  "checkedByDivisionAdmin": true
+ },
+ {
+  "_id": {
+   "$oid": "6a2f3c4188e972b45e2c2139"
+  },
+  "projectId": [
+   "6a2eb06e265954af2ed66d12"
+  ],
+  "schoolId": "68e3968929c2beb27a9b6d08",
+  "code": 4021,
+  "description": "",
+  "contributionType": "APPLIANCES AND EQUIPMENT",
+  "specificContribution": "Air-conditioning Units",
+  "quantity": 4,
+  "unit": "Pieces",
+  "estimatedCost": 100000,
+  "studentBeneficiaries": 200,
+  "personnelBeneficiaries": 6,
+  "targetDate": "2026-06-16T16:00:00.000Z",
+  "images": [
+   {
+    "id": "5d264c39907b",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   },
+   {
+    "id": "6e1c84a39f85",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   },
+   {
+    "id": "601cfef86e59",
+    "category": "school-needs",
+    "originalUrl": "/assets/deped.png",
+    "thumbnailUrl": "/assets/deped.png"
+   }
+  ],
+  "schoolYear": "2026-2027",
+  "createdAt": {
+   "$date": "2026-06-14T23:41:53.831Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-22T13:34:24.589Z"
+  },
+  "__v": 0,
+  "implementationStatus": "Completed",
+  "checkedByDivisionAdmin": false
+ }
+]

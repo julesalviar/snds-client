@@ -1,0 +1,97 @@
+[
+ {
+  "_id": {
+   "$oid": "6a2fffd724802dc08d1809f4"
+  },
+  "key": "seedream-4-5",
+  "name": "Seedream 4.5",
+  "model": "bytedance-seed/seedream-4.5",
+  "description": "Image generation for announcements and division graphics",
+  "provider": "ByteDance",
+  "costUsd": 0.04,
+  "active": true,
+  "createdAt": {
+   "$date": "2026-06-15T13:36:23.185Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-15T13:36:23.185Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a3001e32752b651268e689f"
+  },
+  "key": "riverflow-v2.5-fast",
+  "name": "Riverflow V2.5 Fast",
+  "model": "sourceful/riverflow-v2.5-fast",
+  "description": "Riverflow V2.5 Fast is the speed-optimized variant of Sourceful's Riverflow 2.5 lineup, best for production deployments and latency-critical workflows.",
+  "provider": "Sourceful",
+  "costUsd": 0.019,
+  "active": true,
+  "createdAt": {
+   "$date": "2026-06-15T13:36:23.185Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-15T13:36:23.185Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a3009182752b651268e68a2"
+  },
+  "key": "grok-imagine-image-quality",
+  "name": "xAI: Grok Imagine Image Quality",
+  "model": "x-ai/grok-imagine-image-quality",
+  "description": "Grok Imagine Image Quality is xAI's fast, high-fidelity image generation and editing model. It accepts text prompts and optional reference images, producing photorealistic outputs at 1K or 2K across a range of aspect ratios, including flexible adjustment of reference images.",
+  "provider": "xAI",
+  "costUsd": 0.05,
+  "active": true,
+  "createdAt": {
+   "$date": "2026-06-15T13:36:23.185Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-15T13:36:23.185Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a300a462752b651268e68a5"
+  },
+  "key": "gemini-3.1-flash-image-preview",
+  "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
+  "model": "google/gemini-3.1-flash-image-preview",
+  "description": "Gemini 3.1 Flash Image Preview, a.k.a. \"Nano Banana 2,\" is Google’s latest state of the art image generation and editing model, delivering Pro-level visual quality at Flash speed. It combines advanced contextual understanding with fast, cost-efficient inference, making complex image generation and iterative edits significantly more accessible. Aspect ratios can be controlled with the image_config API Parameter",
+  "provider": "Google",
+  "costUsd": 0.07,
+  "active": true,
+  "createdAt": {
+   "$date": "2026-06-15T13:36:23.185Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-15T13:36:23.185Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a348d382752b651268e68ad"
+  },
+  "key": "riverflow-v2.5-pro",
+  "name": "Riverflow V2.5 Pro",
+  "model": "sourceful/riverflow-v2.5-pro",
+  "description": "Riverflow V2.5 Fast is the speed-optimized variant of Sourceful's Riverflow 2.5 lineup, best for production deployments and latency-critical workflows.",
+  "provider": "Sourceful",
+  "costUsd": 0.019,
+  "active": true,
+  "createdAt": {
+   "$date": "2026-06-19T13:36:23.185Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-19T13:36:23.185Z"
+  },
+  "__v": 0
+ }
+]

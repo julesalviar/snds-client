@@ -9,6 +9,7 @@ import { UserService } from '../common/services/user.service';
 import { ReferenceDataService } from '../common/services/reference-data.service';
 import { InternalReferenceDataService } from '../common/services/internal-reference-data.service';
 import { SchoolService } from '../common/services/school.service';
+import { getSchoolYear } from '../common/date-utils';
 import { PpaPlanService } from '../common/services/ppa-plan.service';
 import { CalendarNavigationService } from '../common/services/calendar-navigation.service';
 import { FieldCheckerService } from '../common/services/utils/field-checker.service';
@@ -347,17 +348,19 @@ describe('HomeComponent', () => {
   });
 
   it('pre-selects configured default school year for active partners', (done) => {
+    // Next school year is always within the dropdown options (which start at 2025-2026).
+    const configuredSchoolYear = getSchoolYear(1);
     widgetService.getActivePartnersWidgetSettings.and.returnValue(
       of({
         success: true,
         data: {
           minEngagementAmount: 100000,
-          defaultSchoolYear: '2024-2025',
+          defaultSchoolYear: configuredSchoolYear,
           excludedTagKeys: [],
           excludedSectors: [],
           excludePreInstalledStakeholders: true,
           rotateIntervalSeconds: 20,
-          resolvedDefaultSchoolYear: '2024-2025',
+          resolvedDefaultSchoolYear: configuredSchoolYear,
         },
         meta: { timestamp: '' },
       }),
@@ -378,7 +381,7 @@ describe('HomeComponent', () => {
     )
       .applyActivePartnersDefaultSchoolYear$(state)
       .subscribe((result) => {
-        expect(result.activePartnersSchoolYear).toBe('2024-2025');
+        expect(result.activePartnersSchoolYear).toBe(configuredSchoolYear);
         expect(result.activePartnersRotateIntervalSeconds).toBe(20);
         done();
       });

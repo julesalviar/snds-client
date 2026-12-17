@@ -1,6 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { AipComponent } from './aip.component';
+import { provideTestDefaults } from '../../../testing/test-providers';
 
 describe('AipComponent', () => {
   let component: AipComponent;
@@ -8,7 +9,8 @@ describe('AipComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [AipComponent]
+      imports: [AipComponent],
+      providers: [provideTestDefaults()]
     })
     .compileComponents();
 

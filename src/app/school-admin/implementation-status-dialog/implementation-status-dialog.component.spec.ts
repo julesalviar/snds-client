@@ -1,6 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { ImplementationStatusDialogComponent } from './implementation-status-dialog.component';
+import { provideTestDefaults } from '../../../testing/test-providers';
 
 describe('ImplementationStatusDialogComponent', () => {
   let component: ImplementationStatusDialogComponent;
@@ -8,7 +9,8 @@ describe('ImplementationStatusDialogComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [ImplementationStatusDialogComponent]
+      imports: [ImplementationStatusDialogComponent],
+      providers: [provideTestDefaults()]
     })
     .compileComponents();
 

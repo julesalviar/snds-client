@@ -1,0 +1,62 @@
+[
+ {
+  "_id": {
+   "$oid": "6a2ef1bc20be77ddb31da497"
+  },
+  "title": "DepEd Gensan Holiday",
+  "description": "June 15, 2026 is declared a SPECIAL NON-WORKING HOLIDAY in observance of the City Charter Anniversary",
+  "announcement": "<p><img src=\"https://media-dev.mysnds.com/announcements/20260615/c65be52cb516.jpeg\"></p>",
+  "effectiveFrom": {
+   "$date": "2026-06-13T16:00:00Z"
+  },
+  "effectiveUntil": {
+   "$date": "2026-06-16T15:59:59Z"
+  },
+  "location": "home",
+  "forceShowEveryVisit": true,
+  "active": true,
+  "targetAudience": "all",
+  "targetRoles": [],
+  "createdBy": {
+   "$oid": "6821b29f29248c3aeab05415"
+  },
+  "createdByRole": "divisionAdmin",
+  "createdAt": {
+   "$date": "2026-06-14T18:23:56.262Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-15T14:33:52.928Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6accdc709aaf014a2c05b920"
+  },
+  "title": "REMINDERS: Action Required",
+  "description": "Encoding of PPAs, PPA Updates & Accomplishment Reports",
+  "announcement": "<p>A friendly reminder to all program holders, please encode your PPAs, update their status, and upload accomplishment reports for all completed activities.</p><p></p><p>If you have already done so, kindly ignore this message.</p><p></p><p>Thank you for your hard work and dedication!</p><p></p><p><strong>Top Management</strong></p>",
+  "effectiveFrom": {
+   "$date": "2026-10-11T16:00:00Z"
+  },
+  "effectiveUntil": {
+   "$date": "2026-10-16T15:59:59Z"
+  },
+  "location": "home",
+  "forceShowEveryVisit": true,
+  "active": true,
+  "targetAudience": "all",
+  "targetRoles": [],
+  "createdBy": {
+   "$oid": "6922fc10a51429745f38c065"
+  },
+  "createdByRole": "systemAdmin",
+  "createdAt": {
+   "$date": "2026-10-12T13:11:12.941Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-12T14:00:46.543Z"
+  },
+  "__v": 0
+ }
+]

@@ -13,9 +13,22 @@
     "build": "ng build",
     "build:prod": "ng build --configuration=production",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "test:ci": "ng test --watch=false --browsers=ChromeHeadless",
+    "test:coverage": "ng test --watch=false --browsers=ChromeHeadless --code-coverage",
+    "e2e": "playwright test",
+    "e2e:ui": "playwright test --ui",
+    "e2e:report": "playwright show-report",
+    "e2e:full": "playwright test --config playwright.full.config.ts",
+    "e2e:report:full": "playwright show-report playwright-report-full --host 127.0.0.1 --port 9324",
+    "e2e:preflight": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON e2e/full/preflight-cli.ts",
+    "e2e:db": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON e2e/full/db-cli.ts",
+    "e2e:setup": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON e2e/full/setup-cli.ts"
   },
   "private": true,
+  "engines": {
+    "node": ">=22.18.0"
+  },
   "dependencies": {
     "@angular/animations": "^19.2.19",
     "@angular/cdk": "^19.2.19",
@@ -41,6 +54,7 @@
     "@angular/cli": "^19.2.22",
     "@angular/compiler-cli": "^19.2.19",
     "@angular/platform-browser-dynamic": "^19.2.19",
+    "@playwright/test": "^1.66.0",
     "@types/jasmine": "~5.1.0",
     "@types/node": "^18.19.130",
     "jasmine-core": "~5.1.0",

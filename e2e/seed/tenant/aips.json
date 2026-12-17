@@ -1,0 +1,4105 @@
+[
+ {
+  "_id": {
+   "$oid": "68cbd44a54fd89028de9f8e9"
+  },
+  "apn": 16,
+  "schoolYear": "2025-2026",
+  "title": "School Perimeter Fencing - Test Data",
+  "objectives": "Sample Description: Perimeter fencing",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Hollowblocks, Cement, Gravel, Corrugated Bars",
+  "totalBudget": "30000",
+  "budgetSource": "PTA Contribution, MOOE and Stakeholders",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdAt": {
+   "$date": "2025-09-18T09:43:38.049Z"
+  },
+  "updatedAt": {
+   "$date": "2025-11-03T16:21:14.601Z"
+  },
+  "__v": 0,
+  "schoolId": "6854e7069f59b713df9e3057"
+ },
+ {
+  "_id": {
+   "$oid": "68ddd199f5aebe60da44a9a4"
+  },
+  "apn": 22,
+  "schoolYear": "2025-2026",
+  "title": "Alternative Delivery Mode",
+  "objectives": "To provide  the needs of learners through Alternative Delivery Mode",
+  "pillars": "Access",
+  "materialsNeeded": "Office Supplies",
+  "totalBudget": "19998",
+  "budgetSource": "Local fund, SEF, Stakeholders",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdAt": {
+   "$date": "2025-10-02T01:12:57.027Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-02T01:12:57.027Z"
+  },
+  "__v": 0,
+  "schoolId": "68dd0692f5aebe60da44a185"
+ },
+ {
+  "_id": {
+   "$oid": "68e47dcd118f503ca163c9dd"
+  },
+  "apn": 76,
+  "schoolId": "6854e7069f59b713df9e3057",
+  "schoolYear": "2025-2026",
+  "title": "Print2Learn: ADM Materials for Flexible Education 2",
+  "objectives": "To ensure the continuity of quality and inclusive education for all learners affected by the suspension of classes and those unable to attend face-to-face learning, by providing responsive support, resources, and interventions tailored to their needs.",
+  "pillars": "Equity",
+  "materialsNeeded": "Office/school supplies",
+  "totalBudget": "4999",
+  "budgetSource": "Local funds, SEF, stakeholders",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "6821b29f29248c3aeab05415",
+  "createdAt": {
+   "$date": "2025-10-07T02:41:17.234Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-27T21:48:17.586Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68e50851517cb24b15267962"
+  },
+  "apn": 81,
+  "schoolId": "68de21fff5aebe60da44ab26",
+  "schoolYear": "2025-2026",
+  "title": "Bayanihan Para sa Maunlad na Paaralan",
+  "objectives": "Brigada Eskwela, which translates to \"School Brigade,\" is a nationwide annual program in the Philippines that mobilizes communities to prepare public schools for the opening of the academic year. It's like a giant \"spruce-up-the-school\" party, but with a lot of heart and community spirit!  ",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Cement, Plywood, Paints, Paint Brush",
+  "totalBudget": "50000",
+  "budgetSource": "E2E Stakeholder 062, Stakeholders",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68de21fff5aebe60da44ab28",
+  "createdAt": {
+   "$date": "2025-10-07T12:32:17.070Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-07T12:32:17.070Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68e73faf6331666e80565091"
+  },
+  "apn": 94,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Early Registrati on and Advocacy Campaign",
+  "objectives": "To increase\nstudent awareness\nthrough a school-\nto-school advocacy\ncampaign by at\nleast 10%",
+  "pillars": "Access",
+  "materialsNeeded": "Forms, Advocacy Campaign Materials, Fuels",
+  "totalBudget": "34000",
+  "budgetSource": "MOOE /SEF/ Local Funds and Other Source of Funds",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-09T04:53:03.685Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-09T04:53:03.685Z"
+  },
+  "__v": 0,
+  "updated": "migrated-2026-01-18"
+ },
+ {
+  "_id": {
+   "$oid": "68e741156331666e805650a2"
+  },
+  "apn": 95,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Feeding Program",
+  "objectives": "Improve the\nSchool-Based\nFeeding Program\nby ensuring 100%\nbeneficiary\ncoverage and\nenhancing the\nnutritional status\nof at least 80% of\nparticipants by\nyear-end",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Food supplies, kitchen tools and equipment, weighing scales",
+  "totalBudget": "450000",
+  "budgetSource": "School Cantee n MOOE IGP Stakeh older",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-09T04:59:01.709Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-09T04:59:01.709Z"
+  },
+  "__v": 0,
+  "updated": "migrated-2026-01-18"
+ },
+ {
+  "_id": {
+   "$oid": "68ed0e655ef2832807f10371"
+  },
+  "apn": 98,
+  "schoolId": "68e3968929c2beb27a9b6d08",
+  "schoolYear": "2025-2026",
+  "title": "Sample project3",
+  "objectives": "This is a test .. epsom neno hoter man least the last",
+  "pillars": "Quality",
+  "materialsNeeded": "Construction materials ",
+  "totalBudget": "10000",
+  "budgetSource": "Any",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Completed",
+  "createdBy": "68e3968929c2beb27a9b6d0a",
+  "createdAt": {
+   "$date": "2025-10-13T14:36:21.113Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-06T15:55:21.722Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ee0780e102a395ef1040ae"
+  },
+  "apn": 105,
+  "schoolId": "68dc84f522ce41d50ffdf43b",
+  "schoolYear": "2025-2026",
+  "title": "Expansion and Renovation of the School Covered Court",
+  "objectives": "To upgrade to the holding capacity of the school's covered court by 50%",
+  "pillars": "Quality",
+  "materialsNeeded": "Roofing, cement, hollowblocks, sand and Gravel, nails, Kabilya, Tie Wire, Paint, angle bar. etc",
+  "totalBudget": "1.2",
+  "budgetSource": "SEF, PTA, MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68dc84f522ce41d50ffdf43d",
+  "createdAt": {
+   "$date": "2025-10-14T08:19:12.289Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-14T08:19:12.289Z"
+  },
+  "__v": 0,
+  "updated": "migrated-2026-01-18"
+ },
+ {
+  "_id": {
+   "$oid": "68ef1963e102a395ef104fa7"
+  },
+  "apn": 108,
+  "schoolId": "68ef185ce102a395ef104f34",
+  "schoolYear": "2025-2026",
+  "title": "IPANALO NATIN TO",
+  "objectives": "To conduct and participate in Buwan ng Wika Programs/ Activities",
+  "pillars": "Quality",
+  "materialsNeeded": "Tarpaulin, Vellum, Certificate Holder",
+  "totalBudget": "5000",
+  "budgetSource": "MOOE / Local Funds",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Completed",
+  "createdBy": "68ef185ce102a395ef104f36",
+  "createdAt": {
+   "$date": "2025-10-15T03:47:47.888Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T03:47:47.888Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ef1cc4e102a395ef104ff2"
+  },
+  "apn": 109,
+  "schoolId": "68ef185ce102a395ef104f34",
+  "schoolYear": "2025-2026",
+  "title": "Kindergarten Festival of Talents",
+  "objectives": "To showcase the potentials of kindergarten pupils to strenghten their confidence and self-esteem.\n\nTo enhance the standards and quality of kindergarten program, and ensure that physical, social, emotional intellectual and spiritual being of children are developed.",
+  "pillars": "Quality",
+  "materialsNeeded": "Illustration Board, Coloring Materials, Vellum, Bond Paper, Certificate Holder ",
+  "totalBudget": "74500",
+  "budgetSource": "MOOE/ Local Funds",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef185ce102a395ef104f36",
+  "createdAt": {
+   "$date": "2025-10-15T04:02:12.965Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T04:02:12.965Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ef1e5ee102a395ef105099"
+  },
+  "apn": 110,
+  "schoolId": "68ef185ce102a395ef104f34",
+  "schoolYear": "2025-2026",
+  "title": "ECCD (Early Childhood Care and Development)",
+  "objectives": "To monitor a child's level of development at specific stages of his/her formative years",
+  "pillars": "Quality",
+  "materialsNeeded": "ECCD Kit",
+  "totalBudget": "5000",
+  "budgetSource": "MOOE/ Local Funds",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68ef185ce102a395ef104f36",
+  "createdAt": {
+   "$date": "2025-10-15T04:09:02.045Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T04:09:02.045Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ef3120e102a395ef1053ab"
+  },
+  "apn": 111,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Recognition and  Moving - Up  Ceremonies (JHS)",
+  "objectives": "To increase the number of Completers from 99.61 % to 100 %",
+  "pillars": "Access",
+  "materialsNeeded": "Medals, Office supplies, Tarpaulin, sound system, stage decorations",
+  "totalBudget": "1200000",
+  "budgetSource": "MOOE / DONATIONS",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-15T05:29:04.366Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T05:29:04.366Z"
+  },
+  "__v": 0,
+  "updated": "migrated-2026-01-18"
+ },
+ {
+  "_id": {
+   "$oid": "68ef32d6e102a395ef105432"
+  },
+  "apn": 114,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Recognition and  Commencement  Exercises  (SHS)",
+  "objectives": "To achieve 100% number of graduates ",
+  "pillars": "Access",
+  "materialsNeeded": "School Supplies, Certificates, stage decorations, Tarpaulin, Sound System",
+  "totalBudget": "840000",
+  "budgetSource": "MOOE / DONATIONS",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-15T05:36:22.961Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T05:36:22.961Z"
+  },
+  "__v": 0,
+  "updated": "migrated-2026-01-18"
+ },
+ {
+  "_id": {
+   "$oid": "68ef3524e102a395ef105589"
+  },
+  "apn": 115,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Project  B.E.A.M.  – Building  Engagement and  Acceptance for  Meaningful  Belongingness across all  grade  levels,  special  programs  in JHS  and  under  ADM  learners",
+  "objectives": "To create a more supportive and engaging school environment by conducting activities that could encourage them and have the feeling of belongingness.",
+  "pillars": "Access",
+  "materialsNeeded": "Tarpaulin, school supplies, sound system",
+  "totalBudget": "200000",
+  "budgetSource": "MOOE/ Donations",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-15T05:46:12.043Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T05:46:12.043Z"
+  },
+  "__v": 0,
+  "updated": "migrated-2026-01-18"
+ },
+ {
+  "_id": {
+   "$oid": "68ef36d4e102a395ef1055be"
+  },
+  "apn": 117,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Literacy Leap: Empowering Learners Toward Stage 3 Proficiency across learning areas",
+  "objectives": "To increase the percentage of learners attaining Stage 3 literacy from 35.08% to at least 60% by the end of the school year",
+  "pillars": "Quality",
+  "materialsNeeded": "school supplies, word cards, references materials, certificates, tarpaulin   ",
+  "totalBudget": "47000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-15T05:53:24.531Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T05:53:24.531Z"
+  },
+  "__v": 0,
+  "updated": "migrated-2026-01-18"
+ },
+ {
+  "_id": {
+   "$oid": "68ef36e0e102a395ef1055ce"
+  },
+  "apn": 118,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Project  B.E.A.M.  – Building  Engageme nt and  Acceptance for  Meaningful  Belonging ness  across all  grade  levels in  SHS",
+  "objectives": "To create a more supportive and engaging school environment by conducting activities that could encourage them and have the feeling of belongingness.",
+  "pillars": "Access",
+  "materialsNeeded": "School Supplies ",
+  "totalBudget": "150000",
+  "budgetSource": "MOOE/ Donations",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-15T05:53:36.655Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T05:53:36.655Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ef3817e102a395ef1055f2"
+  },
+  "apn": 120,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Project  STOP (Stand  Together,  Oppose  Peer  Abuse)",
+  "objectives": "To reduce incidents of bullying and cyber \u0002related offenses by enhancing learners’ awareness, promoting responsible online behavior, and strengthening the emotional support system within the school.",
+  "pillars": "Equity",
+  "materialsNeeded": "School supplies, sound system, tarpaulin ",
+  "totalBudget": "35000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-15T05:58:47.286Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T05:58:47.286Z"
+  },
+  "__v": 0,
+  "updated": "migrated-2026-01-18"
+ },
+ {
+  "_id": {
+   "$oid": "68ef38a9e102a395ef10561c"
+  },
+  "apn": 122,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Project READY: Institutionalizing School Based Literacy Programs with Strong Monitoring Systems",
+  "objectives": "To provide 100% school-based programs with proper monitoring tools",
+  "pillars": "Quality",
+  "materialsNeeded": "Art materials, Reading worksheets, tarpaulin, forms , ",
+  "totalBudget": "68000",
+  "budgetSource": "MOOE /SEF/ Local Funds",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-15T06:01:13.394Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T06:01:13.394Z"
+  },
+  "__v": 0,
+  "updated": "migrated-2026-01-18"
+ },
+ {
+  "_id": {
+   "$oid": "68ef39d7e102a395ef105699"
+  },
+  "apn": 124,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Profiling  Of  Learners  With  Special  Needs, IPED And  Muslims",
+  "objectives": "-to identify learners with special needs in regular class from grade 7-12, Muslims and IP learners",
+  "pillars": "Equity",
+  "materialsNeeded": "school supplies",
+  "totalBudget": "1000",
+  "budgetSource": "Stakeholders ",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Completed",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-15T06:06:15.968Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T06:06:15.968Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ef3a11e102a395ef1056b9"
+  },
+  "apn": 125,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "TATAK  PINOY Tagisan ng Talento at Kultura: Pagpapahalaga sa  Inang  Wika,  Nasyonalismo, at  Oryentasyon ng mga  Yaman ng  Kabataan",
+  "objectives": "To achieve a \n100%participation \nof learners and \nteachers in all \nFilipino related \nevents in school \u0002based, district, \ndivision, regional, \nand national levels",
+  "pillars": "Quality",
+  "materialsNeeded": "School Supplies, Tarpaulin",
+  "totalBudget": "70000",
+  "budgetSource": "MOOE  / SEF ",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Completed",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-15T06:07:13.770Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T06:07:13.770Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ef3a6ae102a395ef10570c"
+  },
+  "apn": 126,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Project LINGUA (Language , Integration, and Nurturing through Grand Activities) English Festival",
+  "objectives": "By the end of the one-month English festival, enhance students’ oral and written communication skills and appreciation of English literature, as evidenced by at east a 10% increase in student participation in cocurricular English related activities.",
+  "pillars": "Quality",
+  "materialsNeeded": "Tarpaulin/backdrop, school supplies, worksheets, bells/ buzzer, board",
+  "totalBudget": "45000",
+  "budgetSource": "E2E Stakeholder 053 PTA SEF Fundraising Activities",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-15T06:08:42.222Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T06:08:42.222Z"
+  },
+  "__v": 0,
+  "updated": "migrated-2026-01-18"
+ },
+ {
+  "_id": {
+   "$oid": "68ef3bcfe102a395ef1058aa"
+  },
+  "apn": 127,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "RESEARCH  CONGRESS: Voices  Of  Inquiry,  Visions Of  Change:  Showcasing  Student  Research  And  Innovation",
+  "objectives": "To showcase at \nleast 30 student \nresearch studies \nfrom various \nstrands during the \nResearch Congress \nscheduled in\nMarch 2026.",
+  "pillars": "Quality",
+  "materialsNeeded": "School supplies, tarpaulin, medals, etc.",
+  "totalBudget": "118000",
+  "budgetSource": "MOOE/SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-15T06:14:39.885Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T06:14:39.885Z"
+  },
+  "__v": 0,
+  "updated": "migrated-2026-01-18"
+ },
+ {
+  "_id": {
+   "$oid": "68ef3bd1e102a395ef1058bc"
+  },
+  "apn": 128,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "PROJECT LITERANUM",
+  "objectives": "85% of participants will demonstrate improvement in reading and numeracy skills based on pre- and post-assessment tools",
+  "pillars": "Quality",
+  "materialsNeeded": "Art materials, Activity Worksheets, Learning Charts and Posters , manipulatives , tarpaulins and storage",
+  "totalBudget": "2512000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-15T06:14:41.498Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T06:14:41.498Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ef3c89e102a395ef105979"
+  },
+  "apn": 130,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Project  READ  (Renew,  Enhance,  Adapt,  And  Digest)",
+  "objectives": "to provide individualized instruction and targeted interventions to selected learners with special needs, select students exhibiting signs of neurological disorder to receive psychological evaluations for appropriate placement and intervention, gain a comprehensive understanding of LSENs individual needs, Participation of Learners with Disabilities in Athletics.",
+  "pillars": "Equity",
+  "materialsNeeded": "Assistive learning devices, Visual aids and flashcards,  Adaptive writing tools,  Sensory materials, Adjustable classroom furniture",
+  "totalBudget": "180000",
+  "budgetSource": "MOOE/ Local Funds",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-15T06:17:45.852Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T06:17:45.852Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ef3ca7e102a395ef1059a1"
+  },
+  "apn": 131,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Mathematics Camp",
+  "objectives": "To improve academic performance of the students in Mathematics to at least 80%.\n",
+  "pillars": "Quality",
+  "materialsNeeded": "Tarpaulin / Banner, Registration Forms & Name Tags, school supplies, worksheets, and manipulatives, measuring tools",
+  "totalBudget": "184800",
+  "budgetSource": "MOOE / SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-15T06:18:15.004Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T06:18:15.004Z"
+  },
+  "__v": 0,
+  "updated": "migrated-2026-01-18"
+ },
+ {
+  "_id": {
+   "$oid": "68ef3dbee102a395ef105b11"
+  },
+  "apn": 134,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Math Clinic",
+  "objectives": "To improve students’ numeracy skills and academic performance in Mathematics through focused remediation and enrichment sessions",
+  "pillars": "Quality",
+  "materialsNeeded": "Tarpaulin / Signage, school supplies, bulletin boards, Assessment Tools, Worksheets and manipulatives",
+  "totalBudget": "69120",
+  "budgetSource": "MOOE / SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-15T06:22:54.058Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T06:22:54.058Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ef3dfce102a395ef105b23"
+  },
+  "apn": 135,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Project be (Nurturing Outlooks and Aspirations for Hope)",
+  "objectives": "To strengthen parental involvement enhance access to career information, and improve students’ self\u0002 awareness in support of informed career decision-making.",
+  "pillars": "Equity",
+  "materialsNeeded": "School supplies, bulletin board and decoration",
+  "totalBudget": "35000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-15T06:23:56.808Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T06:23:56.808Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ef3f0de102a395ef105d15"
+  },
+  "apn": 138,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "GENDER  AND  DEVELOPMENT",
+  "objectives": "To promote gender-responsive, inclusive, and equitable programs and services in GSCNHS by implementing capacity-building activities, advocacy campaigns, and support systems that empower learners, teachers, and stakeholders toward improved well-being, safety, and active participation.",
+  "pillars": "Equity",
+  "materialsNeeded": "Tarpaulin/posters, Audio-Visual Equipment, school supplies, ",
+  "totalBudget": "335000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-15T06:28:29.406Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T06:28:29.406Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ef3f19e102a395ef105d43"
+  },
+  "apn": 139,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Project M.E.P.A.L – Mastery Enhancement Program for Advanced Learners Across All Learning Areas in JHS",
+  "objectives": "To develop JHS learners’ mastery and excellence across all learning areas through engaging activities and skills competitions that enhance their  knowledge, critical thinking, and competitiveness.",
+  "pillars": "Quality",
+  "materialsNeeded": "Project Tarpaulin / Banner, Registration Forms / Attendance Sheets, school supplies, Digital tools and Timer",
+  "totalBudget": "1050000",
+  "budgetSource": "MOOE / SEF ",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-15T06:28:41.439Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T06:28:41.439Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ef431ee102a395ef10613c"
+  },
+  "apn": 140,
+  "schoolId": "68ecf9778667c12bafa8b68c",
+  "schoolYear": "2025-2026",
+  "title": "Project Fence",
+  "objectives": "The PROJECT Fence for Balakayo Elementary School aims to establish a safe, secure, and well-defined school environment that promotes the protection, discipline, and well-being of all stakeholders. The construction of a standard concrete perimeter fence serves not only as a physical barrier but also as a proactive measure to enhance safety, orderliness, and community confidence in the school’s operations and surroundings.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Concrete Hollow Blocks, Cements, Corrugated Bar. Steel Matting, Sand and Gravel, Coco Lumber, Plywood, Common Nails",
+  "totalBudget": "100000",
+  "budgetSource": "Stakeholders",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68ecf9778667c12bafa8b68e",
+  "createdAt": {
+   "$date": "2025-10-15T06:45:50.809Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T06:45:50.809Z"
+  },
+  "__v": 0,
+  "updated": "migrated-2026-01-18"
+ },
+ {
+  "_id": {
+   "$oid": "68ef5491e102a395ef106c2a"
+  },
+  "apn": 152,
+  "schoolId": "68ef4d43e102a395ef10693e",
+  "schoolYear": "2025-2026",
+  "title": "PROJECT RRC(REPAIR,REPAINT,CONSTRUCT)",
+  "objectives": "Project RRC  aim to improve learning environment and facilities of the school. This project will focus on repainting, repair and construction  which includes construction of additional classrooms, rehabilitation of fence, completion of covered court bleachers, repair of canteen, fence, classroom ceilings, walls, door window, rehabilitation of school gate and repainting of school facilities.",
+  "pillars": "Quality",
+  "materialsNeeded": "CONSTRUCTION AND HARDWARE MATERIALS",
+  "totalBudget": "3000000",
+  "budgetSource": "STAKEHOLDERS,MOOE,LOCAL FUND",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68ef4d43e102a395ef106940",
+  "createdAt": {
+   "$date": "2025-10-15T08:00:17.563Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T08:00:17.563Z"
+  },
+  "__v": 0,
+  "updated": "migrated-2026-01-18"
+ },
+ {
+  "_id": {
+   "$oid": "68ef5ef3e102a395ef106d1c"
+  },
+  "apn": 155,
+  "schoolId": "68ef4d43e102a395ef10693e",
+  "schoolYear": "2025-2026",
+  "title": "PROJECT LaMP(LUNTIAN at malinis NA PAARLAN)",
+  "objectives": "This project aim to create healthy, clean and friendly environment for learning by achieving at least 80% the initiatives. This includes sustainability of Gulayan sa Paaralan, procurement of seeds, seedlings, wheel barrow, hole digger and tools. ",
+  "pillars": "Quality",
+  "materialsNeeded": "GARDEN TOOLS,SOIL,PLANTS",
+  "totalBudget": "150000",
+  "budgetSource": "STAKEHOLDERS,MOOE,LOCAL FUND",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68ef4d43e102a395ef106940",
+  "createdAt": {
+   "$date": "2025-10-15T08:44:35.808Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T08:44:35.808Z"
+  },
+  "__v": 0,
+  "updated": "migrated-2026-01-18"
+ },
+ {
+  "_id": {
+   "$oid": "68ef63fbe102a395ef106ecf"
+  },
+  "apn": 156,
+  "schoolId": "68ef185ce102a395ef104f34",
+  "schoolYear": "2025-2026",
+  "title": "The Mathemagicians Club",
+  "objectives": "To organize and conduct election for aspiring Math Club Officers for SY 2024-2025 \n\nTo develop students' leadership",
+  "pillars": "Quality",
+  "materialsNeeded": "Bond Paper, Vellum, Folders, Mathematics Kit (ruler, protractor and etc.)",
+  "totalBudget": "5000",
+  "budgetSource": "MOOE/ Local Funds",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef185ce102a395ef104f36",
+  "createdAt": {
+   "$date": "2025-10-15T09:06:03.905Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T09:06:03.905Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ef64d4e102a395ef106ee1"
+  },
+  "apn": 157,
+  "schoolId": "68ef185ce102a395ef104f34",
+  "schoolYear": "2025-2026",
+  "title": "School Based- Mathlympics",
+  "objectives": "Engage learners in a variety of mathematical activities and enhance their mathematical abilities",
+  "pillars": "Quality",
+  "materialsNeeded": "3D Shapes, Rubics Cube. Illustration Board, Bond Paper, Mathematics Kit (ruler, protractor and etc.)",
+  "totalBudget": "6000",
+  "budgetSource": "MOOE/ Local Funds",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef185ce102a395ef104f36",
+  "createdAt": {
+   "$date": "2025-10-15T09:09:40.167Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T09:09:40.167Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ef7fd6e102a395ef107222"
+  },
+  "apn": 158,
+  "schoolId": "68ef4d43e102a395ef10693e",
+  "schoolYear": "2025-2026",
+  "title": "SDRRM",
+  "objectives": "This project aim to achieve 100% learners equipped with capacities during disaster/emergency cases.\nEvery school wanted to be safety particular to the learners and school must have a comprehensive risk management policy which enables the proper management of all risks and hazards faced by that particular school.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "SDRRM Kit/equipment, Protective facility/materials",
+  "totalBudget": "50000",
+  "budgetSource": "STAKEHOLDERS,MOOE,LOCAL FUND",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68ef4d43e102a395ef106940",
+  "createdAt": {
+   "$date": "2025-10-15T11:04:54.564Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T11:04:54.564Z"
+  },
+  "__v": 0,
+  "updated": "migrated-2026-01-18"
+ },
+ {
+  "_id": {
+   "$oid": "68ef8189e102a395ef107236"
+  },
+  "apn": 159,
+  "schoolId": "68ef4d43e102a395ef10693e",
+  "schoolYear": "2025-2026",
+  "title": "HEALTH AND NUTRITION",
+  "objectives": "To nurture learners to become healthy and sustain school feeding program .Lagao 2nd Bo. Elem. School always looked into the safety of the pupils especially on health matters. Thus, the school plans to have a regular feeding program to assess the health and nutrition of the learners but we don’t have sufficient budget to sustain the program if the school will rely only to MOOE. The school needs stakeholders/sponsors to attain this project .",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "FEEDING CENTER,KITCHEN FURNITUREAND UTENSILS,MEDICINE ,VITAMINS",
+  "totalBudget": "800000",
+  "budgetSource": "STAKEHOLDERS,MOOE, LOCAL FUND SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68ef4d43e102a395ef106940",
+  "createdAt": {
+   "$date": "2025-10-15T11:12:09.311Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T11:12:09.311Z"
+  },
+  "__v": 0,
+  "updated": "migrated-2026-01-18"
+ },
+ {
+  "_id": {
+   "$oid": "68f05932e102a395ef108ac4"
+  },
+  "apn": 203,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "TATAK  PINOY Tagisan  ng Talento  at Kultura:  Pagpapahalaga sa  Inang  Wika,  Nasyonalismo, at  Oryentasyon ng mga  Yaman ng  Kabataan",
+  "objectives": "To achieve a 100%participation of learners and teachers in all Filipino related events in school\u0002 based, district, division, regional, and national levels.",
+  "pillars": "Quality",
+  "materialsNeeded": "Tarpaulin/ posters, school supplies, Sound system",
+  "totalBudget": "70000",
+  "budgetSource": "MOOE/SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T02:32:18.539Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T02:32:18.539Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f05c2fe102a395ef108d38"
+  },
+  "apn": 214,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "PROJECT  SULAT",
+  "objectives": "To achieve a 100% participation rate of 56 Filipino teachers, they will craft contextualized learning and reading materials in Filipino.",
+  "pillars": "Quality",
+  "materialsNeeded": "School supplies",
+  "totalBudget": "200000",
+  "budgetSource": "MOOE/SEF/ Local Funds",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T02:45:03.291Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T02:45:03.291Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f05d78e102a395ef108e56"
+  },
+  "apn": 221,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Project  Innovate  and  Educate:  Modern  Pedagogy  through  Trainings,  Workshop s, and  Seminars  for  Teachers  in all  learning  areas and  specializations",
+  "objectives": "To achieve that, at least 90% of teachers successfully implement at least three new instructional strategies for numeracy and literacy by the end of the school year.",
+  "pillars": "Quality",
+  "materialsNeeded": "Tarpaulin, Sound system, School Supplies",
+  "totalBudget": "1300000",
+  "budgetSource": "MOOE/ SEF/Local Funds",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T02:50:32.138Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T02:50:32.138Z"
+  },
+  "__v": 0,
+  "updated": "migrated-2026-01-18"
+ },
+ {
+  "_id": {
+   "$oid": "68f05f37e102a395ef108eef"
+  },
+  "apn": 228,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Learning  Action  Cell, In \u0002Service  Training,  Learning  And  Development",
+  "objectives": "To conduct LAC sessions and In\u0002 Service Training with topics addressing the teachers specific needs.",
+  "pillars": "Quality",
+  "materialsNeeded": "Extension Cords and Power Strips, sound system, school supplies",
+  "totalBudget": "920000",
+  "budgetSource": "MOOE  /  SEF/LOCAL  FUNDS/SPTA/DONATIO N",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T02:57:59.891Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T02:57:59.891Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f06025e102a395ef108f6f"
+  },
+  "apn": 232,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Project  CAPABLE:  Collaborative and  Adaptive  Personalized  Approach  for  Boosting  Learning  Efficiency",
+  "objectives": "To enhance learner performance and engagement in the STE Program by 5%, strengthen teachers’ PLA implementation skills, and foster collaboration among stakeholders.",
+  "pillars": "Quality",
+  "materialsNeeded": "Tarpaulin, School supplies, sound system",
+  "totalBudget": "79000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T03:01:57.050Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T03:01:57.050Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f06151e102a395ef10901d"
+  },
+  "apn": 238,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Project  TAP  Dance",
+  "objectives": "To ensure the active attendance and participation of at least 10 MAPEH teachers in the Philippine Folk Dance Society Workshop",
+  "pillars": "Quality",
+  "materialsNeeded": "Sound System, Decorations, Lighting Equipment, Tarpaulin",
+  "totalBudget": "200000",
+  "budgetSource": "TAP  Dance:  Teachers’  Attendance  and  Participation in the Philippines Folk dance Society workshop",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T03:06:57.519Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T03:06:57.519Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f06235e102a395ef1090ad"
+  },
+  "apn": 241,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "YES-O:  Promote  environmental  awareness  through  science  initiatives",
+  "objectives": "To actively engage in the Division Science and Technology Fair",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "School Supplies, Sound System, Scientific Tools and Equipment",
+  "totalBudget": "122000",
+  "budgetSource": "MOOE/ Local Funds",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T03:10:45.206Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T03:10:45.206Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f0632ee102a395ef10915e"
+  },
+  "apn": 243,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Feeding  Program",
+  "objectives": "Improve the School-Based Feeding Program by ensuring 100% beneficiary coverage and enhancing the nutritional status of at least 80% of participants by year-end.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Cooking equipment, Serving and Eating Materials, Tarpaulin/banners",
+  "totalBudget": "450000",
+  "budgetSource": "School  Canteen MOOE IGP Stakeholders",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T03:14:54.004Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T03:14:54.004Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f063dfe102a395ef109216"
+  },
+  "apn": 245,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Project  Wellness",
+  "objectives": "To implement the Balik Alindog Wellness Program for teaching and non-teaching personnel from September to December 2025",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Medical Supplies, sound system, Tarpaulin, School supplies",
+  "totalBudget": "30000",
+  "budgetSource": "MOOE /SEF/ SPTA/ FUND  DONATION",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T03:17:51.715Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T03:17:51.715Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f064aee102a395ef1092e6"
+  },
+  "apn": 248,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Project  SPECTRUM",
+  "objectives": "To conduct a Symposium on Gender and Human Sexuality for at least 200 junior and senior high school students by November 2025 Symposium on Citizenship Training, Symposium on Gateway Drugs and Drug Abuse Prevention",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "school supplies, tarpaulin",
+  "totalBudget": "64000",
+  "budgetSource": "MOOE /  SPTA/FUND DONATION",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T03:21:18.761Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T03:21:18.761Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f065bde102a395ef109328"
+  },
+  "apn": 249,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Outreach Program",
+  "objectives": "To foster civic responsibility and community service among learners",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "School supplies, sound system, Tarpaulin ",
+  "totalBudget": "154000",
+  "budgetSource": "MOOE /  SEF/LOCAL FUNDS/SPT A/DONATION",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T03:25:49.258Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T03:25:49.258Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f066bae102a395ef1093c7"
+  },
+  "apn": 254,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Adolescent  Reproductive Health Education (ARH) \"Kabataan Alerto:  ARH  Education for  Responsible Youth\"",
+  "objectives": "Increase knowledge on reproductive health, responsible behavior, and STI prevention",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Tarpaulin, School supplies, modules",
+  "totalBudget": "37000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Completed",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T03:30:02.461Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T03:30:02.461Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f0677be102a395ef10940f"
+  },
+  "apn": 255,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Water,  Sanitation , and  Hygiene  (WinS) \"Galing  sa  Kalinisan: WASH for Wellness  Program”",
+  "objectives": "Improve hygiene and sanitation practices to reduce illness among students.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Hygiene and Sanitation Materials, Cleaning and Maintenance Supplies, Learning and Advocacy Materials",
+  "totalBudget": "74000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T03:33:15.411Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T03:33:15.411Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f06816e102a395ef109505"
+  },
+  "apn": 257,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Medical  and  Nursing  Services \" “Lingap  Kalusuga n sa  Paaralan \"",
+  "objectives": "Provide accessible health services to ensure students’ and teachers well -being",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Medical and Health Supplies, school supplies, Tarpaulin",
+  "totalBudget": "140000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T03:35:50.170Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T03:35:50.170Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f06841e102a395ef109517"
+  },
+  "apn": 258,
+  "schoolId": "68dc7bcf22ce41d50ffdf40d",
+  "schoolYear": "2025-2026",
+  "title": "PROJECT TIBAY ARAL",
+  "objectives": "To increase enrolment by 2% every year from 305 in SY 2025-2026 to 311 for SY 2025-2026.",
+  "pillars": "Access",
+  "materialsNeeded": "COUPON BOND, TARPAULIN ETC.",
+  "totalBudget": "5000",
+  "budgetSource": "MOOE, IGP and Other Funds",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68dc7bcf22ce41d50ffdf40f",
+  "createdAt": {
+   "$date": "2025-10-16T03:36:33.741Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T03:36:33.741Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f06906e102a395ef1095cd"
+  },
+  "apn": 259,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "KASADYA SA  PADULA  2025 (School  Intramurals)",
+  "objectives": "To promote sportsmanship, teamwork, and school spirit among students.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Tarpaulin, Sound system, Sports Equipment and Game Materials, Medals, and Trophies, Decorations",
+  "totalBudget": "225000",
+  "budgetSource": "MOOE, SPTA,  Local  Funds/Donations",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Completed",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T03:39:50.562Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T03:39:50.562Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f06d5ee102a395ef109689"
+  },
+  "apn": 260,
+  "schoolId": "68dc7bcf22ce41d50ffdf40d",
+  "schoolYear": "2025-2026",
+  "title": "Project ENROLL+ — Empowering Neighborhood Reach and Opportunities for Lifelong Learning",
+  "objectives": "TO ALLOCATE SUFFICIENT BUDGET FOR THE IMPLEMENTATION OF BRIGADA ESKWELA SY: 2026-2028",
+  "pillars": "Access",
+  "materialsNeeded": "COUPON BOND, TARPAULIN AND ETC.",
+  "totalBudget": "40000",
+  "budgetSource": "MOOE /STAKEHOLD ERS/DONATION",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68dc7bcf22ce41d50ffdf40f",
+  "createdAt": {
+   "$date": "2025-10-16T03:58:22.959Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T03:58:22.959Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f06f9de102a395ef10972b"
+  },
+  "apn": 261,
+  "schoolId": "68dc7bcf22ce41d50ffdf40d",
+  "schoolYear": "2025-2026",
+  "title": "Project SAGIP-PANGARAP Saving Dreams, Securing Futures",
+  "objectives": "Ensure the sustainability of a 0% dropout rate yearly through strengthened learner support programs and parental/community engagement",
+  "pillars": "Access",
+  "materialsNeeded": "COUPON BOND AND ETC.",
+  "totalBudget": "55000",
+  "budgetSource": "MOOE IGP Stakeholders PTA LGU NGO",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68dc7bcf22ce41d50ffdf40f",
+  "createdAt": {
+   "$date": "2025-10-16T04:07:57.918Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T04:07:57.918Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f07189e102a395ef10973f"
+  },
+  "apn": 262,
+  "schoolId": "68f06a8de102a395ef109668",
+  "schoolYear": "2025-2026",
+  "title": "Oplan KD / Project Graders",
+  "objectives": "*Increase the enrollment of KD to Grade 6 by 2% ",
+  "pillars": "Access",
+  "materialsNeeded": "School Supplies, Uniforms, Tarpaulin",
+  "totalBudget": "8000",
+  "budgetSource": "Local Funds, Stakeholders, SPTA Subsidy",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Completed",
+  "createdBy": "68f06a8de102a395ef10966a",
+  "createdAt": {
+   "$date": "2025-10-16T04:16:09.133Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-17T07:30:58.612Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f078ebe102a395ef109891"
+  },
+  "apn": 263,
+  "schoolId": "68dc7bcf22ce41d50ffdf40d",
+  "schoolYear": "2025-2026",
+  "title": "Project KULTURA at KAKAYAHAN Pagyakap sa Kultura ng Katutubo at Kakayahan ng Bawat Mag-aaral",
+  "objectives": "To provide support to learners with difficulties and disabilities while implementing the IPED program for indigenous learners.",
+  "pillars": "Equity",
+  "materialsNeeded": "COUPON BOND, TARPAULIN, TOKENS AND ETC.",
+  "totalBudget": "70000",
+  "budgetSource": "MOOE IGP Stakeholders PTA LGU NGO",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68dc7bcf22ce41d50ffdf40f",
+  "createdAt": {
+   "$date": "2025-10-16T04:47:39.464Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T04:47:39.464Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f0794ae102a395ef1098a1"
+  },
+  "apn": 264,
+  "schoolId": "68dc7bcf22ce41d50ffdf40d",
+  "schoolYear": "2025-2026",
+  "title": "Project B.A.D. ‘Yan! Bullying at Diskriminasyon ‘Yan!",
+  "objectives": "To build a safe and respectful school community where all learners, including those with diverse gender identities, are accepted and valued without discrimination.",
+  "pillars": "Equity",
+  "materialsNeeded": "COUPON BOND, TARPAULIN, TOKENS AND ETC.",
+  "totalBudget": "65000",
+  "budgetSource": "MOOE IGP Stakeholders PTA LGU NGO",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68dc7bcf22ce41d50ffdf40f",
+  "createdAt": {
+   "$date": "2025-10-16T04:49:14.736Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T04:49:14.736Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f079c1e102a395ef1098c5"
+  },
+  "apn": 265,
+  "schoolId": "68dc7bcf22ce41d50ffdf40d",
+  "schoolYear": "2025-2026",
+  "title": "Project EDUK-Aksyon Edukasyon at Aksyon para sa Pantay na Pagkatuto",
+  "objectives": "To promote inclusive and equitable access to quality education by providing support programs and resources for disadvantaged learners.",
+  "pillars": "Equity",
+  "materialsNeeded": "FEEDING SNACKS, TARPAULIN, COUPON BOND AND ETC.",
+  "totalBudget": "80000",
+  "budgetSource": "MOOE IGP Stakeholders PTA LGU NGO",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68dc7bcf22ce41d50ffdf40f",
+  "createdAt": {
+   "$date": "2025-10-16T04:51:13.957Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T04:51:13.957Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f07a28e102a395ef1098f3"
+  },
+  "apn": 266,
+  "schoolId": "68dc7bcf22ce41d50ffdf40d",
+  "schoolYear": "2025-2026",
+  "title": "Project OPLAN SIGURADO Systematic Implementation of Goods, Utilities, Repairs, and Allocation for Daily Operations",
+  "objectives": "The objective of this project is to establish a transparent, accountable, and efficient financial management system within the school to ensure the proper planning, allocation, utilization, and reporting of financial resources in support of educational goals.",
+  "pillars": "Equity",
+  "materialsNeeded": "COUPON BOND AND ETC.",
+  "totalBudget": "20000",
+  "budgetSource": "MOOE,                         Local Fund, IGP and Donations",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68dc7bcf22ce41d50ffdf40f",
+  "createdAt": {
+   "$date": "2025-10-16T04:52:56.023Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T04:52:56.023Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f07b72e102a395ef109995"
+  },
+  "apn": 267,
+  "schoolId": "68dc7bcf22ce41d50ffdf40d",
+  "schoolYear": "2025-2026",
+  "title": "Project RISE Research Integration for School Enhancement",
+  "objectives": "To use relevant research findings from reliable sources in creating data-driven and evidence-based innovations that will help improve school performance.",
+  "pillars": "Quality",
+  "materialsNeeded": "PRINTER, TARPAULIN, COUPON BOND AND ETC.",
+  "totalBudget": "60000",
+  "budgetSource": "MOOE IGP Stakeholders PTA LGU NGO",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68dc7bcf22ce41d50ffdf40f",
+  "createdAt": {
+   "$date": "2025-10-16T04:58:26.621Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T04:58:26.621Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f07b76e102a395ef1099a7"
+  },
+  "apn": 268,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Maginhawang  Taiwan  Hall  Gymnasium (Gym  Ventilation  Improvement",
+  "objectives": "To make Taiwan \nHall Gymnasium \nconducive anytime \nof the day.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Construction Materials, ",
+  "totalBudget": "720000",
+  "budgetSource": "MOOE , SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T04:58:30.528Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T04:58:30.528Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f07bc2e102a395ef1099b9"
+  },
+  "apn": 269,
+  "schoolId": "68dc7bcf22ce41d50ffdf40d",
+  "schoolYear": "2025-2026",
+  "title": "Project ARAL-TATAG Aral para sa Tatag ng Kinabukasan",
+  "objectives": "To improve students’ academic performance",
+  "pillars": "Quality",
+  "materialsNeeded": "BOOKS, PRINTER, COUN BOND, TARPAULIN AND ETC.",
+  "totalBudget": "43000",
+  "budgetSource": "MOOE,                         Local Fund, IGP and Donations",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68dc7bcf22ce41d50ffdf40f",
+  "createdAt": {
+   "$date": "2025-10-16T04:59:46.595Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T04:59:46.595Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f07c35e102a395ef1099e1"
+  },
+  "apn": 270,
+  "schoolId": "68dc7bcf22ce41d50ffdf40d",
+  "schoolYear": "2025-2026",
+  "title": "Project AGRI-KABIT Agrikultura para sa Kinabukasan, Ibinibigay ang Bagay na Kagamitang Tiyak",
+  "objectives": "To promote sustainable farming practices through the implementation of SHS Organic Agriculture Production techniques in local or school-based farming projects.",
+  "pillars": "Quality",
+  "materialsNeeded": "GARDENING TOOLS, PRINTER, TOKENS, COUPON BOND AND ETC.",
+  "totalBudget": "210000",
+  "budgetSource": "MOOE Local Fund Stakeholders Donations IGP",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68dc7bcf22ce41d50ffdf40f",
+  "createdAt": {
+   "$date": "2025-10-16T05:01:41.567Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T05:01:41.567Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f07c4ae102a395ef109a47"
+  },
+  "apn": 272,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Expansion of  Drainage  Canal in  the Campus",
+  "objectives": "To create a safer \nand more engaging \nschool \nenvironment",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Cement  Gravel and Sand  Reinforcing Steel Bars (Rebars)",
+  "totalBudget": "363000",
+  "budgetSource": " MOOE , SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T05:02:02.845Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T05:02:02.845Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f07cbae102a395ef109a7f"
+  },
+  "apn": 273,
+  "schoolId": "68dc7bcf22ce41d50ffdf40d",
+  "schoolYear": "2025-2026",
+  "title": "Project GABAY - Pathfinder Preparing Adolescents To Harness Future Interests, Directions, and Educational Roads",
+  "objectives": "To help students explore options and decide on a suitable career path after graduation.",
+  "pillars": "Quality",
+  "materialsNeeded": "TARPAULIN, TOKENS, COUPON BOND AND ETC.",
+  "totalBudget": "70000",
+  "budgetSource": "MOOE IGP Stakeholders PTA LGU NGO",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68dc7bcf22ce41d50ffdf40f",
+  "createdAt": {
+   "$date": "2025-10-16T05:03:54.196Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T05:03:54.196Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f07d19e102a395ef109a91"
+  },
+  "apn": 274,
+  "schoolId": "68dc7bcf22ce41d50ffdf40d",
+  "schoolYear": "2025-2026",
+  "title": "Project KABALIKAT-HANDA Kabalikat ng Paaralan para sa Handang Mag-aaral",
+  "objectives": "To strengthen partnerships with industries and provide students with meaningful workplace experiences that enhance their employability skills. To connect graduating students with potential employers by providing a venue for recruitment, career guidance, and employment opportunities.",
+  "pillars": "Quality",
+  "materialsNeeded": "PRINTER, COUN BOND, TARPAULIN AND ETC.",
+  "totalBudget": "210000",
+  "budgetSource": "MOOE Local Fund Stakeholders Donations  IGP",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68dc7bcf22ce41d50ffdf40f",
+  "createdAt": {
+   "$date": "2025-10-16T05:05:29.874Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T05:05:29.874Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f07d22e102a395ef109aa3"
+  },
+  "apn": 275,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Project  OK (Okey  ang  Kuryente) – Electrical  Upgrade",
+  "objectives": "To ensure safe and \nefficient electricity \nuse in school \nfacilities",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Electrical wires and cables,  Circuit breakers and panels,  Electrical conduits and fittings",
+  "totalBudget": "717120",
+  "budgetSource": "MOOE , SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T05:05:38.564Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T05:05:38.564Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f07d71e102a395ef109ab5"
+  },
+  "apn": 276,
+  "schoolId": "68dc7bcf22ce41d50ffdf40d",
+  "schoolYear": "2025-2026",
+  "title": "Project SIGURADO NET Siguradong Internet para sa Edukasyon at Teknolohiya",
+  "objectives": "Provide stable and affordable internet services that meet the needs of students, professionals, and local communities.",
+  "pillars": "Quality",
+  "materialsNeeded": "TARPAULIN, COUPON BOND, PRINTER AND TOKENS, ETC.",
+  "totalBudget": "85000",
+  "budgetSource": "MOOE Local Fund Stakeholders Donations IGP",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68dc7bcf22ce41d50ffdf40f",
+  "createdAt": {
+   "$date": "2025-10-16T05:06:57.921Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T05:06:57.921Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f07de3e102a395ef109ac7"
+  },
+  "apn": 277,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Project  Ayos  Tunog  (Sound  System  Upgrade)",
+  "objectives": "To upgrade the \nschool sound \nsystem",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Speakers and amplifiers,  Microphones and audio mixer,  Cables and connectors",
+  "totalBudget": "1506000",
+  "budgetSource": "MOOE , SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T05:08:51.877Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T05:08:51.877Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f07e08e102a395ef109ae7"
+  },
+  "apn": 278,
+  "schoolId": "68dc7bcf22ce41d50ffdf40d",
+  "schoolYear": "2025-2026",
+  "title": "Project HARANG-TANGGOL Harang para sa Tanggol ng Paaralan",
+  "objectives": "To construct a perimeter fence that will secure the school campus and provide a safe, conducive learning environment.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "CONSTRUCTION MATERIALS",
+  "totalBudget": "1000000",
+  "budgetSource": "MOOE Stake Holders SEF Donations",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68dc7bcf22ce41d50ffdf40f",
+  "createdAt": {
+   "$date": "2025-10-16T05:09:28.576Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T05:09:28.576Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f07e75e102a395ef109afc"
+  },
+  "apn": 279,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Sasakyan  ko, Alaga  ko (Dump  Truck  Maintena nce)",
+  "objectives": "To keep the school \ndump truck in \ngood condition",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Engine oil and lubricants,  Tires and spare parts,  Tools and cleaning materials",
+  "totalBudget": "120000",
+  "budgetSource": "MOOE , SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T05:11:17.708Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T05:11:17.708Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f07e97e102a395ef109b20"
+  },
+  "apn": 281,
+  "schoolId": "68dc7bcf22ce41d50ffdf40d",
+  "schoolYear": "2025-2026",
+  "title": "Project TITULO-SKWELA Tamang Identidad at Titulong Legal para sa Oportunidad ng mga Paaralan",
+  "objectives": "To secure a legal land title for the school campus to establish ownership and protect it for future educational use.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "PRINTER AND COUPON BOND",
+  "totalBudget": "1000000",
+  "budgetSource": "MOOE Stake Holders SEF Donations",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68dc7bcf22ce41d50ffdf40f",
+  "createdAt": {
+   "$date": "2025-10-16T05:11:51.351Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T05:11:51.351Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f07f20e102a395ef109ba6"
+  },
+  "apn": 282,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Project  Alulod  (Repair of  Roof  Gutters)",
+  "objectives": "To fix damaged \nroof gutters",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "G.I. sheets or gutter materials,  Rivets and sealant,  Ladder and repair tools",
+  "totalBudget": "360000",
+  "budgetSource": "MOOE , SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T05:14:08.227Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T05:14:08.227Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f07f94e102a395ef109c60"
+  },
+  "apn": 283,
+  "schoolId": "68dc7bcf22ce41d50ffdf40d",
+  "schoolYear": "2025-2026",
+  "title": "Project LEAD-UP Leadership Enhancement and Advancement for Development and Unified Progress",
+  "objectives": "To establish regular and collaborative Learning Action Cell (LAC) sessions that foster continuous enhancement of teachers’ professional capacities, including content knowledge, pedagogical skills, assessment strategies, and reflective teaching practices.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "TV, PRINTER, COUPON BOND AND TOKENS",
+  "totalBudget": "13500",
+  "budgetSource": "MOOE MOOE MOOE MOOE, External Partners MOOE MOOE MOOE MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68dc7bcf22ce41d50ffdf40f",
+  "createdAt": {
+   "$date": "2025-10-16T05:16:04.880Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T05:16:04.880Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f07fcbe102a395ef109c8c"
+  },
+  "apn": 284,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Project  Kalasag  (Repair of  School  Gates)",
+  "objectives": "To repair school \ngates",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Metal bars and welding rods,  Paint and primer,  Hinges and lock",
+  "totalBudget": "780000",
+  "budgetSource": "MOOE , SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T05:16:59.331Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T05:16:59.331Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f07fe9e102a395ef109ca4"
+  },
+  "apn": 285,
+  "schoolId": "68dc7bcf22ce41d50ffdf40d",
+  "schoolYear": "2025-2026",
+  "title": "Project FAST-TRACK SBM Facilitating Accurate Submission and Tracking of Reports for Accountability and Compliance in SBM",
+  "objectives": "To establish regular and collaborative Learning Action Cell (LAC) sessions that foster continuous enhancement of teachers’ professional capacities, including content knowledge, pedagogical skills, assessment strategies, and reflective teaching practices.\nEstablish an efficient system for the accurate submission and systematic tracking of SBM reports to ensure accountability, transparency, and full compliance.\n",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "PRINTER, COUPON BOND AND ETC.",
+  "totalBudget": "5000",
+  "budgetSource": "MOOE,                         Local Fund, IGP and Donations",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68dc7bcf22ce41d50ffdf40f",
+  "createdAt": {
+   "$date": "2025-10-16T05:17:29.824Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T05:17:29.824Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f08031e102a395ef109cc0"
+  },
+  "apn": 286,
+  "schoolId": "68dc7bcf22ce41d50ffdf40d",
+  "schoolYear": "2025-2026",
+  "title": "Project SILONG-ESKWELA Silungan ng Karunungan at Kaligtasan sa Paaralan",
+  "objectives": "The objective of this project is to construct essential school facilities that are currently lacking, including a Guidance Office, School Clinic, and other support areas necessary for the holistic development, health, and well-being of students. These facilities are vital for ensuring a safe, supportive, and conducive learning environment.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "FURNITURES, CONTRUSCTION MATERIALS",
+  "totalBudget": "1000000",
+  "budgetSource": "MOOE,                         Local Fund, IGP and Donations",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68dc7bcf22ce41d50ffdf40f",
+  "createdAt": {
+   "$date": "2025-10-16T05:18:41.268Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T05:18:41.268Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f08076e102a395ef109cd2"
+  },
+  "apn": 287,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Lakad  Ligtas  (Concreting of  Roadways)",
+  "objectives": "To concretize \nroadways around \nthe campus",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Cement,  Gravel and sand,  Reinforcing steel bars (rebars)",
+  "totalBudget": "1800000",
+  "budgetSource": "MOOE , SEF,  Donations",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T05:19:50.900Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T05:19:50.900Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f080f3e102a395ef109cff"
+  },
+  "apn": 288,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Project  RISE  (Storage  Enhancement)",
+  "objectives": "To enhance the \nstorage capacity of \nthe School \nProperty & Supply \nOffice",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Shelving racks or cabinets,  Plywood and lumber,  Nails, screws, and paint",
+  "totalBudget": "360000",
+  "budgetSource": "MOOE , SEF,  Donations",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T05:21:55.598Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T05:21:55.598Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f0818fe102a395ef109d39"
+  },
+  "apn": 289,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Project  RISE  (Principal’s Office  Extension)",
+  "objectives": "To extend office \nspace for admin \nfunctions\n",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Cement, gravel, and sand,  Lumber and plywood,  Paint and electrical materials",
+  "totalBudget": "360000",
+  "budgetSource": "MOOE , SEF,  Donations",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T05:24:31.769Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T05:24:31.769Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f08266e102a395ef109d71"
+  },
+  "apn": 290,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Project  RISE  (JHS  Facilities  Rehabilitation)",
+  "objectives": "To rehabilitate, \nupgrade, and \nenhance JHS \nfacilities",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Cement, sand, and gravel,  Paint and cleaning materials,  Lumber and electrical supplies",
+  "totalBudget": "1690800",
+  "budgetSource": "MOOE , SEF,  Donations",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T05:28:06.221Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T05:28:06.221Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f0830ae102a395ef109d9f"
+  },
+  "apn": 291,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Project  RISE  (SHS  Facilities  Rehabilitation)",
+  "objectives": "To rehabilitate, \nupgrade, and \nenhance SHS \nfacilities",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Cement, sand, and gravel,  Paint and construction tools,  Electrical and plumbing materials",
+  "totalBudget": "1970400",
+  "budgetSource": "MOOE , SEF,  Donations",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T05:30:50.413Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T05:30:50.413Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f083c4e102a395ef109db3"
+  },
+  "apn": 292,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "QR\u0002-Powered  School  Identification  System",
+  "objectives": "To develop & \nimplement QR\u0002-powered IDs for \nsecurity & \nefficiency",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "QR ID cards and printing materials,  QR code scanner or mobile devices,  Computer with ID management software",
+  "totalBudget": "1800000",
+  "budgetSource": "MOOE , SEF,  Donations",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T05:33:56.828Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T05:33:56.828Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f08483e102a395ef109dc5"
+  },
+  "apn": 293,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Lab  Symphony:  Harmonizing  Continuous  Utilization  of Science  Laboratory",
+  "objectives": "To provide a safe \nand conducive \nlearning \nenvironment for \nlearners",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Laboratory glassware and apparatus,  Safety equipment and storage cabinets,  Cleaning and maintenance supplies",
+  "totalBudget": "14400",
+  "budgetSource": "MOOE  / SEF  /  Local  Funds",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T05:37:07.243Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T05:37:07.243Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f085a1e102a395ef109dd7"
+  },
+  "apn": 294,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Installation of  Smartboards in  PLA  Classrooms",
+  "objectives": "To install and fully \noperationalize \nsmartboards in \n100% of PLA \nclassrooms within \nthe school year, \nensuring that at \nleast 90% of \nteachers integrate \nsmartboard-\u0002assisted lessons in \ntheir teaching by \nthe end of the first \nsemester",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Smartboards and wall mounts,  HDMI cables and connectors,  Electrical wiring and outlets",
+  "totalBudget": "1080000",
+  "budgetSource": "MOOE , SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T05:41:53.790Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T05:41:53.790Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f08658e102a395ef109e45"
+  },
+  "apn": 295,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Project  Echo  (Intercom  System  Installation)",
+  "objectives": "To install an \nintercom system \nacross the school \nto strengthen \ncommunication, \nimprove \ncoordination, and \nenhance campus \nsafety.\n",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Intercom units and wiring cables,  Power supply and electrical fittings,  Mounting tools and brackets",
+  "totalBudget": "960000",
+  "budgetSource": "MOOE , SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T05:44:56.823Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T05:44:56.823Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f086efe102a395ef109ed9"
+  },
+  "apn": 296,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Project  LEAP  (Lesson  Exemplar  and  Activities  Project)",
+  "objectives": "To support \nteachers with \nprinted lesson \nexemplars & \nworksheets aligned \nwith K–12\n",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Printing materials (bond paper, ink, folders),  Computers and storage devices (USB, external drive),  Office supplies (binders, labels, laminating sheets)",
+  "totalBudget": "3056400",
+  "budgetSource": "MOOE , SEF,  PSF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T05:47:27.087Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T05:47:27.087Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f08798e102a395ef109f05"
+  },
+  "apn": 297,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Human  Resource  Information System",
+  "objectives": "To create an HRIS \nwith a monthly \nsubscription model \nthat covers data \nstorage and \nefficient \nmanagement of \nemployee \ninformation and HR processes.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Computer units and server,  HRIS software and database system,  Internet connection and backup storage devices",
+  "totalBudget": "200000",
+  "budgetSource": "MOOE , SEF,  PSF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T05:50:16.769Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T05:50:16.769Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f08849e102a395ef109f19"
+  },
+  "apn": 298,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "E -library  Management  System",
+  "objectives": "To develop an E-library system with \na monthly \nsubscription for \nstorage, enabling \neasy access and \nmanagement of \ndigital library \nresources.\n",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Computers and internet connection,  E-library software or database system,  Storage devices and barcode scanners",
+  "totalBudget": "200000",
+  "budgetSource": "MOOE , SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T05:53:13.875Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T05:53:13.875Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f088f7e102a395ef109f29"
+  },
+  "apn": 299,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Project  Solar",
+  "objectives": "To have a fully\noperational 50 kW \nsolar system with \nbackup",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Solar panels and mounting frames,  Inverter and batteries,  Electrical wires and connectors",
+  "totalBudget": "180000",
+  "budgetSource": "MOOE/SPTA/SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T05:56:07.726Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T05:56:07.726Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f08a00e102a395ef109f3b"
+  },
+  "apn": 300,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Immersion; Parangal of  Stakeholders, MOA  Notarial,  Teachers'  Expenses,  Learners’  Insurance",
+  "objectives": "To provide learners \nwith deep, \nexperiential \nlearning in a \nspecific domain, \nfostering practical \nskills, cultural \nunderstanding, or \nprofessional \nreadiness.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Certificates, plaques, and tokens of appreciation,  Printing and office supplies (paper, ink, folders),  Insurance forms and notarial documents",
+  "totalBudget": "500000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T06:00:32.744Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T06:00:32.744Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f08af2e102a395ef109f57"
+  },
+  "apn": 301,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Batang  PINOY Athletes’  Talents  And  Nurturing  Growth:  Promoting  Inclusivity ,  Nationalism, and  Opportunities for  Youth",
+  "objectives": "To increase youth \nathlete \nparticipation by \n20% through \ninclusive training \nand advocacy \nprograms.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Sports equipment and uniforms,  Certificates, medals, and trophies,  Tarpaulins and event supplies,  Sound system and stage materials,  Refreshments and first aid kits",
+  "totalBudget": "500000",
+  "budgetSource": "MOOE ",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T06:04:34.463Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T06:04:34.463Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f08bdbe102a395ef109f69"
+  },
+  "apn": 302,
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "schoolYear": "2025-2026",
+  "title": "Project  MATTY:  Mobilizing  Actions  Towards  Transformation with  Yielded  Rainwater “Saving  Every  Drop,  Sustaining  Every  Life”",
+  "objectives": "To promote \nsustainable water \nmanagement in \nschool by utilizing \nyielded rainwater \nfor environmental \nupkeep, plant \ncare, and other \npractical \npurposes, thereby \nreducing water \nconsumption and \npromoting eco\u0002-friendly practices \namong learners \nand staff",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Water storage tanks and collection barrels,  PVC pipes, fittings, and filters,  G.I. sheets or gutters for rainwater catchment,  Cement and gravel for tank base construction,  Paint and labeling materials",
+  "totalBudget": "500000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db36e122ce41d50ffde8dd",
+  "createdAt": {
+   "$date": "2025-10-16T06:08:27.061Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T06:08:27.061Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f1de530853e994cf11e0"
+  },
+  "apn": 523,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Reading and Literacy Festival",
+  "objectives": "To conduct at least 3 activities that cultivate a love for reading and improve learners’ oral and silent reading proficiency through engaging and meaningful school-wide activities.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "*Conduct School-wide Reading and Literacy Activities: Word Master Spelling Bee Muling Pagkukuwento Story Retelling Interpretatibong Pagbasa Oral Reading Interpretation Poem Recitation Jazz Chant Book Character Parade",
+  "totalBudget": "5000",
+  "budgetSource": "MOOE/ SEF/ Canteen",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:25:02.242Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T08:25:02.242Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f257530853e994cf11f3"
+  },
+  "apn": 524,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Participate Regular Philippine Educational Placement Test",
+  "objectives": "To provide opportunities to 19 overage learners to accelerate their grade level according to their age.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "* Track Over-aged learners *Provide mentoring and coaching to the PEPT Takers. *Provide assistance to PEPT takers to comply requirements.",
+  "totalBudget": "1000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:27:03.715Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T08:27:03.715Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f299530853e994cf1216"
+  },
+  "apn": 526,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": " Sports Tayo!",
+  "objectives": "To train potential athletes to compete and win different sports events.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "*Scout potential athletes in different sports events * Creation of Sports Club *Provision of Sports Facilities and Equipment *Conduct/Participate Sports Training *Provide support to players and coaches during training and Meets.",
+  "totalBudget": "50000",
+  "budgetSource": "MOOE/ SEF/",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:28:09.534Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T08:28:09.534Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f312530853e994cf1229"
+  },
+  "apn": 527,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Learning Resource Ayos Ka!",
+  "objectives": "At least 90% or 52 out of 58 teachers utilize the Division LMS portal to  access Learning Resources and enhance the teaching and learning process",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "*Utilize SDO LMS*Upgrade Internet Connection for downloading Resources in Portal *Provide printing supplies for LR Materials *Using of Interactive Materials in Teaching process *ICT Integration in teaching",
+  "totalBudget": "50000",
+  "budgetSource": "MOOE/ SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:30:10.826Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-03T02:20:06.977Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f389530853e994cf124d"
+  },
+  "apn": 529,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Mas MathTinik, Mas MathGaling!",
+  "objectives": "•Decrease Low Proficient or Emerging RMA results by 50% or from 406 to 203",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "*Use RMA results to identify learners for remediation and enhancement *Conduct Mathematics Month Activities *Train, coach and support potential",
+  "totalBudget": "10000",
+  "budgetSource": "MOOE/ Canteen",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:32:09.148Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T08:32:09.148Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f3cb530853e994cf125f"
+  },
+  "apn": 530,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "OPLAN Balik Eskwela ",
+  "objectives": "To track and bring out of school age learners back to school.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Recurida House to House Campaign  Social-Media Enrollment campaign Implement “No Collection Policy",
+  "totalBudget": "5000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:33:15.593Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T08:33:15.593Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f405530853e994cf1271"
+  },
+  "apn": 531,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": " Enrolment Watch",
+  "objectives": "To increase enrolment by 1% over previous school-year (or increase 2034 to 2054)",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "*Enrollment Process *OBE *LIS Enrollment",
+  "totalBudget": "5000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:34:13.045Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T08:34:13.045Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f44a530853e994cf1295"
+  },
+  "apn": 533,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "COHORT SURVIVAL",
+  "objectives": "To achieve 95% -98% of Cohort Survival Rate",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "OBE  Early Registration SF  2",
+  "totalBudget": "5000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:35:22.831Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T08:35:22.831Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f4a6530853e994cf12a7"
+  },
+  "apn": 534,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Oplan “ZERO Dropout”",
+  "objectives": "To sustain Zero Dropout Rate",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "*Home Visitation *Counseling *Parenting Seminar",
+  "totalBudget": "5000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:36:54.724Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T08:36:54.724Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f4d4530853e994cf12cb"
+  },
+  "apn": 536,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "AHSAN ALIVE! (“Mas Pinagandang ALIVE”)",
+  "objectives": "Achieve 88 % proficiency level in Arabic Language.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "*School Mapping *ALIVE Class *School-based MUSAHBAQAH *Participate in Division and Higher MUSAHBAQAH *Provision of ALIVE Instructional Materials *Conduct ALIVE Recognition Day and Kanduli Events",
+  "totalBudget": "40000",
+  "budgetSource": "MOOE/ SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:37:40.545Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T08:37:40.545Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f50f530853e994cf12dd"
+  },
+  "apn": 537,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "  GADucate: Mainstreaming Gender Awareness",
+  "objectives": "To conduct one GAD seminar to 59 teachers and symposium to  learners to raise awareness about Gender Equality, challenge harmful gender stereotypes and foster empowering learning environment for all regardless of gender .",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Conduct Capability Building  to 59 teaching and non-teaching personnel fostering GAD awareness, unity and equality ",
+  "totalBudget": "75000",
+  "budgetSource": "MOOE & Canteen ",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:38:39.983Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T08:38:39.983Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f5af530853e994cf12fa"
+  },
+  "apn": 539,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Empowering Every Learner: Special Needs Education (SNED)",
+  "objectives": "To ensure that 21 identified learners with disabilities receive appropriate education, support services, and opportunities for full participation and academic achievement within the school community.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "*Tagging SNED Learners in LIS *Diagnosis for SNED Learners *Providing IMs  *LAC for teachers and Classroom-based awareness on Learners with special Needs",
+  "totalBudget": "35000",
+  "budgetSource": "MOOE/ SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:41:19.235Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T08:41:19.235Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f605530853e994cf130a"
+  },
+  "apn": 540,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "ADM on  E-Learning: (Learning in times of Emergency)",
+  "objectives": "\nTo ensure that learning continues to 2034 learners in times of the face to face class suspension through MDL or blended learning modality.\n",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "*Creation of  E-Classroom (Class GCs for Learning Instructions) *Activation of E-Classroom on unanticipated class suspension *Virtual Class Monitoring  *Production/Distribution of SLMs, LAS etc. *Provide access to learners for Digitized SLMs/LAS,etc.",
+  "totalBudget": "50000",
+  "budgetSource": "MOOE/ SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:42:45.703Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T08:42:45.703Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f663530853e994cf131c"
+  },
+  "apn": 541,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Tataas ka GPA!",
+  "objectives": "ncrease the proficiency level /GPA of the 1764 Grades 1-6 learners by 2% over the previous SY.\nG1-86.13\nG2-85.83\nG3-85.29\nG4-84.77\nG5-85.25\nG6-85.75",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Quarterly Exam Grading system",
+  "totalBudget": "10000",
+  "budgetSource": "MOOE/ Canteen",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:44:19.791Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T08:44:19.791Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f6a3530853e994cf1330"
+  },
+  "apn": 542,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Little ABRE: Early Literacy Intervention for Kindergarten Learners",
+  "objectives": "To achieve   90% (238 of 264) KD learners be able to recognize name and sound out letters through fun and effective reading activities through Little ABRE.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "*Enhancement of IS Method Tool and Literacy Chart * Orientation of teachers and parents *Conduct further assessment using Little ABRE *Collaborative Expertise * Provision of supplies and materials for the activity. * Conduct the Little ABRE *Quarterly Progress Monitoring * Post Assessment",
+  "totalBudget": "6000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:45:23.088Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T08:45:23.088Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f6c9530853e994cf1340"
+  },
+  "apn": 543,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "“Ink and Impact: Bringing Campus Journalism Back to Life”",
+  "objectives": "To train at least  20 campus writers and  provide  ample knowledge on Journalism to compete and produce school publication.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Selection of School Journalists  Training of school Journalists  Competition on Journalism",
+  "totalBudget": "25000",
+  "budgetSource": "MOOE/ SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:46:01.351Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T08:46:01.351Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f717530853e994cf1352"
+  },
+  "apn": 544,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Project T.E.A.C.H (Transforming Education and Advancing Classroom Help through SLAC)",
+  "objectives": "To enhance teaching quality and learners learning by empowering the 58 teachers through regular and effective SLAC sessions",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Planning Monthly SLAC Monitoring and Evaluation",
+  "totalBudget": "16700",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:47:19.491Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-03T02:29:15.273Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f74d530853e994cf1364"
+  },
+  "apn": 545,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Science for Sustainable Solutions: Empowering Youth Minds",
+  "objectives": "To conduct and participate to at least 2 activities  to enhance students’ interest in Science and research.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Eco-Scilympics Month Science and Technology Fair",
+  "totalBudget": "9000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:48:13.833Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T08:48:13.833Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f790530853e994cf1388"
+  },
+  "apn": 547,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Eco-Guardians: Act now for a Cleaner, Greener Tomorrow  (YES-O)",
+  "objectives": "To increase participation of learners and teachers by 5% for sustainable environment activities.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Mangrove and Tree Growing  Clean-up Drive  Orientation and Film Viewing Activities",
+  "totalBudget": "7000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:49:20.011Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T08:49:20.011Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f7d4530853e994cf139a"
+  },
+  "apn": 548,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "SELG C.A.R.E.S. (Creating a Responsible and Engaging Studentry)",
+  "objectives": "To empower SELG officers and club members through spearheading school activities that promotes leadership and collaboration.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "*Leadership Training *Implement Projects * Election of SELG *SELG Activities",
+  "totalBudget": "30000",
+  "budgetSource": "MOOE / Donations",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:50:28.732Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T08:50:28.732Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f801530853e994cf13ac"
+  },
+  "apn": 549,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "The Literacy Leap: Elevating Learners’ Reading Proficiency through Project ABRE and ARAL in Reading Program",
+  "objectives": "To increase the\nNumber of learners Reading At Grade Level Ready in KS1 and KS2 by at least 20% vs the baseline through the\nStructured interventions in Project ABRE and ARAL Program\nBaseline:\nKS1-67/944\nKS2-216/821",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Conduct Pre and Post PHIL-IRI and CRLA Implement ARAL in Reading Program and Project ABRE Give interventions to Non-readers ,Low emerging ,high emerging ,Transitioning and Instructional and Frustration level readers.  Give enhancement reading activities to grade ready and independent readers.",
+  "totalBudget": "30000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:51:13.572Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T08:51:13.572Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f839530853e994cf13be"
+  },
+  "apn": 550,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "BSP and GSP: Building Skills, Leadership and Teamwork",
+  "objectives": "To increase membership by 10 % in BSP and GSP and participate in school and division-wide camping activities to develop leadership, teamwork and life-skills.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Camping Activities (School and Division)   Clean-up Drive   Tree Planting",
+  "totalBudget": "30000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:52:09.448Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T08:52:09.448Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f86e530853e994cf13e2"
+  },
+  "apn": 552,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "BUWAN ng WIKA",
+  "objectives": "To conduct varied activities to  increase awareness in the historical importance of Buwan ng Wika and stress Filipino identity and patriotism .",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Conduct activities such as:  Sabayang Bigkas Talasalitaan Trivia Pagbaybay",
+  "totalBudget": "4000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:53:02.925Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T08:53:02.925Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f8a9530853e994cf13f4"
+  },
+  "apn": 553,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "MAPEH Day",
+  "objectives": "To showcase student talents, Encourage Creativity and Self-Expression and Promote Teamwork and Sportsmanship and enhance cultural awareness",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Conduct MAPEH Day",
+  "totalBudget": "3000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:54:01.988Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T08:54:01.988Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f8e0530853e994cf1406"
+  },
+  "apn": 554,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Teachers’ Basic Action Research Skills Training",
+  "objectives": "To craft and conduct at least one action research per grade level.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Seminar Workshop on Action Research  Action Research Making",
+  "totalBudget": "5000",
+  "budgetSource": " MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:54:56.974Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T08:54:56.974Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f91c530853e994cf1418"
+  },
+  "apn": 555,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "ARAL Program",
+  "objectives": "To provide timely and needs-based tutorial support, accelerate mastery of grade-level competencies, and provide a holistic approach to learning recovery to identified learners .",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Tutorial sessions Catch-up lessons Track the progress of struggling learners Monitoring and Evaluation ARAL Program School Readiness and Responsive Audit ( ASRAA)",
+  "totalBudget": "100000",
+  "budgetSource": " MOOE/ SE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:55:56.904Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T08:55:56.904Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f94e530853e994cf142a"
+  },
+  "apn": 556,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "i-Develop",
+  "objectives": "To improve Basic Computer Literacy skills of Grades 5-6 Learners and identified 15 teachers",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Conduct Basic Computer Literacy skills to learners under TLE subject Conduct Tutorial or Collaborative Expertise Sessions by grade level focusing on the Basic ICT skills.",
+  "totalBudget": "2000",
+  "budgetSource": " MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:56:46.126Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T08:56:46.126Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f990530853e994cf143c"
+  },
+  "apn": 557,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Safety First!",
+  "objectives": "To enhance the safety and preparedness of the school community (students, faculty, and staff) in responding effectively to potential disaster scenarios, minimizing harm, and ensuring a swift and organized recovery.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Purchase DRR Materials  First Aid Training   Disaster Drills (Fire, Earthquake, Flood)  Organized Incident Command System (ICS)",
+  "totalBudget": "40000",
+  "budgetSource": "MOOE/ SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:57:52.290Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T08:57:52.290Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5f9d9530853e994cf145f"
+  },
+  "apn": 558,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "“OK ka sa DEPED”",
+  "objectives": "To provide a holistic and sustainable school health program to learners and personnel, ultimately leading to better learning outcomes and a healthier school environment",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "*Feeding Program *Dental Program *Nutritional Status of Learners *WASH-IN Schools *NDEP *Adolescent Reproductive Health (ARH) *Mental Health Activities *Deworming",
+  "totalBudget": "1300000",
+  "budgetSource": "MOOE/ SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T08:59:05.883Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T08:59:05.883Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5fa12530853e994cf1497"
+  },
+  "apn": 559,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Ayos ka Clinic ko!",
+  "objectives": "Provide Various Medicines, Supplies and Apparatus for the School Clinic",
+  "pillars": "Access",
+  "materialsNeeded": "*Purchase Medicines Medical Supplies *Treat minor injuries *",
+  "totalBudget": "10000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T09:00:02.691Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T09:00:02.691Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5fa40530853e994cf14a9"
+  },
+  "apn": 560,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Our Children, Our Future: Building a Child-Friendly School",
+  "objectives": "To ensure that all children achieve their full potential in a safe, healthy, inclusive participatory child friendly learning environment",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "* Children participate in school and community activities *Integration in the lesson/activities * Learning opportunity that promote health and well-being *Conduct symposium * Safe and protective spaces for children",
+  "totalBudget": "10000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T09:00:48.428Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T09:00:48.428Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5fa73530853e994cf14bb"
+  },
+  "apn": 561,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Safe Spaces for Children: Child Protection Program (CPC)",
+  "objectives": "To protect all learners regardless of gender, sexual orientation, disability, ethnicity, religion, or socio-economic status.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "E2E Person 120",
+  "totalBudget": "5000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T09:01:39.411Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T09:01:39.411Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5fab7530853e994cf14cf"
+  },
+  "apn": 562,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Intensify Guidance Program and Strengthen Character Development of Learners",
+  "objectives": "To address the needs of the learners in a developmental, comprehensive and proactive manner demonstrate healthy behavior, exemplify positive disposition and systematically plan their future",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Homeroom Guidance (HGP)  Counseling  Career Day",
+  "totalBudget": "5000",
+  "budgetSource": "5000",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T09:02:47.308Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T09:02:47.308Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f5faea530853e994cf14df"
+  },
+  "apn": 563,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "  Oplan SNDS Eskwela KALIDAD",
+  "objectives": "To increase SNDS system operations and management. Maximize SNDS account utilization.",
+  "pillars": "Access",
+  "materialsNeeded": "*Conduct SNDS orientation to stakeholders. *Engage data security management and uploads using data storage technology. *Conduct account orientation to stakeholders",
+  "totalBudget": "5000",
+  "budgetSource": "5000",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-20T09:03:38.181Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-20T09:03:38.181Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f709ca530853e994cf2864"
+  },
+  "apn": 585,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "OPLAN BRIGADAHAN SA ESKWELAHAN",
+  "objectives": "To increase stakeholders support in Brigada Eskwela for opening of class preparation",
+  "pillars": "Equity",
+  "materialsNeeded": "  Brigadahan",
+  "totalBudget": "100000",
+  "budgetSource": "SPTA",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-21T04:19:22.153Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-21T04:19:22.153Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f709fb530853e994cf2876"
+  },
+  "apn": 586,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "FVR ES May Label Na!",
+  "objectives": "To produce the documents required for the processing the land title of the school.",
+  "pillars": "Quality",
+  "materialsNeeded": "Comply all the requirements needed and available.",
+  "totalBudget": "5000",
+  "budgetSource": "MOOE PTA Stakeholders",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-21T04:20:11.864Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-21T04:20:11.864Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f70a96530853e994cf28a1"
+  },
+  "apn": 587,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Gulayan sa Paaralan Program: A Sustainable Food Source Initiative",
+  "objectives": "To promote sustainable food production and raise awareness about healthy eating habits through a school gardening program and Nutrition Month Activities.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Gulayan sa Paaralan Seed and Tool Procurement Nutrition Month Celebration",
+  "totalBudget": "10000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-21T04:22:46.058Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-21T04:22:46.058Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f70ad2530853e994cf28b3"
+  },
+  "apn": 588,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Project R.I.S.E (Restoring and Improving School Environments)  Repair and Maintenance",
+  "objectives": "To ensure a safe, clean, and conducive learning environment for students and staff while protecting the school's physical assets",
+  "pillars": "Quality",
+  "materialsNeeded": "Minor Repairs Repainting Land Scaping Procurement of materials, equipment necessary to uphold  safe and sound for the learners and teachers. (solar lights, electrical etc.",
+  "totalBudget": "200000",
+  "budgetSource": " MOOE and SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-21T04:23:46.867Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-03T02:14:50.273Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f70b19530853e994cf28c5"
+  },
+  "apn": 589,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "The Bridge Builders: A PTA Initiative for Parent-Teacher Partnership",
+  "objectives": "To foster a strong partnership between the home and the school to promote the welfare and well-rounded development of the students.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": " *Teachers Day *Family Day *Pakomunidad",
+  "totalBudget": "5000",
+  "budgetSource": "SPTA/ Canteen",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-21T04:24:57.586Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-21T04:24:57.586Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f70b5b530853e994cf28e9"
+  },
+  "apn": 591,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "SGC: Stronger Together, Building a Collaborative School Community",
+  "objectives": "To promote shared governance and empower all stakeholders to actively participate in school management and decision-making",
+  "pillars": "Quality",
+  "materialsNeeded": "Conference *Policy Making *Information Decision Making",
+  "totalBudget": "10000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-21T04:26:03.818Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-21T04:26:03.818Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f70b8b530853e994cf28fb"
+  },
+  "apn": 592,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Project: BASURA Be A Steward, Use Resources Appropriately",
+  "objectives": "To establish the Material Recovery Facility (MRF) to promote proper waste segregation, enhance environmental awareness.",
+  "pillars": "Access",
+  "materialsNeeded": "Coordination with BLGU  MRF Establishment enhancement and maintenance Provision of Signages  Orientation on proper waste disposal",
+  "totalBudget": "23000",
+  "budgetSource": " MOOE/ CANTEEN",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-21T04:26:51.061Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-21T04:26:51.061Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f70bbc530853e994cf290d"
+  },
+  "apn": 593,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Print! Print!",
+  "objectives": "To procure photocopy  and Riso machines and printers for instructional materials production.",
+  "pillars": "Quality",
+  "materialsNeeded": "Purchase Printer Riso Photocopy Machines and all printing supplies",
+  "totalBudget": "200000",
+  "budgetSource": "MOOE/ SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-21T04:27:40.249Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-03T02:25:53.697Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f70bf6530853e994cf291f"
+  },
+  "apn": 594,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Build, Build, Build for FVRVES Learners!",
+  "objectives": "To provide concrete and covered pathways and water drainage.",
+  "pillars": "Quality",
+  "materialsNeeded": "Provision/ repair of concrete and covered pathways and water drainage",
+  "totalBudget": "100000",
+  "budgetSource": "MOOE/ SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-21T04:28:38.263Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-03T02:22:21.466Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f70c31530853e994cf2931"
+  },
+  "apn": 595,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Project H2O!",
+  "objectives": "To provide clean and potable water for the whole school community.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Repair water connection. Provide safe water Provide additional Handwashing Facilities, soap and signages",
+  "totalBudget": "100000",
+  "budgetSource": "MOOE/ SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-21T04:29:37.651Z"
+  },
+  "updatedAt": {
+   "$date": "2025-11-13T04:30:30.280Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f70c7a530853e994cf2943"
+  },
+  "apn": 596,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": " I’m connected!",
+  "objectives": " To upgrade Internet connection",
+  "pillars": "Quality",
+  "materialsNeeded": "Do assessment of Internet connectivity. Upgrade Internet Connection",
+  "totalBudget": "50000",
+  "budgetSource": "MOOE   SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-21T04:30:50.738Z"
+  },
+  "updatedAt": {
+   "$date": "2025-11-13T04:21:59.927Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f742b9530853e994cf3321"
+  },
+  "apn": 627,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Bills Bilis!",
+  "objectives": "To settle monthly utility bills for internet, cloud storage ,water and electricity exercising utmost efficiency and conservation.",
+  "pillars": "Equity",
+  "materialsNeeded": "Prepare WFP  Pay bills promptly.",
+  "totalBudget": "500000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-21T08:22:17.682Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-21T08:22:17.682Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f742fd530853e994cf334a"
+  },
+  "apn": 628,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Project S.T.A.R. (Supplies for Teachers and Resources for the School)  School Supplies and Office Supplies",
+  "objectives": "To provide school supplies and other resources for teachers and office supplies for admin to support the educational environment and ensure the smooth operation of the school  ",
+  "pillars": "Access",
+  "materialsNeeded": "Do needs assessment Prepare WFP/APP Purchase School supplies and office supplies ",
+  "totalBudget": "500000",
+  "budgetSource": "MOOE/ SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-21T08:23:25.080Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-21T08:23:25.080Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f74331530853e994cf3379"
+  },
+  "apn": 629,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Connecting Minds, Creating Futures: ICT Provision",
+  "objectives": "To empower teachers with new tools and resources to make their lessons more dynamic and effective.",
+  "pillars": "Quality",
+  "materialsNeeded": "Needs Assessment Project Proposal Avail ICT Materials for Teachers and Admin",
+  "totalBudget": "1000000",
+  "budgetSource": "SEF /External Stakeholders",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Created",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-21T08:24:17.387Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-03T02:07:53.612Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f74363530853e994cf339d"
+  },
+  "apn": 630,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Industrial Fan Para Sa Tanan",
+  "objectives": "To create a more comfortable, healthy, and productive learning environment. For cooling effect that benefits students, staff, and the school's operational efficiency.",
+  "pillars": "Quality",
+  "materialsNeeded": "Submit Project Proposal Purchase Industrial Fan",
+  "totalBudget": "20000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-21T08:25:07.663Z"
+  },
+  "updatedAt": {
+   "$date": "2025-11-13T04:08:13.907Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f74394530853e994cf33af"
+  },
+  "apn": 631,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Grado Mo, iPENPEN Ko!",
+  "objectives": "To centralize, manage, and track all student grades and to improve administrative efficiency, enhance communication, and support better decision-making in educational institutions.",
+  "pillars": "Equity",
+  "materialsNeeded": "Encoding grades in PENPEN Utilization of PENPEN to generate data and school forms",
+  "totalBudget": "20000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-21T08:25:56.480Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-21T08:25:56.480Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f743c1530853e994cf33c1"
+  },
+  "apn": 632,
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "schoolYear": "2025-2026",
+  "title": "Secure FVR",
+  "objectives": "Security and maintain cleanliness and orderliness of surroundings",
+  "pillars": "Access",
+  "materialsNeeded": "Hiring of JOC as Watchmen and Utility Orientation of the Job Description Regular Monitoring and Evaluation of Performance",
+  "totalBudget": "600000",
+  "budgetSource": "MOOE SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68ef1e4ee102a395ef105082",
+  "createdAt": {
+   "$date": "2025-10-21T08:26:41.840Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-21T08:26:41.840Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "691145598b6331383b7a588f"
+  },
+  "apn": 1213,
+  "schoolId": "68db4a7622ce41d50ffdeb6f",
+  "schoolYear": "2025-2026",
+  "title": "BALITE (Building Access to Learning Igniting Teachers-Community Engagement",
+  "objectives": "To decrease the number of Low Emerging and High Emerging Readers in Grade I-III based on CRLA results.",
+  "pillars": "Access",
+  "materialsNeeded": "Ink, Bond papers, construction materials",
+  "totalBudget": "160000",
+  "budgetSource": "SEF, NGO's, PRIVATE INSTITUTION, MOOE ",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68db4a7622ce41d50ffdeb71",
+  "createdAt": {
+   "$date": "2025-11-10T01:52:25.246Z"
+  },
+  "updatedAt": {
+   "$date": "2025-11-10T02:22:34.044Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "693a42652565732948e6c319"
+  },
+  "apn": 2391,
+  "schoolId": "68eb95ed7b99d1ac41eb0920",
+  "schoolYear": "2025-2026",
+  "title": "School Safety Project (Concrete Fence)",
+  "objectives": "dfkjasd;flasdjfl;aksdjflaskdjfladsk;fjds",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Cement, Hollow Blocks, Corrugated bar",
+  "totalBudget": "100000",
+  "budgetSource": "MOOE, Externanl Partners",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68eb95ed7b99d1ac41eb0922",
+  "createdAt": {
+   "$date": "2025-12-11T04:02:45.267Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-30T00:38:12.412Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "693a437e2565732948e6c3bd"
+  },
+  "apn": 2392,
+  "schoolId": "68eb95ed7b99d1ac41eb0920",
+  "schoolYear": "2025-2026",
+  "title": "Oplan Angat Timbang (Hot meals)",
+  "objectives": "kldfjasdlfkjasdl;kfjasdlkfjasdl;kfjasdkfasdl;fkj",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Hot meals",
+  "totalBudget": "200000",
+  "budgetSource": "SBFP, Donations",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68eb95ed7b99d1ac41eb0922",
+  "createdAt": {
+   "$date": "2025-12-11T04:07:26.707Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-21T22:46:23.676Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "693a44942565732948e6c3fe"
+  },
+  "apn": 2393,
+  "schoolId": "68eb95ed7b99d1ac41eb0920",
+  "schoolYear": "2025-2026",
+  "title": "Oplan Angat Timbang (Procurement of Weighing Scale)",
+  "objectives": "ldkfjsadlkfjasdlkfjasdl;kfjasld;kfjas;ldkfjasdkljf",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Weighing Scale",
+  "totalBudget": "5000",
+  "budgetSource": "MOOE, Stakeholders",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68eb95ed7b99d1ac41eb0922",
+  "createdAt": {
+   "$date": "2025-12-11T04:12:04.827Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-28T02:44:14.094Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "693a45472565732948e6c44e"
+  },
+  "apn": 2394,
+  "schoolId": "68eb95ed7b99d1ac41eb0920",
+  "schoolYear": "2025-2026",
+  "title": "School Safety Project",
+  "objectives": "fjasdl;kfjasdfkjasdl;kfjasdlkfjas;dlkfjasdl;kfjasdkf",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Fire Extinguisher",
+  "totalBudget": "10000",
+  "budgetSource": "MOOE, Donations",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Completed",
+  "createdBy": "68eb95ed7b99d1ac41eb0922",
+  "createdAt": {
+   "$date": "2025-12-11T04:15:03.348Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-05T06:21:42.941Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "693a45ef2565732948e6c46b"
+  },
+  "apn": 2395,
+  "schoolId": "68eb95ed7b99d1ac41eb0920",
+  "schoolYear": "2025-2026",
+  "title": "School Saftety Project (pathway concreting)",
+  "objectives": "kdflasdfjasd;lkfjasd;lkfjasdlkfjasdl;kfjasdlkfjasdlkjf",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Cement, Sand",
+  "totalBudget": "100000",
+  "budgetSource": "MOOE, Donations",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "68eb95ed7b99d1ac41eb0922",
+  "createdAt": {
+   "$date": "2025-12-11T04:17:51.515Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-30T00:38:12.394Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "693a6ba92565732948e6ce3f"
+  },
+  "apn": 2401,
+  "schoolId": "68eb95ed7b99d1ac41eb0920",
+  "schoolYear": "2025-2026",
+  "title": "Oplan Angat (Multivitamins)",
+  "objectives": "ls;adkfjoksadfjas;dkfjasdkfjasdfkjdfkjasdl;fjasdfkasd;lfkjasdlfkjasdlfjads",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Multivitamins",
+  "totalBudget": "5000",
+  "budgetSource": "MOOE, E2E Stakeholder 052, E2E Stakeholder 098, Donations",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68eb95ed7b99d1ac41eb0922",
+  "createdAt": {
+   "$date": "2025-12-11T06:58:49.241Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-11T06:58:49.241Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "693fc9c004db8fea9c4c527f"
+  },
+  "apn": 2414,
+  "schoolId": "693a33962565732948e6be11",
+  "schoolYear": "2025-2026",
+  "title": "Oplan Iwas Bato",
+  "objectives": "To achieve a 90% reduction in kidney problem-related issues among schoolchildren by implementing targeted educational initiatives promoting healthy hydration and dietary habits.",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "Cement, hollow blocks, sand, gravel, corrugated shees",
+  "totalBudget": "40000",
+  "budgetSource": "SPTA Fund, MOOE, Stakeholders",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "693a33962565732948e6be13",
+  "createdAt": {
+   "$date": "2025-12-15T08:41:36.592Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-10T01:09:30.731Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6949c97b36a73dcc591f2816"
+  },
+  "apn": 2416,
+  "schoolId": "6854e7069f59b713df9e3057",
+  "schoolYear": [
+   "2025-2026",
+   "2026-2027"
+  ],
+  "title": "testing",
+  "objectives": "test",
+  "pillars": "Governance (enabling mechanism)",
+  "materialsNeeded": "test",
+  "totalBudget": "100",
+  "budgetSource": "test",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Ongoing",
+  "createdBy": "6821b29f29248c3aeab05415",
+  "createdAt": {
+   "$date": "2025-12-22T22:43:07.529Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-29T10:19:13.764Z"
+  },
+  "__v": 0,
+  "problemStatement": "test"
+ },
+ {
+  "_id": {
+   "$oid": "695b2c410e287ba3662cdfe5"
+  },
+  "apn": 2418,
+  "schoolId": "695b2b2e0e287ba3662cdf65",
+  "schoolYear": "2025-2026",
+  "title": "Project SMN",
+  "objectives": "The SMN project aims to strengthen the capacity of all SPFP coordinators to effectively mobilize and sustain partnerships with stakeholders, generating concrete support and resources that directly contribute to the delivery of quality, inclusive, and learner-centered education in line with the DepEd vision and mission.",
+  "pillars": "Governance (enabling mechanism)",
+  "materialsNeeded": "Training venue with Meals and Snacks",
+  "totalBudget": "100000",
+  "budgetSource": "Donation/SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Completed",
+  "createdBy": "695b2b2e0e287ba3662cdf67",
+  "createdAt": {
+   "$date": "2026-01-05T03:13:05.424Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-05T03:17:51.201Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "695b3d430e287ba3662ce31c"
+  },
+  "apn": 2419,
+  "schoolId": "695b2b2e0e287ba3662cdf65",
+  "schoolYear": "2025-2026",
+  "title": "PROJECT MORENO",
+  "objectives": "Project MORENO is a capacity-building initiative focused on training trainers to strengthen schools’ partnership development capabilities. The project equips school leaders and coordinators with the knowledge and skills to effectively engage, mobilize, and sustain partnerships with stakeholders, enabling schools to generate resources and support that contribute to quality, inclusive, and learner-centered education in line with the DepEd vision and mission.",
+  "pillars": "Governance (enabling mechanism)",
+  "materialsNeeded": "Training venue with meals and snacks",
+  "totalBudget": "500000",
+  "budgetSource": "donations/sef",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "695b2b2e0e287ba3662cdf67",
+  "createdAt": {
+   "$date": "2026-01-05T04:25:39.985Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-05T04:25:39.985Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6960fdec88891a986cfa38c1"
+  },
+  "apn": 2425,
+  "schoolId": "6960fd3488891a986cfa3876",
+  "schoolYear": "2025-2026",
+  "title": "Iwas Init Project",
+  "objectives": "askbfikskcja,snmcbadsk",
+  "pillars": "Learners Resiliency & Well-Being",
+  "materialsNeeded": "cement, gi sheets, gi pipe",
+  "totalBudget": "50000",
+  "budgetSource": "MOOE, Stakeholders",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "6960fd3488891a986cfa3878",
+  "createdAt": {
+   "$date": "2026-01-09T13:09:00.991Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-09T13:24:08.616Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6960fe6988891a986cfa38d8"
+  },
+  "apn": 2426,
+  "schoolId": "6960fd3488891a986cfa3876",
+  "schoolYear": "2025-2026",
+  "title": "Pathwalk Construction",
+  "objectives": "adkkasfl;jeprjwlnc",
+  "pillars": "Governance (enabling mechanism)",
+  "materialsNeeded": "cement, round bars",
+  "totalBudget": "100000",
+  "budgetSource": "SEF, MOOE, Stakeholders",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Incomplete",
+  "createdBy": "6960fd3488891a986cfa3878",
+  "createdAt": {
+   "$date": "2026-01-09T13:11:05.719Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-09T13:24:08.595Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6965c82a88891a986cfaf645"
+  },
+  "apn": 2529,
+  "schoolId": "68eb95ed7b99d1ac41eb0920",
+  "schoolYear": "2025-2026",
+  "title": "Oplan Tahanan ng Kaalaman",
+  "objectives": "asdfasdfadsfasadfasdfasdfasdfasdfasdfasdfasdfasdfasdfasdfasdfadsfdasfasdfds",
+  "pillars": "Governance (enabling mechanism)",
+  "materialsNeeded": "Gaining the active participation of stakeholders can be hard. The research that I conducted revealed the following challenges in partnerships at the school:  1.   Difficulty in finding committed stakeholders;  2.  Matching partners with the identified needs;  3.  Absence of a clear system of tracking accomplishments vis-à-vis targets;  4.   Difficulty to provide updated data on school needs;  5.   Generating resources not aligned with the needs indicated in the Annual          Implementation Plan (AIP); and  6.  Weak partnership-sustaining mechanism.    Aside from the above-enumerated predicaments that the schools are confronted with, the DepEd Gensan is challenged with heaps of concerns that would greatly affect the quality of the delivery of educational services if not given appropriate action.  Among these concerns are the following:   1. Difficulty in establishing a database of school needs from which our partners can choose without compromising the principle of equitable distribution of resources; 2. Monitoring school programs, projects, and activities (PPA) implementation is quite challenging due to the failure of the schools to collaborate with the Division;  3.  School Heads are branded as professional beggars as they leave their schools and seek support from stakeholders; 4. Some schools don’t adhere to the Division partnerships protocol thereby making partnerships weak and problems may have a chance to arise;   5. Some schools are missing their targets in their respective AIPs. Drifting away from the plan can adversely affect the sustainable growth and development of the school and learning outcomes;  Gaining the active participation of stakeholders can be hard. The research that I conducted revealed the following challenges in partnerships at the school:  1.   Difficulty in finding committed stakeholders;  2.  Matching partners with the identified needs;  3.  Absence of a clear system of tracking accomplishments vis-à-vis targets;  4.   Difficulty to provide updated data on school needs;  5.   Generating resources not aligned with the needs indicated in the Annual          Implementation Plan (AIP); and  6.  Weak partnership-sustaining mechanism.    Aside from the above-enumerated predicaments that the schools are confronted with, the DepEd Gensan is challenged with heaps of concerns that would greatly affect the quality of the delivery of educational services if not given appropriate action.  Among these concerns are the following:   1. Difficulty in establishing a database of school needs from which our partners can choose without compromising the principle of equitable distribution of resources; 2. Monitoring school programs, projects, and activities (PPA) implementation is quite challenging due to the failure of the schools to collaborate with the Division;  3.  School Heads are branded as professional beggars as they leave their schools and seek support from stakeholders; 4. Some schools don’t adhere to the Division partnerships protocol thereby making partnerships weak and problems may have a chance to arise;   5. Some schools are missing their targets in their respective AIPs. Drifting away from the plan can adversely affect the sustainable growth and development of the school and learning outcomes;",
+  "totalBudget": "100",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68eb95ed7b99d1ac41eb0922",
+  "createdAt": {
+   "$date": "2026-01-13T04:20:58.572Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-13T04:20:58.572Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "697190f89643a14e0925526b"
+  },
+  "apn": 3188,
+  "schoolId": "69718f549643a14e092551c2",
+  "schoolYear": "2025-2026",
+  "title": "Gasa sa pagbasa",
+  "objectives": "sdfdtghgffnhjhjhnmmhhjmhdggdgdbhnmhjm",
+  "pillars": "Governance (enabling mechanism)",
+  "materialsNeeded": "3 boxes bond paper",
+  "totalBudget": "5000",
+  "budgetSource": "MOOE",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "69718f549643a14e092551c4",
+  "createdAt": {
+   "$date": "2026-01-22T02:52:40.758Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-22T02:52:40.758Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69731e8b9643a14e0925ab8e"
+  },
+  "apn": 3320,
+  "schoolId": "68dc84f522ce41d50ffdf43b",
+  "schoolYear": "2025-2026",
+  "title": "Airconditioneer",
+  "objectives": " To provide thermal comfort by cooling and dehumidifying indoor spaces, achieved by removing heat and moisture and releasing them outside, while also improving air quality through filtration. ",
+  "pillars": "Access",
+  "materialsNeeded": "Wires, Split Type, Aircon Machine ",
+  "totalBudget": "200000",
+  "budgetSource": "SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68dc84f522ce41d50ffdf43d",
+  "createdAt": {
+   "$date": "2026-01-23T07:08:59.256Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-23T07:08:59.256Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "697321a09643a14e0925af5d"
+  },
+  "apn": 3323,
+  "schoolId": "68dc84f522ce41d50ffdf43b",
+  "schoolYear": "2025-2026",
+  "title": "Sound System",
+  "objectives": " To amplify, process, and distribute audio signals to make them louder, clearer, and evenly audible for an audience.",
+  "pillars": "Access",
+  "materialsNeeded": "2 way PRX-825 15 inches Full Range Active , Dual Active Subwoofer 2000 watts, power amplifier",
+  "totalBudget": "200000",
+  "budgetSource": "SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68dc84f522ce41d50ffdf43d",
+  "createdAt": {
+   "$date": "2026-01-23T07:22:08.860Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-23T07:22:08.860Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "697322a79643a14e0925b01e"
+  },
+  "apn": 3325,
+  "schoolId": "68dc84f522ce41d50ffdf43b",
+  "schoolYear": "2025-2026",
+  "title": "Computer",
+  "objectives": " To efficiently process data into meaningful information, automating tasks to enhance productivity, accuracy, and storage capabilities. Computers are designed to input, manipulate, store, and retrieve data, performing rapid calculations, facilitating communication, and controlling systems in various fields. \n",
+  "pillars": "Access",
+  "materialsNeeded": "Computer, UPS",
+  "totalBudget": "180000",
+  "budgetSource": "SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68dc84f522ce41d50ffdf43d",
+  "createdAt": {
+   "$date": "2026-01-23T07:26:31.640Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-23T07:26:31.640Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "697323829643a14e0925b12b"
+  },
+  "apn": 3326,
+  "schoolId": "68dc84f522ce41d50ffdf43b",
+  "schoolYear": "2025-2026",
+  "title": "Printer",
+  "objectives": " To create tangible hard copies of digital data, like text, images, and graphics, onto physical media such as paper, making digital files portable, shareable, and permanent for documentation, communication, or display. It serves as a crucial output device, translating electronic information from computers and other devices into physical formats essential for schools, offices, and personal use, enabling things like reports, photos, and assignments.",
+  "pillars": "Access",
+  "materialsNeeded": "Printers, Inks",
+  "totalBudget": "150000",
+  "budgetSource": "SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68dc84f522ce41d50ffdf43d",
+  "createdAt": {
+   "$date": "2026-01-23T07:30:10.062Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-23T07:30:10.062Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "697325039643a14e0925b291"
+  },
+  "apn": 3327,
+  "schoolId": "68dc84f522ce41d50ffdf43b",
+  "schoolYear": "2025-2026",
+  "title": "Television",
+  "objectives": "To multifaceted, primarily serving as a mass medium for entertainment, delivering news, information, and education through moving images and sound, while also acting as a powerful tool for advertising, cultural exchange, and fostering social awareness and community around shared viewing experiences, evolving from broadcast to interactive streaming",
+  "pillars": "Access",
+  "materialsNeeded": "Television, HDMI",
+  "totalBudget": "200000",
+  "budgetSource": "SEF",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68dc84f522ce41d50ffdf43d",
+  "createdAt": {
+   "$date": "2026-01-23T07:36:35.353Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-23T07:36:35.353Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "697f467f18bb5e63ee44e2b5"
+  },
+  "apn": 3529,
+  "schoolId": "68d3e47bb4e6005c3d2ed213",
+  "schoolYear": "2025-2026",
+  "title": "test202602012026",
+  "objectives": "test",
+  "pillars": "Equity",
+  "materialsNeeded": "test",
+  "totalBudget": "100",
+  "budgetSource": "test",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "69786fb7fd583a59b5ff246a",
+  "createdAt": {
+   "$date": "2026-02-01T12:26:39.811Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-01T12:26:39.811Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69aebd1202726c1191063fea"
+  },
+  "apn": 3821,
+  "schoolId": "68db8fd322ce41d50ffdf0bc",
+  "schoolYear": "2025-2026",
+  "title": "CONSTRUCTION OF PERIMETER FENCE",
+  "objectives": "To provide security, safety, and proper boundary definition for the property. This project aims to build a durable and well-designed fence that will protect the area from unauthorized access and ensure the safety of the people and assets inside the premises.",
+  "pillars": "Quality",
+  "materialsNeeded": "Cement, Hollowblocks, Tie wire, Sand and Gravel, Round Bar 10mm",
+  "totalBudget": "34000",
+  "budgetSource": "SEF-SPTA Subsidy",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "68db8fd322ce41d50ffdf0be",
+  "createdAt": {
+   "$date": "2026-03-09T12:29:06.339Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-09T12:29:06.339Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69c9ca6a4e486021af8a6fab"
+  },
+  "apn": 4119,
+  "schoolId": "6854e7069f59b713df9e3057",
+  "schoolYear": "2025-2026",
+  "title": "test aip",
+  "objectives": "test",
+  "pillars": "Access",
+  "materialsNeeded": "tst",
+  "totalBudget": "100",
+  "budgetSource": "test",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "6821b29f29248c3aeab05415",
+  "createdAt": {
+   "$date": "2026-03-30T00:57:14.218Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-01T18:35:20.631Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a0819402851b71a7a0c0398"
+  },
+  "apn": 4624,
+  "schoolId": "6854e7069f59b713df9e3057",
+  "schoolYear": "2025-2026",
+  "title": "test",
+  "problemStatement": "test",
+  "objectives": "test",
+  "pillars": "Access",
+  "materialsNeeded": "test",
+  "totalBudget": "100",
+  "budgetSource": "test",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "6821b29f29248c3aeab05415",
+  "createdAt": {
+   "$date": "2026-05-16T07:14:08.998Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-16T16:37:11.684Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a1c3bb25d95d23a152f4a3c"
+  },
+  "apn": 5311,
+  "schoolId": "6854e7069f59b713df9e3057",
+  "schoolYear": "2025-2026",
+  "title": "test20260531",
+  "problemStatement": "test20260531",
+  "objectives": "test20260531",
+  "pillars": "Enabling Learning Environment",
+  "materialsNeeded": "test20260531",
+  "totalBudget": "100",
+  "budgetSource": "111",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Unimplemented",
+  "createdBy": "6821b29f29248c3aeab05415",
+  "createdAt": {
+   "$date": "2026-05-31T13:46:26.266Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-31T13:46:26.266Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a2eb06e265954af2ed66d12"
+  },
+  "apn": 5601,
+  "schoolId": "68e3968929c2beb27a9b6d08",
+  "schoolYear": "2026-2027",
+  "title": "project title sample",
+  "problemStatement": "sample problem statement",
+  "objectives": "objective of the project sample",
+  "pillars": "Enabling Learning Environment",
+  "materialsNeeded": "materials",
+  "totalBudget": "99998",
+  "budgetSource": "PTA",
+  "responsiblePerson": "E2E Responsible Person",
+  "status": "Ongoing",
+  "createdBy": "68cffb82b147d8a1d98f8ded",
+  "createdAt": {
+   "$date": "2026-06-14T13:45:18.238Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-20T14:16:06.704Z"
+  },
+  "__v": 0
+ }
+]

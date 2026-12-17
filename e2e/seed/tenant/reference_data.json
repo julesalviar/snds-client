@@ -1,0 +1,22 @@
+[
+ {
+  "_id": {
+   "$oid": "6a521c713cbc370da4e2f140"
+  },
+  "key": "user-tags",
+  "value": [
+   {
+    "key": "excluded-from-active-partners",
+    "label": "Excluded from active partners"
+   }
+  ],
+  "active": true,
+  "createdAt": {
+   "$date": "2026-07-11T10:35:29.318Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-11T10:35:29.318Z"
+  },
+  "__v": 0
+ }
+]

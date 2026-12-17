@@ -1,0 +1,39 @@
+[
+ {
+  "key": {
+   "schoolId": 1
+  },
+  "name": "schoolId_1",
+  "background": true
+ },
+ {
+  "key": {
+   "projectId": 1
+  },
+  "name": "projectId_1",
+  "background": true
+ },
+ {
+  "key": {
+   "schoolYear": 1
+  },
+  "name": "schoolYear_1",
+  "background": true
+ },
+ {
+  "key": {
+   "code": 1
+  },
+  "name": "code_1",
+  "background": true,
+  "unique": true
+ },
+ {
+  "key": {
+   "contributionCategoryCode": 1,
+   "contributionItemCode": 1,
+   "schoolYear": 1
+  },
+  "name": "contributionCategoryCode_1_contributionItemCode_1_schoolYear_1"
+ }
+]

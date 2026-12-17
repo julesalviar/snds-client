@@ -23,6 +23,11 @@ describe('FooterComponent', () => {
           useValue: {
             isHomeRoute$: isHomeRouteSubject.asObservable(),
             visitorCount$: new BehaviorSubject<number | null>(42).asObservable(),
+            // Read by the child VisitorCounterWidgetComponent.
+            activeVisitorCount$: new BehaviorSubject<number | null>(3).asObservable(),
+            onlineUsers$: new BehaviorSubject<unknown[]>([]).asObservable(),
+            startOnlineUsersPolling: jasmine.createSpy('startOnlineUsersPolling'),
+            stopOnlineUsersPolling: jasmine.createSpy('stopOnlineUsersPolling'),
           },
         },
         {

@@ -1,0 +1,618 @@
+[
+ {
+  "_id": {
+   "$oid": "695e7898dcdf21aa0fcd3a71"
+  },
+  "orientation": "landscape",
+  "parameters": [
+   {
+    "name": "schoolYear",
+    "type": "schoolYear",
+    "label": "School Year"
+   },
+   {
+    "name": "schoolId",
+    "type": "schools",
+    "label": "Schools"
+   },
+   {
+    "name": "sector",
+    "type": "sector",
+    "label": "Sector"
+   }
+  ],
+  "reportType": "basicReport",
+  "table": {
+   "columns": [
+    {
+     "header": "General Partner Type",
+     "field": "stakeholderUserId.sector",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Specific Partner Type",
+     "field": "stakeholderUserId.subsector",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Remarks",
+     "field": "partnerRemarks",
+     "format": {
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "Partner Name",
+     "field": "stakeholderUserId.name",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Partner Contact Details",
+     "field": "stakeholderUserId.contactNumber",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Contribution Type",
+     "field": "schoolNeedId.contributionType",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Remarks",
+     "field": "contributionTypeRemarks",
+     "format": {
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "Specific Contribution Type",
+     "field": "schoolNeedId.specificContribution",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Remarks",
+     "field": "specificContributionTypeRemarks",
+     "format": {
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "Unit of Contribution",
+     "field": "unit",
+     "format": {
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "Quantity Contributed",
+     "field": "quantity",
+     "format": {
+      "pipe": "number: '1.0-2'",
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "Actual Amount/Value of Contribution (In Pesos)",
+     "field": "amount",
+     "format": {
+      "pipe": "number: '1.2-2'",
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "No. of Beneficiary Learners",
+     "field": "schoolNeedId.studentBeneficiaries",
+     "format": {
+      "pipe": "number: '1.0-2'",
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "No. of Beneficiary Personnel",
+     "field": "schoolNeedId.personnelBeneficiaries",
+     "format": {
+      "pipe": "number: '1.0-2'",
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "Form of Agreement",
+     "field": "agreementType",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Signatory Name",
+     "field": "signatoryName",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Signatory Designation",
+     "field": "signatoryDesignation",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Agreement Start Date (dd/mm/yyyy)",
+     "field": "startDate",
+     "format": {
+      "pipe": "date: 'dd/MM/yyyy'",
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "Agreement End Date (dd/mm/yyyy)",
+     "field": "endDate",
+     "format": {
+      "pipe": "date: 'dd/MM/yyyy'",
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "Project Category",
+     "field": "projectCategory",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Project Name",
+     "field": "projectName",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Status of Agreement/Project",
+     "field": "agreementStatus",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Remarks",
+     "field": "agreementRemarks",
+     "format": {
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "Initiated by",
+     "field": "initiatedBy",
+     "format": {
+      "maxWidth": "180px"
+     }
+    }
+   ]
+  },
+  "scale": "0.50",
+  "updatedAt": {
+   "$date": "2026-06-07T13:54:53.606Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "695e78bbdcdf21aa0fcd3a72"
+  },
+  "orientation": "landscape",
+  "parameters": [
+   {
+    "name": "schoolYear",
+    "type": "schoolYear",
+    "label": "School Year",
+    "group": "schoolYearGroup"
+   },
+   {
+    "name": "sector",
+    "type": "sector",
+    "label": "Sector"
+   }
+  ],
+  "reportType": "basicReport",
+  "table": {
+   "columns": [
+    {
+     "header": "General Partner Type",
+     "field": "stakeholderUserId.sector",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Specific Partner Type",
+     "field": "stakeholderUserId.subsector",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Remarks",
+     "field": "partnerRemarks",
+     "format": {
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "Partner Name",
+     "field": "stakeholderUserId.name",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Partner Contact Details",
+     "field": "stakeholderUserId.contactNumber",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Contribution Type",
+     "field": "schoolNeedId.contributionType",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Remarks",
+     "field": "contributionTypeRemarks",
+     "format": {
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "Specific Contribution Type",
+     "field": "schoolNeedId.specificContribution",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Remarks",
+     "field": "specificContributionTypeRemarks",
+     "format": {
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "Unit of Contribution",
+     "field": "unit",
+     "format": {
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "Quantity Contributed",
+     "field": "quantity",
+     "format": {
+      "pipe": "number: '1.0-2'",
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "Actual Amount/Value of Contribution (In Pesos)",
+     "field": "amount",
+     "format": {
+      "pipe": "number: '1.2-2'",
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "No. of Beneficiary Learners",
+     "field": "schoolNeedId.studentBeneficiaries",
+     "format": {
+      "pipe": "number: '1.0-2'",
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "No. of Beneficiary Personnel",
+     "field": "schoolNeedId.personnelBeneficiaries",
+     "format": {
+      "pipe": "number: '1.0-2'",
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "Form of Agreement",
+     "field": "agreementType",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Signatory Name",
+     "field": "signatoryName",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Signatory Designation",
+     "field": "signatoryDesignation",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Agreement Start Date (dd/mm/yyyy)",
+     "field": "startDate",
+     "format": {
+      "pipe": "date: 'dd/MM/yyyy'",
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "Agreement End Date (dd/mm/yyyy)",
+     "field": "endDate",
+     "format": {
+      "pipe": "date: 'dd/MM/yyyy'",
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "Project Category",
+     "field": "projectCategory",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Project Name",
+     "field": "projectName",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Status of Agreement/Project",
+     "field": "agreementStatus",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Remarks",
+     "field": "agreementRemarks",
+     "format": {
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "Initiated by",
+     "field": "initiatedBy",
+     "format": {
+      "maxWidth": "180px"
+     }
+    }
+   ]
+  },
+  "scale": "0.50",
+  "updatedAt": {
+   "$date": "2026-06-07T13:54:53.687Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "6a25850b92fa5463b320522d"
+  },
+  "name": "dpds-consolidated",
+  "orientation": "landscape",
+  "paperSize": "A4",
+  "scale": "0.50",
+  "parameters": [
+   {
+    "name": "schoolYear",
+    "type": "schoolYear",
+    "label": "School Year"
+   },
+   {
+    "name": "sector",
+    "type": "sector",
+    "label": "Sector"
+   }
+  ],
+  "reportType": "basicReport",
+  "table": {
+   "columns": [
+    {
+     "header": "Recipient School",
+     "field": "schoolId.schoolName",
+     "format": {
+      "maxWidth": "200px"
+     }
+    },
+    {
+     "header": "General Partner Type",
+     "field": "stakeholderUserId.sector",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Specific Partner Type",
+     "field": "stakeholderUserId.subsector",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Remarks",
+     "field": "partnerRemarks",
+     "format": {
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "Partner Name",
+     "field": "stakeholderUserId.name",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Partner Contact Details",
+     "field": "stakeholderUserId.contactNumber",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Contribution Type",
+     "field": "schoolNeedId.contributionType",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Remarks",
+     "field": "contributionTypeRemarks",
+     "format": {
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "Specific Contribution Type",
+     "field": "schoolNeedId.specificContribution",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Remarks",
+     "field": "specificContributionTypeRemarks",
+     "format": {
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "Unit of Contribution",
+     "field": "unit",
+     "format": {
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "Quantity Contributed",
+     "field": "quantity",
+     "format": {
+      "pipe": "number: '1.0-2'",
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "Actual Amount/Value of Contribution (In Pesos)",
+     "field": "amount",
+     "format": {
+      "pipe": "number: '1.2-2'",
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "No. of Beneficiary Learners",
+     "field": "schoolNeedId.studentBeneficiaries",
+     "format": {
+      "pipe": "number: '1.0-2'",
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "No. of Beneficiary Personnel",
+     "field": "schoolNeedId.personnelBeneficiaries",
+     "format": {
+      "pipe": "number: '1.0-2'",
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "Form of Agreement",
+     "field": "agreementType",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Signatory Name",
+     "field": "signatoryName",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Signatory Designation",
+     "field": "signatoryDesignation",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Agreement Start Date (dd/mm/yyyy)",
+     "field": "startDate",
+     "format": {
+      "pipe": "date: 'dd/MM/yyyy'",
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "Agreement End Date (dd/mm/yyyy)",
+     "field": "endDate",
+     "format": {
+      "pipe": "date: 'dd/MM/yyyy'",
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "Project Category",
+     "field": "projectCategory",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Project Name",
+     "field": "projectName",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Status of Agreement/Project",
+     "field": "agreementStatus",
+     "format": {
+      "maxWidth": "180px"
+     }
+    },
+    {
+     "header": "Remarks",
+     "field": "agreementRemarks",
+     "format": {
+      "maxWidth": "120px"
+     }
+    },
+    {
+     "header": "Initiated by",
+     "field": "initiatedBy",
+     "format": {
+      "maxWidth": "180px"
+     }
+    }
+   ]
+  },
+  "__v": 0
+ }
+]

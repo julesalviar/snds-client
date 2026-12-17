@@ -1,0 +1,407 @@
+[
+ {
+  "_id": {
+   "$oid": "6991c2a7b912c89e1be4130b"
+  },
+  "kra": "Community Partnership and Linkages",
+  "title": "Educational Stakeholders Assembly",
+  "activity": "Parent-Teacher Collaboration",
+  "objective": "To strengthen cooperation between parents and educators for student success",
+  "classification": "Enabling Learning Environment",
+  "expectedOutput": "At least 95% of invited participants attended and contributed to the discussions",
+  "implementationStartDate": "2026-03-27",
+  "implementationEndDate": "2026-03-27",
+  "budgetaryRequirement": 180000,
+  "materialsAndSupplies": "Venue Rental, Meals, Learning Kits",
+  "fundSource": [
+   "Partnership"
+  ],
+  "participants": [
+   "Teachers"
+  ],
+  "supportNeed": "Certificates of Appreciation",
+  "supportReceivedValue": 80000,
+  "stakeholderUserId": {
+   "$oid": "68cd3f6df50b12ff104fae04"
+  },
+  "amountUtilized": 75000,
+  "implementationStatus": "Fully Implemented",
+  "factors": "Weather disturbance affected attendance",
+  "reportUrls": [
+   "https://example.test/ppa-report-1.pdf"
+  ],
+  "allowedRoles": [],
+  "createdAt": {
+   "$date": "2026-02-15T12:45:00Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-10T10:19:50.025Z"
+  },
+  "officeId": {
+   "$oid": "6991b389b912c89e1be41309"
+  },
+  "assignedUserId": {
+   "$oid": "68cd3f6df50b12ff104fae04"
+  },
+  "ppn": 2,
+  "isDedp": true,
+  "isPublic": false
+ },
+ {
+  "_id": {
+   "$oid": "6991c40bb912c89e1be4130c"
+  },
+  "kra": "Community Partnership and Linkages",
+  "title": "School-Community Dialogue",
+  "activity": "Barangay Engagement",
+  "objective": "To foster collaboration between the school and local community leaders",
+  "classification": "Teacher Welfare",
+  "expectedOutput": "Active participation of at least 90% of invited stakeholders",
+  "implementationStartDate": "2026-03-06",
+  "implementationEndDate": "2026-03-06",
+  "budgetaryRequirement": 200000,
+  "materialsAndSupplies": "Sound System, Meals, Printed Materials",
+  "fundSource": "City E2E Stakeholder 033",
+  "participants": [
+   "Learners",
+   "Others"
+  ],
+  "supportNeed": "Tarpaulin and Certificates",
+  "supportReceivedValue": 120000,
+  "stakeholderUserId": {
+   "$oid": "68cd3f6df50b12ff104fae04"
+  },
+  "amountUtilized": 115000,
+  "implementationStatus": "Not Implemented",
+  "factors": "Limited venue capacity",
+  "reportUrls": [
+   "https://example.test/ppa-report-1.pdf"
+  ],
+  "allowedRoles": [],
+  "createdAt": {
+   "$date": "2026-02-16T09:20:00Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-01T11:36:03.243Z"
+  },
+  "officeId": {
+   "$oid": "6991f124e05ab7a01988cb16"
+  },
+  "assignedUserId": {
+   "$oid": "6821b29f29248c3aeab05415"
+  },
+  "ppn": 3
+ },
+ {
+  "_id": {
+   "$oid": "6993e5b691bf9aed5284e21e"
+  },
+  "kra": "Community Partnership and Linkages",
+  "title": "Regional Education Forum",
+  "activity": "Multi-Sectoral Engagement",
+  "objective": "To build stronger partnerships among schools, government agencies, and NGOs for holistic student development",
+  "classification": "Teacher Welfare",
+  "expectedOutput": "Establishment of at least three new collaborative programs",
+  "implementationStartDate": "2026-03-02",
+  "implementationEndDate": "2026-03-03",
+  "participants": [
+   "School Heads"
+  ],
+  "stakeholderUserId": {
+   "$oid": "6993e5b691bf9aed5284e21d"
+  },
+  "assignedUserId": {
+   "$oid": "6821b29f29248c3aeab05415"
+  },
+  "officeId": {
+   "$oid": "6991b389b912c89e1be41309"
+  },
+  "implementationStatus": "Partially Implemented",
+  "reportUrls": [],
+  "allowedRoles": [],
+  "createdAt": {
+   "$date": "2026-02-17T03:51:18.357Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-04T05:23:15.649Z"
+  },
+  "ppn": 4,
+  "__v": 0,
+  "fundSource": [
+   "City E2E Stakeholder 033",
+   "CO"
+  ],
+  "venue": "V",
+  "isDedp": true,
+  "isPublic": true
+ },
+ {
+  "_id": {
+   "$oid": "699a36a60f37971152f75728"
+  },
+  "kra": "Community Partnership",
+  "title": "Building Partnership and Lunkages",
+  "activity": "Stakeholders Forum",
+  "objective": "To achieved 100% participation of the invited partners on the set planned date",
+  "classification": "Efficient Learning Delivery",
+  "expectedOutput": "100% participation of the invited partners",
+  "implementationStartDate": "2026-03-23",
+  "implementationEndDate": "2026-03-23",
+  "budgetaryRequirement": 150000,
+  "materialsAndSupplies": "Meals, Snacks, Vennue",
+  "fundSource": "PSF",
+  "participants": [
+   "SPTA"
+  ],
+  "supportNeed": "Construction materials",
+  "stakeholderUserId": {
+   "$oid": "699a36a60f37971152f75727"
+  },
+  "assignedUserId": {
+   "$oid": "68226e375c218242745a74a3"
+  },
+  "officeId": {
+   "$oid": "6991f124e05ab7a01988cb16"
+  },
+  "implementationStatus": "For Implementation",
+  "timeliness": "On-time",
+  "reportUrls": [],
+  "allowedRoles": [],
+  "ppn": 5,
+  "createdAt": {
+   "$date": "2026-02-21T22:50:14.566Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-21T22:50:14.566Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "699b0178ff6e90e15b854f40"
+  },
+  "ppn": 7,
+  "kra": "Community Partnership and Linkages",
+  "title": "Wellness of students and teacher",
+  "activity": "Promoting mindfulness practices that support both mental health and academic balance.",
+  "objective": "Foster a supportive environment that enhances physical health, mental resilience, and emotional balance, enabling both learners and educators to thrive academically and personally.",
+  "classification": "Teacher Welfare",
+  "expectedOutput": "Improved physical health, reduced stress levels, stronger emotional resilience, and a more positive and productive learning environment where both students and teachers can thrive.",
+  "implementationStartDate": "2026-03-09",
+  "implementationEndDate": "2026-03-12",
+  "budgetaryRequirement": 20000,
+  "materialsAndSupplies": "water bottles, snacks, fitness bands",
+  "fundSource": "SDO",
+  "participants": [
+   "Learners",
+   "School Heads",
+   "Teachers",
+   "NT Personnel"
+  ],
+  "supportNeed": "Scheduling time for wellness sessions",
+  "supportReceivedValue": 20000,
+  "stakeholderUserId": {
+   "$oid": "68cd3f6df50b12ff104fae04"
+  },
+  "assignedUserId": {
+   "$oid": "6821b29f29248c3aeab05415"
+  },
+  "officeId": {
+   "$oid": "6991f124e05ab7a01988cb16"
+  },
+  "amountUtilized": 20000,
+  "implementationStatus": "Fully Implemented",
+  "factors": "Busy academic schedules leaving little room for wellness activities",
+  "timeliness": "On-time",
+  "reportUrls": [],
+  "allowedRoles": [],
+  "createdAt": {
+   "$date": "2026-02-22T13:15:36.758Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-01T11:36:28.469Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69a66f9982200e9e1a48fc17"
+  },
+  "ppn": 17,
+  "kra": "Community Partnership and Linkages",
+  "title": "School-Community Dialogue",
+  "activity": "Barangay Engagement",
+  "objective": "To foster collaboration between the school and local community leaders",
+  "classification": "Teacher Welfare",
+  "expectedOutput": "Active participation of at least 90% of invited stakeholders",
+  "implementationStartDate": "2026-04-06",
+  "implementationEndDate": "2026-04-06",
+  "budgetaryRequirement": 200000,
+  "materialsAndSupplies": "Sound System, Meals, Printed Materials",
+  "fundSource": "City E2E Stakeholder 033",
+  "participants": [
+   "Learners",
+   "Others"
+  ],
+  "supportNeed": "Tarpaulin and Certificates",
+  "supportReceivedValue": 120000,
+  "stakeholderUserId": {
+   "$oid": "68cd3f6df50b12ff104fae04"
+  },
+  "assignedUserId": {
+   "$oid": "6821b29f29248c3aeab05415"
+  },
+  "officeId": {
+   "$oid": "6991f124e05ab7a01988cb16"
+  },
+  "amountUtilized": 115000,
+  "implementationStatus": "Not Implemented",
+  "factors": "Limited venue capacity",
+  "reportUrls": [],
+  "allowedRoles": [],
+  "createdAt": {
+   "$date": "2026-03-03T05:20:25.657Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-03T05:20:58.110Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69a6725082200e9e1a48fe1d"
+  },
+  "ppn": 18,
+  "kra": "Community Partnership and Linkages",
+  "title": "Wellness of students and teacher",
+  "activity": "Promoting mindfulness practices that support both mental health and academic balance.",
+  "objective": "Foster a supportive environment that enhances physical health, mental resilience, and emotional balance, enabling both learners and educators to thrive academically and personally.",
+  "classification": "Teacher Welfare",
+  "expectedOutput": "Improved physical health, reduced stress levels, stronger emotional resilience, and a more positive and productive learning environment where both students and teachers can thrive.",
+  "implementationStartDate": "2026-04-09",
+  "implementationEndDate": "2026-04-12",
+  "budgetaryRequirement": 20000,
+  "materialsAndSupplies": "water bottles, snacks, fitness bands",
+  "fundSource": "SDO",
+  "participants": [
+   "Learners",
+   "School Heads",
+   "Teachers",
+   "NT Personnel"
+  ],
+  "supportNeed": "Scheduling time for wellness sessions",
+  "supportReceivedValue": 20000,
+  "stakeholderUserId": {
+   "$oid": "68cd3f6df50b12ff104fae04"
+  },
+  "assignedUserId": {
+   "$oid": "6821b29f29248c3aeab05415"
+  },
+  "officeId": {
+   "$oid": "6991f124e05ab7a01988cb16"
+  },
+  "amountUtilized": 20000,
+  "implementationStatus": "Fully Implemented",
+  "factors": "Busy academic schedules leaving little room for wellness activities",
+  "timeliness": "On-time",
+  "reportUrls": [],
+  "allowedRoles": [],
+  "createdAt": {
+   "$date": "2026-03-03T05:32:00.699Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-03T05:32:50.698Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69bc5a08448e41ea119e54a7"
+  },
+  "ppn": 44,
+  "kra": "test",
+  "title": "testteastasfa",
+  "activity": "asfasfasf",
+  "objective": "asfasf",
+  "classification": "Teacher Welfare",
+  "expectedOutput": "asfasfasf asf",
+  "implementationStartDate": "2026-03-20",
+  "implementationEndDate": "2026-03-20",
+  "budgetaryRequirement": 123,
+  "materialsAndSupplies": "sfasf",
+  "fundSource": [
+   "SDO"
+  ],
+  "participants": [
+   "Division Personnel"
+  ],
+  "venue": "test",
+  "stakeholderUserId": {
+   "$oid": "69bc5a08448e41ea119e54a6"
+  },
+  "assignedUserId": {
+   "$oid": "6821b29f29248c3aeab05415"
+  },
+  "officeId": {
+   "$oid": "6991f124e05ab7a01988cb16"
+  },
+  "amountUtilized": 123,
+  "implementationStatus": "Fully Implemented",
+  "reportUrls": [],
+  "allowedRoles": [],
+  "createdAt": {
+   "$date": "2026-03-19T20:18:16.459Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-19T20:18:16.459Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6aca3e8a7288a1cf03a92958"
+  },
+  "ppn": 138,
+  "kra": "Test KRA",
+  "title": "My First PPA PLan",
+  "activity": "Several Activity",
+  "objective": "PPA - Implementation",
+  "classification": "Learner Well-being",
+  "expectedOutput": "All are good learners",
+  "implementationStartDate": "2027-01-08",
+  "implementationEndDate": "2027-04-07",
+  "budgetaryRequirement": 1000,
+  "materialsAndSupplies": "Printer, Paper and Pen",
+  "fundSource": [
+   "Partnership"
+  ],
+  "participants": [
+   "External Partners"
+  ],
+  "supportNeed": "Funding",
+  "venue": "Test Venue",
+  "stakeholderUserId": {
+   "$oid": "6922fc10a51429745f38c065"
+  },
+  "assignedUserId": {
+   "$oid": "6922fc10a51429745f38c065"
+  },
+  "officeId": {
+   "$oid": "6991b389b912c89e1be41309"
+  },
+  "amountUtilized": 0,
+  "implementationStatus": "Not Implemented",
+  "timeliness": "Delayed",
+  "reportUrls": [],
+  "allowedRoles": [],
+  "isDedp": true,
+  "isPublic": true,
+  "createdAt": {
+   "$date": "2026-10-10T13:32:58.397Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-10T13:32:58.397Z"
+  },
+  "__v": 0
+ }
+]

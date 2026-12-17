@@ -1,0 +1,30 @@
+[
+ {
+  "key": {
+   "tenantCode": 1
+  },
+  "name": "tenantCode_1"
+ },
+ {
+  "key": {
+   "lastSeen": 1
+  },
+  "name": "lastSeen_1",
+  "expireAfterSeconds": 300
+ },
+ {
+  "key": {
+   "userId": 1
+  },
+  "name": "userId_1",
+  "sparse": true
+ },
+ {
+  "key": {
+   "tenantCode": 1,
+   "userId": 1
+  },
+  "name": "tenantCode_1_userId_1",
+  "sparse": true
+ }
+]

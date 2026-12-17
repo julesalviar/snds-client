@@ -1,0 +1,953 @@
+[
+ {
+  "_id": {
+   "$oid": "6854e7069f59b713df9e3057"
+  },
+  "region": "Region XII",
+  "division": "General Santos",
+  "districtOrCluster": "DISTRICT 2",
+  "schoolName": "Conel Elementary School",
+  "schoolId": 12345612,
+  "schoolOffering": "Complete High School (Junior & Senior)",
+  "accountablePerson": "E2E Principal 001",
+  "designation": "Teacher 4",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.001.12345612@e2e.test",
+  "createdAt": {
+   "$date": "2025-06-20T04:43:50.655Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-03T01:18:05.465Z"
+  },
+  "__v": 0,
+  "location": "6.1129931,125.1811158"
+ },
+ {
+  "_id": {
+   "$oid": "688a36572de00d91002119ef"
+  },
+  "schoolId": 12345612,
+  "schoolName": "Banisil Elementary School",
+  "division": "General Santos",
+  "districtOrCluster": "Banisil",
+  "schoolOffering": "Elementary",
+  "accountablePerson": "E2E Principal 002",
+  "designation": "Teacher 3",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.002.12345612@e2e.test",
+  "createdAt": {
+   "$date": "2025-07-30T15:12:23.998Z"
+  },
+  "updatedAt": {
+   "$date": "2025-07-30T15:12:23.998Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "688a3828b5f2ed041f3150ec"
+  },
+  "schoolId": 123452,
+  "schoolName": "Banisil Elementary School 2",
+  "division": "General Santos City",
+  "districtOrCluster": "Banisil",
+  "schoolOffering": "Elementary",
+  "accountablePerson": "E2E Principal 003",
+  "designation": "Teacher 3",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.003.123452@e2e.test",
+  "createdAt": {
+   "$date": "2025-07-30T15:20:08.072Z"
+  },
+  "updatedAt": {
+   "$date": "2025-07-30T15:20:08.072Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "688b3afc5d35b4fb9b4f2df6"
+  },
+  "schoolId": 123456,
+  "schoolName": "Banisil High School",
+  "division": "General Santos",
+  "districtOrCluster": "Banisil",
+  "schoolOffering": "Secondary",
+  "accountablePerson": "E2E Principal 004",
+  "designation": "Teacher 3",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.004.123456@e2e.test",
+  "createdAt": {
+   "$date": "2025-07-31T09:44:28.899Z"
+  },
+  "updatedAt": {
+   "$date": "2025-07-31T09:44:28.899Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68d3e47bb4e6005c3d2ed213"
+  },
+  "schoolId": 123,
+  "createdByUserId": "68d3e47bb4e6005c3d2ed215",
+  "schoolName": "test",
+  "division": "General Santos City",
+  "districtOrCluster": "ALS LEARNING CENTERS",
+  "schoolOffering": "test",
+  "accountablePerson": "E2E Principal 005",
+  "designation": "test",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.005.123@e2e.test",
+  "createdAt": {
+   "$date": "2025-09-24T12:30:51.211Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-24T12:30:51.333Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68db302122ce41d50ffde6b6"
+  },
+  "schoolId": 131322,
+  "createdByUserId": "68db302122ce41d50ffde6b8",
+  "schoolName": "SAN JOSE ELEMENTARY SCHOOL",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 8",
+  "schoolOffering": "ELEMENTARY",
+  "accountablePerson": "E2E Principal 006",
+  "designation": "Administrative Officer II",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.006.131322@e2e.test",
+  "createdAt": {
+   "$date": "2025-09-30T01:19:29.831Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-30T01:19:29.851Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68db31b522ce41d50ffde72c"
+  },
+  "schoolId": 304642,
+  "createdByUserId": "68db31b522ce41d50ffde72e",
+  "schoolName": "GENERAL SANTOS CITY NATIONAL HIGH SCHOOL",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 6",
+  "schoolOffering": "JHS-SHS with Special Programs",
+  "accountablePerson": "E2E Principal 007",
+  "designation": "HEAD TEACHER II",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.007.304642@e2e.test",
+  "createdAt": {
+   "$date": "2025-09-30T01:26:13.988Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-30T01:26:14.009Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68db4a7622ce41d50ffdeb6f"
+  },
+  "schoolId": 131298,
+  "createdByUserId": "68db4a7622ce41d50ffdeb71",
+  "schoolName": "BALITE ELEMENTARY SCHOOL",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 1",
+  "schoolOffering": "ACADEMIC PROGRAM",
+  "accountablePerson": "E2E Principal 008",
+  "designation": "ADMINISTRATIVE OFFICER II",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.008.131298@e2e.test",
+  "createdAt": {
+   "$date": "2025-09-30T03:11:50.520Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-30T03:11:50.543Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68db720e22ce41d50ffdef6a"
+  },
+  "schoolId": 131305,
+  "createdByUserId": "68db720e22ce41d50ffdef6c",
+  "schoolName": "LIGAYA ELEMENTARY SCHOOL",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 4",
+  "schoolOffering": "ELEMENTARY",
+  "accountablePerson": "E2E Principal 009",
+  "designation": "School Head",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.009.131305@e2e.test",
+  "createdAt": {
+   "$date": "2025-09-30T06:00:46.788Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-30T06:00:46.810Z"
+  },
+  "__v": 0,
+  "region": "Region XII"
+ },
+ {
+  "_id": {
+   "$oid": "68db763522ce41d50ffdf022"
+  },
+  "schoolId": 131306,
+  "createdByUserId": "68db763522ce41d50ffdf024",
+  "schoolName": "O.T. SANTOS ELEM. SCHOOL",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 3",
+  "schoolOffering": "Complete Elementary",
+  "accountablePerson": "E2E Principal 010",
+  "designation": "School Head/Teacher 3",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.010.131306@e2e.test",
+  "createdAt": {
+   "$date": "2025-09-30T06:18:29.381Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-30T06:18:29.399Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68db8c0322ce41d50ffdf087"
+  },
+  "schoolId": 131267,
+  "createdByUserId": "68db8c0322ce41d50ffdf089",
+  "schoolName": "A. BISCAYDA ELEMENTARY SCHOOL",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 2",
+  "schoolOffering": "ELEMENTARY",
+  "accountablePerson": "E2E Principal 011",
+  "designation": "PRINCIPAL I",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.011.131267@e2e.test",
+  "createdAt": {
+   "$date": "2025-09-30T07:51:31.219Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-30T07:51:31.239Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68db8fd322ce41d50ffdf0bc"
+  },
+  "schoolId": 281535,
+  "createdByUserId": "68db8fd322ce41d50ffdf0be",
+  "schoolName": "Dangan Elementary School",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 7",
+  "schoolOffering": "Elementary",
+  "accountablePerson": "E2E Principal 012",
+  "designation": "Principal I",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.012.281535@e2e.test",
+  "createdAt": {
+   "$date": "2025-09-30T08:07:47.170Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-09T12:11:39.963Z"
+  },
+  "__v": 0,
+  "location": "23HQ+V8, General Santos City (Dadiangas), South Cotabato"
+ },
+ {
+  "_id": {
+   "$oid": "68dc037f22ce41d50ffdf2be"
+  },
+  "schoolId": 137112,
+  "createdByUserId": "68dc037f22ce41d50ffdf2c0",
+  "schoolName": "ONDOK GAWAN ELEMENTARY SCHOOL",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 8",
+  "schoolOffering": "ELEMENTARY",
+  "accountablePerson": "E2E Principal 013",
+  "designation": "SPFP Focal Person",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.013.137112@e2e.test",
+  "createdAt": {
+   "$date": "2025-09-30T16:21:19.578Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-30T16:21:19.600Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68dc7bcf22ce41d50ffdf40d"
+  },
+  "schoolId": 317002,
+  "createdByUserId": "68dc7bcf22ce41d50ffdf40f",
+  "schoolName": "Pao-Pao High School",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 9",
+  "schoolOffering": "Junior and Senior High School",
+  "accountablePerson": "E2E Principal 014",
+  "designation": "E2E Person 035",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.014.317002@e2e.test",
+  "createdAt": {
+   "$date": "2025-10-01T00:54:39.913Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-01T00:54:39.932Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68dc84f522ce41d50ffdf43b"
+  },
+  "schoolId": 304653,
+  "createdByUserId": "68dc84f522ce41d50ffdf43d",
+  "schoolName": "Lagao National High School-Main",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 10",
+  "schoolOffering": "JHS-SHS",
+  "accountablePerson": "E2E Principal 015",
+  "designation": "Principal IV",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.015.304653@e2e.test",
+  "createdAt": {
+   "$date": "2025-10-01T01:33:41.122Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-01T01:33:41.143Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68dd0692f5aebe60da44a185"
+  },
+  "schoolId": 654321,
+  "createdByUserId": "68dd0692f5aebe60da44a187",
+  "schoolName": "Matatag Elementary School",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 1",
+  "schoolOffering": "Elementary",
+  "accountablePerson": "E2E Principal 016",
+  "designation": "School Head",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.016.654321@e2e.test",
+  "createdAt": {
+   "$date": "2025-10-01T10:46:42.274Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-01T10:46:42.297Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68dd0bcef5aebe60da44a1f1"
+  },
+  "schoolId": 131317,
+  "createdByUserId": "68dd0bcef5aebe60da44a1f3",
+  "schoolName": "SINAWAL ELEMENTARY SCHOOL",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 9",
+  "schoolOffering": "Elementary",
+  "accountablePerson": "E2E Principal 017",
+  "designation": "School Head",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.017.131317@e2e.test",
+  "createdAt": {
+   "$date": "2025-10-01T11:09:02.271Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-01T11:09:02.290Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68dd0f69f5aebe60da44a2e9"
+  },
+  "schoolId": 131313,
+  "createdByUserId": "68dd0f69f5aebe60da44a2eb",
+  "schoolName": "New Society Central Elementary School",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 9",
+  "schoolOffering": "Elementary",
+  "accountablePerson": "E2E Principal 018",
+  "designation": "Principal I",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.018.131313@e2e.test",
+  "createdAt": {
+   "$date": "2025-10-01T11:24:25.007Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-01T11:24:25.028Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68de1795f5aebe60da44aafd"
+  },
+  "schoolId": 1234567,
+  "createdByUserId": "68de1795f5aebe60da44aaff",
+  "schoolName": "tests",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 1",
+  "schoolOffering": "elementary",
+  "accountablePerson": "E2E Principal 019",
+  "designation": "test",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.019.1234567@e2e.test",
+  "createdAt": {
+   "$date": "2025-10-02T06:11:33.984Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-02T06:11:34.007Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68de21fff5aebe60da44ab26"
+  },
+  "schoolId": 528436,
+  "createdByUserId": "68de21fff5aebe60da44ab28",
+  "schoolName": "Masaya Central Elementary School",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 5",
+  "schoolOffering": "Elementary",
+  "accountablePerson": "E2E Principal 020",
+  "designation": "School Head",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.020.528436@e2e.test",
+  "createdAt": {
+   "$date": "2025-10-02T06:55:59.927Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-02T06:55:59.943Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68de3f20f5aebe60da44afcb"
+  },
+  "schoolId": 121212,
+  "createdByUserId": "68de3f20f5aebe60da44afcd",
+  "schoolName": "SMN ELEMENTARY SCHOOL",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 10",
+  "schoolOffering": "ELEMENTARY",
+  "accountablePerson": "E2E Principal 021",
+  "designation": "SCHOOL HEAD",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.021.121212@e2e.test",
+  "createdAt": {
+   "$date": "2025-10-02T09:00:16.094Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-02T09:00:16.111Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68de6379f5aebe60da44b1ef"
+  },
+  "schoolId": 131273,
+  "createdByUserId": "68de6379f5aebe60da44b1f1",
+  "schoolName": "LAGAO CENTRAL ELEMENTARY SCHOOL",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 1",
+  "schoolOffering": "ES",
+  "accountablePerson": "E2E Principal 022",
+  "designation": "PDO I",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.022.131273@e2e.test",
+  "createdAt": {
+   "$date": "2025-10-02T11:35:21.404Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-02T11:35:21.424Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68e3968929c2beb27a9b6d08"
+  },
+  "schoolId": 123455,
+  "createdByUserId": "68e3968929c2beb27a9b6d0a",
+  "schoolName": "Cahilsot School",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 2",
+  "schoolOffering": "Elementary",
+  "accountablePerson": "E2E Principal 023",
+  "designation": "teacher",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.023.123455@e2e.test",
+  "createdAt": {
+   "$date": "2025-10-06T10:14:33.744Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-04T11:04:42.845Z"
+  },
+  "__v": 0,
+  "location": "6.089640, 125.099024"
+ },
+ {
+  "_id": {
+   "$oid": "68e5f6d6bb13d216db5808a2"
+  },
+  "schoolId": 136964,
+  "createdByUserId": "68e5f6d6bb13d216db5808a4",
+  "schoolName": "UDAGRI ELEMENTARY SCHOOL",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 2",
+  "schoolOffering": "Elementary",
+  "accountablePerson": "E2E Principal 024",
+  "designation": "E2E Person 035",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.024.136964@e2e.test",
+  "createdAt": {
+   "$date": "2025-10-08T05:29:58.630Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-08T05:29:58.646Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68eb95ed7b99d1ac41eb0920"
+  },
+  "schoolId": 234562,
+  "createdByUserId": "68eb95ed7b99d1ac41eb0922",
+  "schoolName": "Lozano Elementary School",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 1",
+  "schoolOffering": "Elementary",
+  "accountablePerson": "E2E Principal 025",
+  "designation": "Principal I",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.025.234562@e2e.test",
+  "createdAt": {
+   "$date": "2025-10-12T11:50:05.289Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-22T15:33:50.726Z"
+  },
+  "__v": 0,
+  "location": "6.134181,125.107267"
+ },
+ {
+  "_id": {
+   "$oid": "68ecf9778667c12bafa8b68c"
+  },
+  "schoolId": 131268,
+  "createdByUserId": "68ecf9778667c12bafa8b68e",
+  "schoolName": "BALAKAYO ELEMENTARY SCHOOL",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 2",
+  "schoolOffering": "Elementary",
+  "accountablePerson": "E2E Principal 026",
+  "designation": "PRINCIPAL I",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.026.131268@e2e.test",
+  "createdAt": {
+   "$date": "2025-10-13T13:07:03.408Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-13T13:07:03.427Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ef185ce102a395ef104f34"
+  },
+  "schoolId": 500302,
+  "createdByUserId": "68ef185ce102a395ef104f36",
+  "schoolName": "GSC SPED Integrated School- San Isidro Campus",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 10",
+  "schoolOffering": "Integrated School",
+  "accountablePerson": "E2E Principal 027",
+  "designation": "Principal II",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.027.500302@e2e.test",
+  "createdAt": {
+   "$date": "2025-10-15T03:43:24.417Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T03:43:24.433Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ef1e4ee102a395ef105080"
+  },
+  "schoolId": 131320,
+  "createdByUserId": "68ef1e4ee102a395ef105082",
+  "schoolName": "FVR VILLAGE ELEMENTARY SCHOOL ",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 7",
+  "schoolOffering": "Elementary",
+  "accountablePerson": "E2E Principal 028",
+  "designation": "PRINCIPAL ",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.028.131320@e2e.test",
+  "createdAt": {
+   "$date": "2025-10-15T04:08:46.088Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T04:08:46.105Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ef4d43e102a395ef10693e"
+  },
+  "schoolId": 131285,
+  "createdByUserId": "68ef4d43e102a395ef106940",
+  "schoolName": "LAGAO 2ND BO. ELEMENTARY SCHOOL",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 10",
+  "schoolOffering": "Elementary",
+  "accountablePerson": "E2E Principal 029",
+  "designation": "PRINCIPAL I",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.029.131285@e2e.test",
+  "createdAt": {
+   "$date": "2025-10-15T07:29:07.365Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T07:29:07.381Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68f06a8de102a395ef109668"
+  },
+  "schoolId": 888888,
+  "createdByUserId": "68f06a8de102a395ef10966a",
+  "schoolName": "GENERAL SANTOS CITY ELEMENTARY SCHOOL",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 1",
+  "schoolOffering": "Elementary",
+  "accountablePerson": "E2E Principal 030",
+  "designation": "PRINCIPAL I",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.030.888888@e2e.test",
+  "createdAt": {
+   "$date": "2025-10-16T03:46:21.384Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T03:46:21.399Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "693a2eea2565732948e6bd0a"
+  },
+  "schoolId": 123123,
+  "createdByUserId": "693a2eea2565732948e6bd0c",
+  "schoolName": "asfasf",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 1",
+  "schoolOffering": "Elementary",
+  "accountablePerson": "E2E Principal 031",
+  "designation": "asf",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.031.123123@e2e.test",
+  "createdAt": {
+   "$date": "2025-12-11T02:39:38.056Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-11T02:39:38.084Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "693a33962565732948e6be11"
+  },
+  "schoolId": 123456,
+  "createdByUserId": "693a33962565732948e6be13",
+  "schoolName": "E2E Person 025 Integrated School",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 1",
+  "schoolOffering": "Integrated School",
+  "accountablePerson": "E2E Principal 032",
+  "designation": "Principal IV",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.032.123456@e2e.test",
+  "createdAt": {
+   "$date": "2025-12-11T02:59:34.716Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-11T02:28:28.345Z"
+  },
+  "__v": 0,
+  "location": "https://maps.app.goo.gl/kxCs9ZLbefnwTpm98"
+ },
+ {
+  "_id": {
+   "$oid": "693a69152565732948e6ccf1"
+  },
+  "schoolId": 456789,
+  "createdByUserId": "693a69152565732948e6ccf3",
+  "schoolName": "Gomez National High School",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 1",
+  "schoolOffering": "Complete High School (Junior & Senior)",
+  "accountablePerson": "E2E Principal 033",
+  "designation": "Principal IV",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.033.456789@e2e.test",
+  "createdAt": {
+   "$date": "2025-12-11T06:47:49.762Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-11T06:47:49.784Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "693a698a2565732948e6cd4b"
+  },
+  "schoolId": 123456,
+  "createdByUserId": "693a698a2565732948e6cd4d",
+  "schoolName": "Kidapawan City National High School",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 1",
+  "schoolOffering": "Complete High School (Junior & Senior)",
+  "accountablePerson": "E2E Principal 034",
+  "designation": "Principal IV",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.034.123456@e2e.test",
+  "createdAt": {
+   "$date": "2025-12-11T06:49:46.849Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-11T06:49:46.864Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "693a69ec2565732948e6cdc7"
+  },
+  "schoolId": 131330,
+  "createdByUserId": "693a69ec2565732948e6cdc9",
+  "schoolName": "Gulanay Maangue Memorial Elementary School",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 2",
+  "schoolOffering": "Elementary",
+  "accountablePerson": "E2E Principal 035",
+  "designation": "Principal I",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.035.131330@e2e.test",
+  "createdAt": {
+   "$date": "2025-12-11T06:51:24.396Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-11T06:51:24.410Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "693a6a2d2565732948e6cde5"
+  },
+  "schoolId": 131344,
+  "createdByUserId": "693a6a2d2565732948e6cde7",
+  "schoolName": "Lanao Central Elementary School",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 3",
+  "schoolOffering": "Elementary",
+  "accountablePerson": "E2E Principal 036",
+  "designation": "Principal II",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.036.131344@e2e.test",
+  "createdAt": {
+   "$date": "2025-12-11T06:52:29.335Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-11T06:52:29.349Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "693a70272565732948e6d141"
+  },
+  "schoolId": 131326,
+  "createdByUserId": "693a70272565732948e6d143",
+  "schoolName": "Kidapawan City Pilot Elementary School",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 1",
+  "schoolOffering": "Elementary",
+  "accountablePerson": "E2E Principal 037",
+  "designation": "Principal - III/Administrative Officer - II",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.037.131326@e2e.test",
+  "createdAt": {
+   "$date": "2025-12-11T07:17:59.081Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-11T07:17:59.097Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "695b2b2e0e287ba3662cdf65"
+  },
+  "schoolId": 123456,
+  "createdByUserId": "695b2b2e0e287ba3662cdf67",
+  "schoolName": "Social Mobilization & Networking Elementary School",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 1",
+  "schoolOffering": "Elementary",
+  "accountablePerson": "E2E Principal 038",
+  "designation": "School Head",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.038.123456@e2e.test",
+  "createdAt": {
+   "$date": "2026-01-05T03:08:30.920Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-05T03:08:30.941Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6960fd3488891a986cfa3876"
+  },
+  "schoolId": 131224,
+  "createdByUserId": "6960fd3488891a986cfa3878",
+  "schoolName": "Dr Manuel J Grino CS",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 1",
+  "schoolOffering": "Elementary",
+  "accountablePerson": "E2E Principal 039",
+  "designation": "Principal I",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.039.131224@e2e.test",
+  "createdAt": {
+   "$date": "2026-01-09T13:05:56.133Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-09T13:05:56.155Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69718c239643a14e09254f4d"
+  },
+  "schoolId": 130527,
+  "createdByUserId": "69718c239643a14e09254f4f",
+  "schoolName": "San Felipe Central Elementary School",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 1",
+  "schoolOffering": "Elementary",
+  "accountablePerson": "E2E Principal 040",
+  "designation": "Project Development Officer 1",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.040.130527@e2e.test",
+  "createdAt": {
+   "$date": "2026-01-22T02:32:03.706Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-22T02:32:03.733Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69718f549643a14e092551c2"
+  },
+  "schoolId": 130492,
+  "createdByUserId": "69718f549643a14e092551c4",
+  "schoolName": "Gasi Elementary School",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 2",
+  "schoolOffering": "Elementary",
+  "accountablePerson": "E2E Principal 041",
+  "designation": "Teacher In-charge",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.041.130492@e2e.test",
+  "createdAt": {
+   "$date": "2026-01-22T02:45:40.621Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-22T02:45:40.638Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6978707b586de6b656affedb"
+  },
+  "schoolId": 23423432,
+  "createdByUserId": "6978707b586de6b656affedd",
+  "schoolName": "test202601271558",
+  "region": "Region XII",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 2",
+  "schoolOffering": "Junior High School",
+  "accountablePerson": "E2E Principal 042",
+  "designation": "tesafasf",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.042.23423432@e2e.test",
+  "createdAt": {
+   "$date": "2026-01-27T07:59:55.059Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-27T07:59:55.221Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "698156f5fea1b5a2a5eda86b"
+  },
+  "schoolId": 1235458,
+  "createdByUserId": "698156f5fea1b5a2a5eda86d",
+  "schoolName": "testing school",
+  "region": "Region XII",
+  "division": "General Santos City",
+  "districtOrCluster": "DISTRICT 1",
+  "schoolOffering": "Junior High School",
+  "accountablePerson": "E2E Principal 043",
+  "designation": "test",
+  "contactNumber": "09000000000",
+  "officialEmailAddress": "school.043.1235458@e2e.test",
+  "createdAt": {
+   "$date": "2026-02-03T02:01:25.764Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-03T02:01:25.976Z"
+  },
+  "__v": 0
+ }
+]

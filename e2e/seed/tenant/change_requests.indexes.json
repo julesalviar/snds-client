@@ -1,0 +1,23 @@
+[
+ {
+  "key": {
+   "requestorId": 1,
+   "type": 1,
+   "status": 1
+  },
+  "name": "requestor_type_status"
+ },
+ {
+  "key": {
+   "status": 1,
+   "createdAt": -1
+  },
+  "name": "status_1_createdAt_-1"
+ },
+ {
+  "key": {
+   "requestorId": 1
+  },
+  "name": "requestorId_1"
+ }
+]

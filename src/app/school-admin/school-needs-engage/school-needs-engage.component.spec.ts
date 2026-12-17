@@ -221,11 +221,50 @@ describe('SchoolNeedsEngageComponent', () => {
       expect(engageSchoolNeedSpy).not.toHaveBeenCalled();
     });
 
+    it('should block engagement when quantity is below 1', async () => {
+      component.stakeholder = { _id: 'stake1', name: 'Stakeholder' };
+      component.needCode = '101';
+      component.schoolNeed = { _id: 'need1', images: [] } as unknown as SchoolNeed;
+      component.previewImages = [previewImage];
+      component.quantity = 0;
+      component.amount = 100;
+
+      await component.saveEngagement();
+
+      expect(snackBar.open).toHaveBeenCalledWith(
+        'Quantity donated must be at least 1.',
+        'Close',
+        jasmine.any(Object),
+      );
+      expect(engageSchoolNeedSpy).not.toHaveBeenCalled();
+    });
+
+    it('should block engagement when amount is not greater than 0', async () => {
+      component.stakeholder = { _id: 'stake1', name: 'Stakeholder' };
+      component.needCode = '101';
+      component.schoolNeed = { _id: 'need1', images: [] } as unknown as SchoolNeed;
+      component.previewImages = [previewImage];
+      component.quantity = 1;
+      component.amount = 0;
+
+      await component.saveEngagement();
+
+      expect(snackBar.open).toHaveBeenCalledWith(
+        'Amount must be greater than 0.',
+        'Close',
+        jasmine.any(Object),
+      );
+      expect(engageSchoolNeedSpy).not.toHaveBeenCalled();
+    });
+
     it('should block engagement when required fields are missing', async () => {
       component.stakeholder = { _id: 'stake1', name: 'Stakeholder' };
       component.needCode = '101';
       component.schoolNeed = { _id: 'need1', images: [] } as unknown as SchoolNeed;
       component.previewImages = [previewImage];
+      // Valid quantity/amount so validation falls through to the generic required-fields message.
+      component.quantity = 1;
+      component.amount = 100;
 
       await component.saveEngagement();
 

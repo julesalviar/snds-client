@@ -1,0 +1,10 @@
+[
+ {
+  "key": {
+   "schoolId": 1
+  },
+  "name": "schoolId_1",
+  "background": true,
+  "unique": true
+ }
+]

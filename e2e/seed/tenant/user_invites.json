@@ -1,0 +1,90 @@
+[
+ {
+  "_id": {
+   "$oid": "69814732fea1b5a2a5eda422"
+  },
+  "email": "invite.001@e2e.test",
+  "sentAt": {
+   "$date": "2026-02-03T01:20:10.026Z"
+  },
+  "status": "sent",
+  "processingMethod": "sqs",
+  "token": "068114be1788f4239fb6a2401c1b68153dac6f00bde1681d1f24e21489e114df",
+  "expiresAt": {
+   "$date": "2026-03-09T00:53:01.086Z"
+  },
+  "createdAt": {
+   "$date": "2026-02-03T00:55:13.094Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-03T01:20:10.026Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69814d66fea1b5a2a5eda440"
+  },
+  "email": "invite.002@e2e.test",
+  "sentAt": {
+   "$date": "2026-02-03T01:20:39.561Z"
+  },
+  "status": "sent",
+  "processingMethod": "sqs",
+  "token": "17c25145e45fdc6b202c294dd027d15fea19d4be5dfd0982ad23aef9830e675f",
+  "expiresAt": {
+   "$date": "2026-03-09T01:20:35.444Z"
+  },
+  "createdAt": {
+   "$date": "2026-02-03T01:20:38.152Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-03T01:20:39.562Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69816a3fe230d71d3694f6b9"
+  },
+  "email": "invite.003@e2e.test",
+  "sentAt": {
+   "$date": "2026-02-03T03:23:44.656Z"
+  },
+  "status": "sent",
+  "processingMethod": "sqs",
+  "token": "5021fd28e970dcd343559104241bc6e4b5fb536de0e7efeffd36695828d60a44",
+  "expiresAt": {
+   "$date": "2026-03-09T03:23:43.457Z"
+  },
+  "createdAt": {
+   "$date": "2026-02-03T03:23:43.463Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-03T03:23:44.657Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6992a196ed48cd0c4402d13e"
+  },
+  "email": "invite.004@e2e.test",
+  "sentAt": {
+   "$date": "2026-02-16T04:48:22.747Z"
+  },
+  "status": "sent",
+  "processingMethod": "sqs",
+  "token": "43a8e11b9b55a67e54313070a23b4f30ea6118007eb75a385ee0413f7e7dfad7",
+  "expiresAt": {
+   "$date": "2026-07-17T04:48:22.383Z"
+  },
+  "createdAt": {
+   "$date": "2026-02-16T04:48:22.397Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-16T04:48:22.748Z"
+  },
+  "__v": 0
+ }
+]

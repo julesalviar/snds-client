@@ -1,0 +1,4035 @@
+[
+ {
+  "_id": {
+   "$oid": "6821b29f29248c3aeab05415"
+  },
+  "userName": "e2e.multirole",
+  "name": "E2E Multi Role Account",
+  "address": "E2E Test Address, General Santos City",
+  "email": "e2e.multirole@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "divisionAdmin",
+  "activeRole": "divisionAdmin",
+  "roles": [
+   "divisionAdmin",
+   "stakeholder",
+   "systemAdmin",
+   "officeAdmin",
+   "programHolder",
+   "officeAdminAssistant",
+   "schoolAdmin"
+  ],
+  "createdAt": {
+   "$date": "2025-05-12T08:34:39.572Z"
+  },
+  "updatedAt": {
+   "$date": "2026-09-04T22:36:01.381Z"
+  },
+  "__v": 0,
+  "officeIds": [
+   "6991f004e05ab7a01988cad0"
+  ],
+  "subsector": "Private Individual",
+  "sector": "Private Sector",
+  "schoolId": "6854e7069f59b713df9e3057",
+  "emailVerified": true,
+  "tokenVersion": 2,
+  "tags": {
+   "excluded-from-active-partners": true
+  }
+ },
+ {
+  "_id": {
+   "$oid": "68226e375c218242745a74a3"
+  },
+  "userName": "programholder.001",
+  "name": "E2E Program Holder 001",
+  "address": "E2E Test Address, General Santos City",
+  "email": "programholder.001@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "stakeholder",
+  "createdAt": {
+   "$date": "2025-05-12T21:55:03.341Z"
+  },
+  "updatedAt": {
+   "$date": "2026-08-13T00:58:17.342Z"
+  },
+  "__v": 0,
+  "roles": [
+   "stakeholder",
+   "divisionAdmin",
+   "programHolder",
+   "officeAdmin",
+   "systemAdmin",
+   "schoolAdmin",
+   "officeAdminAssistant"
+  ],
+  "activeRole": "programHolder",
+  "subsector": "Private Individual",
+  "sector": "Private Sector",
+  "contactNumber": "09000000000",
+  "officeIds": [
+   "6991f124e05ab7a01988cb16"
+  ],
+  "schoolId": "68db4a7622ce41d50ffdeb6f",
+  "tags": {}
+ },
+ {
+  "_id": {
+   "$oid": "682414d95c218242745a74ab"
+  },
+  "userName": "stakeholder.001",
+  "name": "E2E Stakeholder 001",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.001@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "stakeholder",
+  "createdAt": {
+   "$date": "2025-05-14T03:58:17.422Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-23T02:55:35.723Z"
+  },
+  "__v": 0,
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "LGU - City",
+  "sector": "Public Sector"
+ },
+ {
+  "_id": {
+   "$oid": "683679315c218242745a74f6"
+  },
+  "userName": "stakeholder.002",
+  "name": "E2E Stakeholder 002",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.002@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "stakeholder",
+  "createdAt": {
+   "$date": "2025-05-28T02:47:13.704Z"
+  },
+  "updatedAt": {
+   "$date": "2025-05-28T02:47:13.704Z"
+  },
+  "__v": 0,
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "Government-Owned and Controlled Corporation",
+  "sector": "Public Sector"
+ },
+ {
+  "_id": {
+   "$oid": "683e59bb5c218242745a7505"
+  },
+  "userName": "stakeholder.003",
+  "name": "E2E Stakeholder 003",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.003@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "stakeholder",
+  "createdAt": {
+   "$date": "2025-06-03T02:11:07.981Z"
+  },
+  "updatedAt": {
+   "$date": "2025-06-03T02:11:07.981Z"
+  },
+  "__v": 0,
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "Government-Owned and Controlled Corporation",
+  "sector": "Public Sector"
+ },
+ {
+  "_id": {
+   "$oid": "6847af0a5c218242745a750b"
+  },
+  "userName": "stakeholder.004",
+  "name": "E2E Stakeholder 004",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.004@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "stakeholder",
+  "createdAt": {
+   "$date": "2025-06-10T04:05:30.821Z"
+  },
+  "updatedAt": {
+   "$date": "2025-06-10T04:05:30.821Z"
+  },
+  "__v": 0,
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "Government-Owned and Controlled Corporation",
+  "sector": "Public Sector"
+ },
+ {
+  "_id": {
+   "$oid": "68633dfa6af8b78c67b8b7e5"
+  },
+  "userName": "stakeholder.005",
+  "name": "E2E Stakeholder 005",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.005@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "stakeholder",
+  "createdAt": {
+   "$date": "2025-07-01T01:46:34.992Z"
+  },
+  "updatedAt": {
+   "$date": "2025-07-01T01:46:34.992Z"
+  },
+  "__v": 0,
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "Private Individual",
+  "sector": "Private Sector"
+ },
+ {
+  "_id": {
+   "$oid": "686d84c2c02227a4ac46151f"
+  },
+  "userName": "superadmin.001",
+  "email": "superadmin.001@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "superAdmin",
+  "createdAt": {
+   "$date": "2025-07-08T20:51:14.962Z"
+  },
+  "updatedAt": {
+   "$date": "2025-07-08T20:51:14.962Z"
+  },
+  "__v": 0,
+  "roles": [
+   "superAdmin"
+  ],
+  "activeRole": "superAdmin",
+  "name": "E2E Super Admin 001"
+ },
+ {
+  "_id": {
+   "$oid": "68cd3f6df50b12ff104fae04"
+  },
+  "userName": "stakeholder.006",
+  "name": "E2E Stakeholder 006",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.006@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "stakeholder",
+  "createdAt": {
+   "$date": "2025-09-19T11:33:01.476Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-11T09:36:16.258Z"
+  },
+  "__v": 0,
+  "roles": [
+   "stakeholder",
+   "systemAdmin",
+   "divisionAdmin"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "Private Individual",
+  "sector": "Private Sector",
+  "emailVerified": true
+ },
+ {
+  "_id": {
+   "$oid": "68cff330b147d8a1d98f8dba"
+  },
+  "userName": "schooladmin.001",
+  "email": "schooladmin.001@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "schoolAdmin",
+  "schoolId": "12345",
+  "createdAt": {
+   "$date": "2025-09-21T12:44:32.776Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-21T12:44:32.776Z"
+  },
+  "__v": 0,
+  "roles": [
+   "schoolAdmin"
+  ],
+  "activeRole": "schoolAdmin",
+  "name": "E2E School Admin 001"
+ },
+ {
+  "_id": {
+   "$oid": "68cffac1b147d8a1d98f8de7"
+  },
+  "userName": "stakeholder.007",
+  "name": "E2E Stakeholder 007",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.007@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "stakeholder",
+  "createdAt": {
+   "$date": "2025-09-21T13:16:49.528Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-21T13:16:49.528Z"
+  },
+  "__v": 0,
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "Corporate Foundation",
+  "sector": "Private Sector"
+ },
+ {
+  "_id": {
+   "$oid": "68cffb82b147d8a1d98f8ded"
+  },
+  "userName": "schooladmin.002",
+  "name": "E2E School Admin 002",
+  "address": "E2E Test Address, General Santos City",
+  "email": "schooladmin.002@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "stakeholder",
+  "createdAt": {
+   "$date": "2025-09-21T13:20:02.386Z"
+  },
+  "updatedAt": {
+   "$date": "2026-08-10T03:31:16.920Z"
+  },
+  "__v": 0,
+  "roles": [
+   "stakeholder",
+   "divisionAdmin",
+   "officeAdmin",
+   "officeAdminAssistant",
+   "programHolder",
+   "schoolAdmin",
+   "systemAdmin"
+  ],
+  "activeRole": "schoolAdmin",
+  "subsector": "Private School",
+  "sector": "Private Sector",
+  "officeIds": [
+   "6991a24e6988a054d438bd8a"
+  ],
+  "schoolId": "68e3968929c2beb27a9b6d08",
+  "emailVerified": true
+ },
+ {
+  "_id": {
+   "$oid": "68d3e47bb4e6005c3d2ed215"
+  },
+  "userName": "schooladmin.003",
+  "name": "E2E School Admin 003",
+  "email": "schooladmin.003@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "schoolAdmin",
+  "schoolId": "68d3e47bb4e6005c3d2ed213",
+  "createdAt": {
+   "$date": "2025-09-24T12:30:51.274Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-24T12:30:51.274Z"
+  },
+  "__v": 0,
+  "roles": [
+   "schoolAdmin"
+  ],
+  "activeRole": "schoolAdmin"
+ },
+ {
+  "_id": {
+   "$oid": "68db302122ce41d50ffde6b8"
+  },
+  "userName": "schooladmin.004",
+  "name": "E2E School Admin 004",
+  "email": "schooladmin.004@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "schoolAdmin",
+  "schoolId": "68db302122ce41d50ffde6b6",
+  "createdAt": {
+   "$date": "2025-09-30T01:19:29.843Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-30T01:19:29.843Z"
+  },
+  "__v": 0,
+  "roles": [
+   "schoolAdmin"
+  ],
+  "activeRole": "schoolAdmin"
+ },
+ {
+  "_id": {
+   "$oid": "68db31b522ce41d50ffde72e"
+  },
+  "userName": "schooladmin.005",
+  "name": "E2E School Admin 005",
+  "email": "schooladmin.005@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "schoolAdmin",
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "createdAt": {
+   "$date": "2025-09-30T01:26:13.997Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-30T01:26:13.997Z"
+  },
+  "__v": 0,
+  "roles": [
+   "schoolAdmin"
+  ],
+  "activeRole": "schoolAdmin"
+ },
+ {
+  "_id": {
+   "$oid": "68db36e122ce41d50ffde8dd"
+  },
+  "userName": "schooladmin.006",
+  "name": "E2E School Admin 006",
+  "email": "schooladmin.006@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "schoolAdmin",
+  "schoolId": "68db31b522ce41d50ffde72c",
+  "createdAt": {
+   "$date": "2025-09-30T01:48:17.304Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-30T01:48:17.304Z"
+  },
+  "__v": 0,
+  "roles": [
+   "schoolAdmin"
+  ],
+  "activeRole": "schoolAdmin"
+ },
+ {
+  "_id": {
+   "$oid": "68db4a7622ce41d50ffdeb71"
+  },
+  "userName": "schooladmin.007",
+  "name": "E2E School Admin 007",
+  "email": "schooladmin.007@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "schoolAdmin",
+  "schoolId": "68db4a7622ce41d50ffdeb6f",
+  "createdAt": {
+   "$date": "2025-09-30T03:11:50.534Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-30T03:11:50.534Z"
+  },
+  "__v": 0,
+  "roles": [
+   "schoolAdmin"
+  ],
+  "activeRole": "schoolAdmin"
+ },
+ {
+  "_id": {
+   "$oid": "68db4ba622ce41d50ffdeb92"
+  },
+  "userName": "stakeholder.008",
+  "name": "E2E Stakeholder 008",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.008@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "stakeholder",
+  "createdAt": {
+   "$date": "2025-09-30T03:16:54.045Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-30T03:16:54.045Z"
+  },
+  "__v": 0,
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "Private Individual",
+  "sector": "Private Sector"
+ },
+ {
+  "_id": {
+   "$oid": "68db569c22ce41d50ffded61"
+  },
+  "userName": "stakeholder.009",
+  "name": "E2E Stakeholder 009",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.009@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "stakeholder",
+  "createdAt": {
+   "$date": "2025-09-30T04:03:40.048Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-30T04:03:40.048Z"
+  },
+  "__v": 0,
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "E2E Stakeholder 040",
+  "sector": "Public Sector"
+ },
+ {
+  "_id": {
+   "$oid": "68db720e22ce41d50ffdef6c"
+  },
+  "userName": "schooladmin.008",
+  "name": "E2E School Admin 008",
+  "email": "schooladmin.008@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "schoolAdmin",
+  "schoolId": "68db720e22ce41d50ffdef6a",
+  "createdAt": {
+   "$date": "2025-09-30T06:00:46.800Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-30T06:00:46.800Z"
+  },
+  "__v": 0,
+  "roles": [
+   "schoolAdmin"
+  ],
+  "activeRole": "schoolAdmin"
+ },
+ {
+  "_id": {
+   "$oid": "68db763522ce41d50ffdf024"
+  },
+  "userName": "schooladmin.009",
+  "name": "E2E School Admin 009",
+  "email": "schooladmin.009@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "schoolAdmin",
+  "schoolId": "68db763522ce41d50ffdf022",
+  "createdAt": {
+   "$date": "2025-09-30T06:18:29.390Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-30T06:18:29.390Z"
+  },
+  "__v": 0,
+  "roles": [
+   "schoolAdmin"
+  ],
+  "activeRole": "schoolAdmin"
+ },
+ {
+  "_id": {
+   "$oid": "68db8c0322ce41d50ffdf089"
+  },
+  "userName": "schooladmin.010",
+  "name": "E2E School Admin 010",
+  "email": "schooladmin.010@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "schoolAdmin",
+  "schoolId": "68db8c0322ce41d50ffdf087",
+  "createdAt": {
+   "$date": "2025-09-30T07:51:31.230Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-30T07:51:31.230Z"
+  },
+  "__v": 0,
+  "roles": [
+   "schoolAdmin"
+  ],
+  "activeRole": "schoolAdmin"
+ },
+ {
+  "_id": {
+   "$oid": "68db8fd322ce41d50ffdf0be"
+  },
+  "userName": "schooladmin.011",
+  "name": "E2E School Admin 011",
+  "email": "schooladmin.011@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "schoolAdmin",
+  "schoolId": "68db8fd322ce41d50ffdf0bc",
+  "createdAt": {
+   "$date": "2025-09-30T08:07:47.179Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-30T08:07:47.179Z"
+  },
+  "__v": 0,
+  "roles": [
+   "schoolAdmin"
+  ],
+  "activeRole": "schoolAdmin"
+ },
+ {
+  "_id": {
+   "$oid": "68dc037f22ce41d50ffdf2c0"
+  },
+  "userName": "schooladmin.012",
+  "name": "E2E School Admin 012",
+  "email": "schooladmin.012@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "schoolAdmin",
+  "schoolId": "68dc037f22ce41d50ffdf2be",
+  "createdAt": {
+   "$date": "2025-09-30T16:21:19.591Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-09T00:44:04.687Z"
+  },
+  "__v": 0,
+  "roles": [
+   "schoolAdmin"
+  ],
+  "activeRole": "schoolAdmin"
+ },
+ {
+  "_id": {
+   "$oid": "68dc7bcf22ce41d50ffdf40f"
+  },
+  "userName": "schooladmin.013",
+  "name": "E2E School Admin 013",
+  "email": "schooladmin.013@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "schoolAdmin",
+  "schoolId": "68dc7bcf22ce41d50ffdf40d",
+  "createdAt": {
+   "$date": "2025-10-01T00:54:39.924Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-01T00:54:39.924Z"
+  },
+  "__v": 0,
+  "roles": [
+   "schoolAdmin"
+  ],
+  "activeRole": "schoolAdmin"
+ },
+ {
+  "_id": {
+   "$oid": "68dc84f522ce41d50ffdf43d"
+  },
+  "userName": "schooladmin.014",
+  "name": "E2E School Admin 014",
+  "email": "schooladmin.014@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "schoolAdmin",
+  "schoolId": "68dc84f522ce41d50ffdf43b",
+  "createdAt": {
+   "$date": "2025-10-01T01:33:41.131Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-01T01:33:41.131Z"
+  },
+  "__v": 0,
+  "roles": [
+   "schoolAdmin"
+  ],
+  "activeRole": "schoolAdmin"
+ },
+ {
+  "_id": {
+   "$oid": "68dd0692f5aebe60da44a187"
+  },
+  "userName": "schooladmin.015",
+  "name": "E2E School Admin 015",
+  "email": "schooladmin.015@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "schoolAdmin",
+  "schoolId": "68dd0692f5aebe60da44a185",
+  "createdAt": {
+   "$date": "2025-10-01T10:46:42.288Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-01T14:03:01.926Z"
+  },
+  "__v": 0,
+  "roles": [
+   "schoolAdmin"
+  ],
+  "activeRole": "schoolAdmin"
+ },
+ {
+  "_id": {
+   "$oid": "68dd0bcef5aebe60da44a1f3"
+  },
+  "userName": "schooladmin.016",
+  "name": "E2E School Admin 016",
+  "email": "schooladmin.016@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "schoolAdmin",
+  "schoolId": "68dd0bcef5aebe60da44a1f1",
+  "createdAt": {
+   "$date": "2025-10-01T11:09:02.280Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-27T02:15:43.267Z"
+  },
+  "__v": 0,
+  "roles": [
+   "schoolAdmin"
+  ],
+  "activeRole": "schoolAdmin"
+ },
+ {
+  "_id": {
+   "$oid": "68dd0f69f5aebe60da44a2eb"
+  },
+  "userName": "schooladmin.017",
+  "name": "E2E School Admin 017",
+  "email": "schooladmin.017@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "schoolAdmin",
+  "schoolId": "68dd0f69f5aebe60da44a2e9",
+  "createdAt": {
+   "$date": "2025-10-01T11:24:25.021Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-01T11:24:25.021Z"
+  },
+  "__v": 0,
+  "roles": [
+   "schoolAdmin"
+  ],
+  "activeRole": "schoolAdmin"
+ },
+ {
+  "_id": {
+   "$oid": "68de1795f5aebe60da44aaff"
+  },
+  "userName": "schooladmin.018",
+  "name": "E2E School Admin 018",
+  "email": "schooladmin.018@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "schoolAdmin",
+  "schoolId": "68de1795f5aebe60da44aafd",
+  "createdAt": {
+   "$date": "2025-10-02T06:11:33.996Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-02T06:11:33.996Z"
+  },
+  "__v": 0,
+  "roles": [
+   "schoolAdmin"
+  ],
+  "activeRole": "schoolAdmin"
+ },
+ {
+  "_id": {
+   "$oid": "68de21fff5aebe60da44ab28"
+  },
+  "userName": "schooladmin.019",
+  "name": "E2E School Admin 019",
+  "email": "schooladmin.019@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "schoolAdmin",
+  "schoolId": "68de21fff5aebe60da44ab26",
+  "createdAt": {
+   "$date": "2025-10-02T06:55:59.936Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-02T06:55:59.936Z"
+  },
+  "__v": 0,
+  "roles": [
+   "schoolAdmin"
+  ],
+  "activeRole": "schoolAdmin"
+ },
+ {
+  "_id": {
+   "$oid": "68de3f20f5aebe60da44afcd"
+  },
+  "userName": "schooladmin.020",
+  "name": "E2E School Admin 020",
+  "email": "schooladmin.020@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "schoolAdmin",
+  "schoolId": "68de3f20f5aebe60da44afcb",
+  "createdAt": {
+   "$date": "2025-10-02T09:00:16.102Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-02T09:00:16.102Z"
+  },
+  "__v": 0,
+  "roles": [
+   "schoolAdmin"
+  ],
+  "activeRole": "schoolAdmin"
+ },
+ {
+  "_id": {
+   "$oid": "68de401bf5aebe60da44b0c8"
+  },
+  "userName": "stakeholder.010",
+  "name": "E2E Stakeholder 010",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.010@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "stakeholder",
+  "createdAt": {
+   "$date": "2025-10-02T09:04:27.725Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-02T09:04:27.725Z"
+  },
+  "__v": 0,
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "Corporate Foundation",
+  "sector": "Private Sector"
+ },
+ {
+  "_id": {
+   "$oid": "68de6379f5aebe60da44b1f1"
+  },
+  "userName": "schooladmin.021",
+  "name": "E2E School Admin 021",
+  "email": "schooladmin.021@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "schoolAdmin",
+  "schoolId": "68de6379f5aebe60da44b1ef",
+  "createdAt": {
+   "$date": "2025-10-02T11:35:21.413Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-02T11:35:21.413Z"
+  },
+  "__v": 0,
+  "roles": [
+   "schoolAdmin"
+  ],
+  "activeRole": "schoolAdmin"
+ },
+ {
+  "_id": {
+   "$oid": "68e3968929c2beb27a9b6d0a"
+  },
+  "userName": "schooladmin.022",
+  "name": "E2E School Admin 022",
+  "email": "schooladmin.022@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "schoolAdmin",
+  "schoolId": "68e3968929c2beb27a9b6d08",
+  "createdAt": {
+   "$date": "2025-10-06T10:14:33.759Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-02T09:47:03.755Z"
+  },
+  "__v": 0,
+  "roles": [
+   "schoolAdmin",
+   "divisionAdmin",
+   "stakeholder",
+   "systemAdmin",
+   "programHolder",
+   "officeAdmin"
+  ],
+  "activeRole": "schoolAdmin"
+ },
+ {
+  "_id": {
+   "$oid": "68e5f6d6bb13d216db5808a4"
+  },
+  "userName": "schooladmin.023",
+  "name": "E2E School Admin 023",
+  "email": "schooladmin.023@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "schoolAdmin",
+  "schoolId": "68e5f6d6bb13d216db5808a2",
+  "createdAt": {
+   "$date": "2025-10-08T05:29:58.639Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-08T05:29:58.639Z"
+  },
+  "__v": 0,
+  "roles": [
+   "schoolAdmin"
+  ],
+  "activeRole": "schoolAdmin"
+ },
+ {
+  "_id": {
+   "$oid": "68eb95ed7b99d1ac41eb0922"
+  },
+  "userName": "schooladmin.024",
+  "name": "E2E School Admin 024",
+  "email": "schooladmin.024@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "schoolAdmin",
+  "schoolId": "68eb95ed7b99d1ac41eb0920",
+  "createdAt": {
+   "$date": "2025-10-12T11:50:05.302Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-12T11:50:05.302Z"
+  },
+  "__v": 0,
+  "roles": [
+   "schoolAdmin"
+  ],
+  "activeRole": "schoolAdmin"
+ },
+ {
+  "_id": {
+   "$oid": "68ecf9778667c12bafa8b68e"
+  },
+  "userName": "schooladmin.025",
+  "name": "E2E School Admin 025",
+  "email": "schooladmin.025@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "schoolAdmin",
+  "schoolId": "68ecf9778667c12bafa8b68c",
+  "createdAt": {
+   "$date": "2025-10-13T13:07:03.419Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-13T13:11:18.999Z"
+  },
+  "__v": 0,
+  "roles": [
+   "schoolAdmin"
+  ],
+  "activeRole": "schoolAdmin"
+ },
+ {
+  "_id": {
+   "$oid": "68ef185ce102a395ef104f36"
+  },
+  "userName": "schooladmin.026",
+  "name": "E2E School Admin 026",
+  "email": "schooladmin.026@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "schoolAdmin",
+  "schoolId": "68ef185ce102a395ef104f34",
+  "createdAt": {
+   "$date": "2025-10-15T03:43:24.426Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T03:43:24.426Z"
+  },
+  "__v": 0,
+  "roles": [
+   "schoolAdmin"
+  ],
+  "activeRole": "schoolAdmin"
+ },
+ {
+  "_id": {
+   "$oid": "68ef1e4ee102a395ef105082"
+  },
+  "userName": "schooladmin.027",
+  "name": "E2E School Admin 027",
+  "email": "schooladmin.027@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "schoolAdmin",
+  "schoolId": "68ef1e4ee102a395ef105080",
+  "createdAt": {
+   "$date": "2025-10-15T04:08:46.097Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T04:08:46.097Z"
+  },
+  "__v": 0,
+  "roles": [
+   "schoolAdmin"
+  ],
+  "activeRole": "schoolAdmin"
+ },
+ {
+  "_id": {
+   "$oid": "68ef4d43e102a395ef106940"
+  },
+  "userName": "schooladmin.028",
+  "name": "E2E School Admin 028",
+  "email": "schooladmin.028@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "schoolAdmin",
+  "schoolId": "68ef4d43e102a395ef10693e",
+  "createdAt": {
+   "$date": "2025-10-15T07:29:07.374Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-15T07:29:07.374Z"
+  },
+  "__v": 0,
+  "roles": [
+   "schoolAdmin"
+  ],
+  "activeRole": "schoolAdmin"
+ },
+ {
+  "_id": {
+   "$oid": "68f06a8de102a395ef10966a"
+  },
+  "userName": "schooladmin.029",
+  "name": "E2E School Admin 029",
+  "email": "schooladmin.029@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "schoolAdmin",
+  "schoolId": "68f06a8de102a395ef109668",
+  "createdAt": {
+   "$date": "2025-10-16T03:46:21.392Z"
+  },
+  "updatedAt": {
+   "$date": "2025-10-16T03:46:21.392Z"
+  },
+  "__v": 0,
+  "roles": [
+   "schoolAdmin"
+  ],
+  "activeRole": "schoolAdmin"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50220"
+  },
+  "name": "E2E Stakeholder 011",
+  "userName": "stakeholder.011",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.011@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50220",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:00.847Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50221"
+  },
+  "name": "E2E Stakeholder 012",
+  "userName": "stakeholder.012",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.012@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50221",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:01.158Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50222"
+  },
+  "name": "E2E Stakeholder 013",
+  "userName": "stakeholder.013",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.013@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50222",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:01.481Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50223"
+  },
+  "name": "E2E Stakeholder 014",
+  "userName": "stakeholder.014",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.014@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50223",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:01.800Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50224"
+  },
+  "name": "E2E Stakeholder 015",
+  "userName": "stakeholder.015",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.015@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50224",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:02.112Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50225"
+  },
+  "name": "E2E Stakeholder 016",
+  "userName": "stakeholder.016",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.016@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50225",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:02.424Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50226"
+  },
+  "name": "E2E Stakeholder 017",
+  "userName": "stakeholder.017",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.017@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "Congress",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50226",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:02.743Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50227"
+  },
+  "name": "E2E Stakeholder 018",
+  "userName": "stakeholder.018",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.018@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "LGU - City",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50227",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:03.060Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50228"
+  },
+  "name": "E2E Stakeholder 019",
+  "userName": "stakeholder.019",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.019@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "LGU - City",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50228",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:03.372Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50229"
+  },
+  "name": "E2E Stakeholder 020",
+  "userName": "stakeholder.020",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.020@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "LGU - City",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50229",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:03.681Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff5022a"
+  },
+  "name": "E2E Stakeholder 021",
+  "userName": "stakeholder.021",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.021@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "LGU - City",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff5022a",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:03.997Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff5022b"
+  },
+  "name": "E2E Stakeholder 022",
+  "userName": "stakeholder.022",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.022@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "LGU - City",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff5022b",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:04.308Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff5022c"
+  },
+  "name": "E2E Stakeholder 023",
+  "userName": "stakeholder.023",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.023@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff5022c",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:05.344Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff5022d"
+  },
+  "name": "E2E Stakeholder 024",
+  "userName": "stakeholder.024",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.024@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff5022d",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:05.659Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff5022e"
+  },
+  "name": "E2E Stakeholder 025",
+  "userName": "stakeholder.025",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.025@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff5022e",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:06.116Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff5022f"
+  },
+  "name": "E2E Stakeholder 026",
+  "userName": "stakeholder.026",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.026@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff5022f",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:04.620Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50230"
+  },
+  "name": "E2E Stakeholder 027",
+  "userName": "stakeholder.027",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.027@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50230",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:06.433Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50231"
+  },
+  "name": "E2E Stakeholder 028",
+  "userName": "stakeholder.028",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.028@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50231",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:06.747Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50232"
+  },
+  "name": "E2E Stakeholder 029",
+  "userName": "stakeholder.029",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.029@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50232",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:07.072Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50233"
+  },
+  "name": "E2E Stakeholder 030",
+  "userName": "stakeholder.030",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.030@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50233",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:07.381Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50234"
+  },
+  "name": "E2E Stakeholder 031",
+  "userName": "stakeholder.031",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.031@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50234",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:07.699Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50235"
+  },
+  "name": "E2E Stakeholder 032",
+  "userName": "stakeholder.032",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.032@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50235",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:08.025Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50236"
+  },
+  "name": "E2E Stakeholder 033",
+  "userName": "stakeholder.033",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.033@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50236",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:08.336Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50237"
+  },
+  "name": "E2E Stakeholder 034",
+  "userName": "stakeholder.034",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.034@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "PTA",
+  "sector": "Private Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50237",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:08.649Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50238"
+  },
+  "name": "E2E Stakeholder 035",
+  "userName": "stakeholder.035",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.035@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50238",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:08.965Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50239"
+  },
+  "name": "E2E Stakeholder 036",
+  "userName": "stakeholder.036",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.036@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50239",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:09.274Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff5023a"
+  },
+  "name": "E2E Stakeholder 037",
+  "userName": "stakeholder.037",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.037@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "LGU - Province",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff5023a",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:09.588Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff5023b"
+  },
+  "name": "E2E Stakeholder 038",
+  "userName": "stakeholder.038",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.038@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "LGU - Municipality",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff5023b",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:09.903Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff5023c"
+  },
+  "name": "E2E Stakeholder 039",
+  "userName": "stakeholder.039",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.039@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "LGU - City",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff5023c",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:10.225Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff5023d"
+  },
+  "name": "E2E Stakeholder 040",
+  "userName": "stakeholder.040",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.040@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "E2E Stakeholder 040",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff5023d",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:10.543Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff5023e"
+  },
+  "name": "E2E Stakeholder 041",
+  "userName": "stakeholder.041",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.041@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff5023e",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:10.854Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff5023f"
+  },
+  "name": "E2E Stakeholder 042",
+  "userName": "stakeholder.042",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.042@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff5023f",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:11.172Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50240"
+  },
+  "name": "E2E Stakeholder 043",
+  "userName": "stakeholder.043",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.043@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50240",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:11.491Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50241"
+  },
+  "name": "E2E Stakeholder 044",
+  "userName": "stakeholder.044",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.044@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50241",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:11.824Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50242"
+  },
+  "name": "E2E Stakeholder 045",
+  "userName": "stakeholder.045",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.045@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50242",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:12.142Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50243"
+  },
+  "name": "E2E Stakeholder 046",
+  "userName": "stakeholder.046",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.046@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "Non-Government Organization",
+  "sector": "Civil Society Organization",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50243",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:12.454Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50244"
+  },
+  "name": "E2E Stakeholder 047",
+  "userName": "stakeholder.047",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.047@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50244",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:12.782Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50245"
+  },
+  "name": "E2E Stakeholder 048",
+  "userName": "stakeholder.048",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.048@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50245",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:13.115Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50246"
+  },
+  "name": "E2E Stakeholder 049",
+  "userName": "stakeholder.049",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.049@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "Non-Government Organization",
+  "sector": "Civil Society Organization",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50246",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:13.425Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50247"
+  },
+  "name": "E2E Stakeholder 050",
+  "userName": "stakeholder.050",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.050@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50247",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:13.745Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50248"
+  },
+  "name": "E2E Stakeholder 051",
+  "userName": "stakeholder.051",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.051@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "PTA",
+  "sector": "Private Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50248",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:14.066Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50249"
+  },
+  "name": "E2E Stakeholder 052",
+  "userName": "stakeholder.052",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.052@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "PTA",
+  "sector": "Private Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50249",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:14.394Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff5024a"
+  },
+  "name": "E2E Stakeholder 053",
+  "userName": "stakeholder.053",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.053@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff5024a",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:14.707Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff5024b"
+  },
+  "name": "E2E Stakeholder 054",
+  "userName": "stakeholder.054",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.054@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "PTA",
+  "sector": "Private Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff5024b",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:15.028Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff5024c"
+  },
+  "name": "E2E Stakeholder 055",
+  "userName": "stakeholder.055",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.055@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "PTA",
+  "sector": "Private Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff5024c",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:15.353Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff5024d"
+  },
+  "name": "E2E Stakeholder 056",
+  "userName": "stakeholder.056",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.056@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "PTA",
+  "sector": "Private Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff5024d",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:15.671Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff5024e"
+  },
+  "name": "E2E Stakeholder 057",
+  "userName": "stakeholder.057",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.057@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "PTA",
+  "sector": "Private Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff5024e",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:16.400Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff5024f"
+  },
+  "name": "E2E Stakeholder 058",
+  "userName": "stakeholder.058",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.058@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff5024f",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:16.715Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50250"
+  },
+  "name": "E2E Stakeholder 059",
+  "userName": "stakeholder.059",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.059@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50250",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:17.033Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50251"
+  },
+  "name": "E2E Stakeholder 060",
+  "userName": "stakeholder.060",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.060@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "Senate",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50251",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:17.343Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50252"
+  },
+  "name": "E2E Stakeholder 061",
+  "userName": "stakeholder.061",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.061@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50252",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:17.657Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50253"
+  },
+  "name": "E2E Stakeholder 062",
+  "userName": "stakeholder.062",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.062@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50253",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:17.979Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50254"
+  },
+  "name": "E2E Stakeholder 063",
+  "userName": "stakeholder.063",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.063@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50254",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:18.285Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50255"
+  },
+  "name": "E2E Stakeholder 064",
+  "userName": "stakeholder.064",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.064@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50255",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:18.598Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50256"
+  },
+  "name": "E2E Stakeholder 065",
+  "userName": "stakeholder.065",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.065@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50256",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:18.908Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68f2a79c16dc19b7fff50257"
+  },
+  "name": "E2E Stakeholder 066",
+  "userName": "stakeholder.066",
+  "address": "E2E Test Address, General Santos City",
+  "role": "stakeholder",
+  "created": "system",
+  "email": "stakeholder.066@e2e.test",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "National Government Agency",
+  "sector": "Public Sector",
+  "stakeholderKey": "e2e-68f2a79c16dc19b7fff50257",
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:19.219Z"
+  },
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm"
+ },
+ {
+  "_id": {
+   "$oid": "68ff71b1087b1aa8a671ad39"
+  },
+  "userName": "stakeholder.067",
+  "name": "E2E Stakeholder 067",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.067@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "stakeholder",
+  "createdAt": {
+   "$date": "2025-10-27T13:20:49.805Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-15T13:17:11.010Z"
+  },
+  "__v": 0,
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "Private Individual",
+  "sector": "Private Sector"
+ },
+ {
+  "_id": {
+   "$oid": "691da8c9a51429745f38682f"
+  },
+  "userName": "stakeholder.068",
+  "name": "E2E Stakeholder 068",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.068@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "stakeholder",
+  "createdAt": {
+   "$date": "2025-11-19T11:23:53.469Z"
+  },
+  "updatedAt": {
+   "$date": "2025-11-19T11:23:53.469Z"
+  },
+  "__v": 0,
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "Private Company",
+  "sector": "Private Sector"
+ },
+ {
+  "_id": {
+   "$oid": "691dab96a51429745f386839"
+  },
+  "userName": "stakeholder.069",
+  "name": "E2E Stakeholder 069",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.069@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "stakeholder",
+  "createdAt": {
+   "$date": "2025-11-19T11:35:50.147Z"
+  },
+  "updatedAt": {
+   "$date": "2025-11-19T11:35:50.147Z"
+  },
+  "__v": 0,
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "Corporate Foundation",
+  "sector": "Private Sector"
+ },
+ {
+  "_id": {
+   "$oid": "691daef7a51429745f386843"
+  },
+  "userName": "stakeholder.070",
+  "name": "E2E Stakeholder 070",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.070@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "stakeholder",
+  "createdAt": {
+   "$date": "2025-11-19T11:50:15.780Z"
+  },
+  "updatedAt": {
+   "$date": "2025-11-19T11:50:15.780Z"
+  },
+  "__v": 0,
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "subsector": "Private Company",
+  "sector": "Private Sector"
+ },
+ {
+  "_id": {
+   "$oid": "6922fc10a51429745f38c065"
+  },
+  "userName": "systemadmin.001",
+  "name": "E2E System Admin 001",
+  "address": "E2E Test Address, General Santos City",
+  "email": "systemadmin.001@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "systemAdmin",
+  "createdAt": {
+   "$date": "2025-11-23T12:20:32.246Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-07T05:15:56.341Z"
+  },
+  "__v": 0,
+  "subsector": "Private Individual",
+  "activeRole": "systemAdmin",
+  "roles": [
+   "systemAdmin",
+   "superAdmin",
+   "divisionAdmin",
+   "stakeholder",
+   "officeAdmin",
+   "programHolder",
+   "schoolAdmin"
+  ],
+  "emailVerified": true,
+  "officeIds": [
+   "6991f004e05ab7a01988cad0",
+   "6991b389b912c89e1be41309"
+  ],
+  "schoolId": "6854e7069f59b713df9e3057"
+ },
+ {
+  "_id": {
+   "$oid": "6930e59607bb7ffd8f1bc040"
+  },
+  "userName": "stakeholder.071",
+  "name": "E2E Stakeholder 071",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.071@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "createdAt": {
+   "$date": "2025-12-04T01:36:22.019Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-04T01:36:22.019Z"
+  },
+  "__v": 0,
+  "subsector": "Corporate Foundation",
+  "sector": "Private Sector"
+ },
+ {
+  "_id": {
+   "$oid": "693a2cd41d68f7dcf3bcdaca"
+  },
+  "userName": "schooladmin.030",
+  "name": "E2E School Admin 030",
+  "email": "schooladmin.030@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "schoolId": "68d3e47bb4e6005c3d2ed213",
+  "activeRole": "schoolAdmin",
+  "roles": [
+   "schoolAdmin"
+  ],
+  "createdAt": {
+   "$date": "2025-12-11T02:30:44.857Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-11T02:30:44.857Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "693a2d6a1d68f7dcf3bcdad4"
+  },
+  "userName": "stakeholder.072",
+  "name": "E2E Stakeholder 072",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.072@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "createdAt": {
+   "$date": "2025-12-11T02:33:14.115Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-11T02:33:14.115Z"
+  },
+  "__v": 0,
+  "subsector": "Private Company",
+  "sector": "Private Sector"
+ },
+ {
+  "_id": {
+   "$oid": "693a2eea2565732948e6bd0c"
+  },
+  "userName": "schooladmin.031",
+  "name": "E2E School Admin 031",
+  "email": "schooladmin.031@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "schoolId": "693a2eea2565732948e6bd0a",
+  "activeRole": "schoolAdmin",
+  "roles": [
+   "schoolAdmin"
+  ],
+  "createdAt": {
+   "$date": "2025-12-11T02:39:38.075Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-11T02:39:38.075Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "693a33962565732948e6be13"
+  },
+  "userName": "schooladmin.032",
+  "name": "E2E School Admin 032",
+  "email": "schooladmin.032@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "schoolId": "693a33962565732948e6be11",
+  "activeRole": "schoolAdmin",
+  "roles": [
+   "schoolAdmin"
+  ],
+  "createdAt": {
+   "$date": "2025-12-11T02:59:34.727Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-11T02:59:34.727Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "693a69152565732948e6ccf3"
+  },
+  "userName": "schooladmin.033",
+  "name": "E2E School Admin 033",
+  "email": "schooladmin.033@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "schoolId": "693a69152565732948e6ccf1",
+  "activeRole": "schoolAdmin",
+  "roles": [
+   "schoolAdmin"
+  ],
+  "createdAt": {
+   "$date": "2025-12-11T06:47:49.775Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-11T06:47:49.775Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "693a69782565732948e6cd25"
+  },
+  "userName": "schooladmin.034",
+  "name": "E2E School Admin 034",
+  "email": "schooladmin.034@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "schoolId": "693a69152565732948e6ccf1",
+  "activeRole": "schoolAdmin",
+  "roles": [
+   "schoolAdmin"
+  ],
+  "createdAt": {
+   "$date": "2025-12-11T06:49:28.718Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-11T06:49:28.718Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "693a698a2565732948e6cd4d"
+  },
+  "userName": "schooladmin.035",
+  "name": "E2E School Admin 035",
+  "email": "schooladmin.035@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "schoolId": "693a698a2565732948e6cd4b",
+  "activeRole": "schoolAdmin",
+  "roles": [
+   "schoolAdmin"
+  ],
+  "createdAt": {
+   "$date": "2025-12-11T06:49:46.858Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-11T06:49:46.858Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "693a69ec2565732948e6cdc9"
+  },
+  "userName": "schooladmin.036",
+  "name": "E2E School Admin 036",
+  "email": "schooladmin.036@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "schoolId": "693a69ec2565732948e6cdc7",
+  "activeRole": "schoolAdmin",
+  "roles": [
+   "schoolAdmin"
+  ],
+  "createdAt": {
+   "$date": "2025-12-11T06:51:24.404Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-11T06:51:24.404Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "693a6a2d2565732948e6cde7"
+  },
+  "userName": "schooladmin.037",
+  "name": "E2E School Admin 037",
+  "email": "schooladmin.037@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "schoolId": "693a6a2d2565732948e6cde5",
+  "activeRole": "schoolAdmin",
+  "roles": [
+   "schoolAdmin"
+  ],
+  "createdAt": {
+   "$date": "2025-12-11T06:52:29.342Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-11T06:52:29.342Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "693a70272565732948e6d143"
+  },
+  "userName": "schooladmin.038",
+  "name": "E2E School Admin 038",
+  "email": "schooladmin.038@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "schoolId": "693a70272565732948e6d141",
+  "activeRole": "schoolAdmin",
+  "roles": [
+   "schoolAdmin"
+  ],
+  "createdAt": {
+   "$date": "2025-12-11T07:17:59.090Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-11T07:17:59.090Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "693a72482565732948e6d381"
+  },
+  "userName": "stakeholder.073",
+  "name": "E2E Stakeholder 073",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.073@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "createdAt": {
+   "$date": "2025-12-11T07:27:04.346Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-11T07:27:04.346Z"
+  },
+  "__v": 0,
+  "subsector": "Private Individual",
+  "sector": "Private Sector"
+ },
+ {
+  "_id": {
+   "$oid": "694192541f19a0e4d446ecbc"
+  },
+  "userName": "stakeholder.074",
+  "name": "E2E Stakeholder 074",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.074@e2e.test",
+  "sector": "Private Sector",
+  "subsector": "Alumni Association",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "createdAt": {
+   "$date": "2025-12-16T17:09:40.064Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-16T17:09:40.064Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6941ea7ed7bfd8bdebd674e1"
+  },
+  "userName": "schooladmin.039",
+  "name": "E2E School Admin 039",
+  "email": "schooladmin.039@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "schoolId": "68d3e47bb4e6005c3d2ed213",
+  "activeRole": "schoolAdmin",
+  "roles": [
+   "schoolAdmin"
+  ],
+  "emailVerified": false,
+  "createdAt": {
+   "$date": "2025-12-16T23:25:50.061Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-16T23:25:50.061Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "695b2b2e0e287ba3662cdf67"
+  },
+  "userName": "schooladmin.040",
+  "name": "E2E School Admin 040",
+  "email": "schooladmin.040@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "schoolId": "695b2b2e0e287ba3662cdf65",
+  "activeRole": "schoolAdmin",
+  "roles": [
+   "schoolAdmin"
+  ],
+  "emailVerified": false,
+  "createdAt": {
+   "$date": "2026-01-05T03:08:30.932Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-05T03:08:30.932Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "695f148a88891a986cfa0a32"
+  },
+  "userName": "stakeholder.075",
+  "name": "E2E Stakeholder 075",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.075@e2e.test",
+  "sector": "Private Sector",
+  "subsector": "Private Company",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "createdAt": {
+   "$date": "2026-01-08T02:20:58.155Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-08T02:20:58.155Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6960fae588891a986cfa37a4"
+  },
+  "userName": "stakeholder.076",
+  "name": "E2E Stakeholder 076",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.076@e2e.test",
+  "sector": "Private Sector",
+  "subsector": "Private Individual",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "createdAt": {
+   "$date": "2026-01-09T12:56:05.190Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-09T12:56:05.190Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6960fd3488891a986cfa3878"
+  },
+  "userName": "schooladmin.041",
+  "name": "E2E School Admin 041",
+  "email": "schooladmin.041@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "schoolId": "6960fd3488891a986cfa3876",
+  "activeRole": "schoolAdmin",
+  "roles": [
+   "schoolAdmin"
+  ],
+  "emailVerified": false,
+  "createdAt": {
+   "$date": "2026-01-09T13:05:56.148Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-09T13:05:56.148Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6966feebc60aec87bf4250ce"
+  },
+  "userName": "stakeholder.077",
+  "name": "E2E Stakeholder 077",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.077@e2e.test",
+  "sector": "Public Sector",
+  "subsector": "Government-Owned and Controlled Corporation",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "createdAt": {
+   "$date": "2026-01-14T02:26:51.565Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-14T02:26:51.565Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "696931fa3f0d8444b61f7b45"
+  },
+  "userName": "stakeholder.078",
+  "name": "E2E Stakeholder 078",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.078@e2e.test",
+  "sector": "Private Sector",
+  "subsector": "Alumni Association",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "createdAt": {
+   "$date": "2026-01-15T18:29:14.333Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-15T18:29:14.333Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "696932cb50d6b4dd314dae1f"
+  },
+  "userName": "stakeholder.079",
+  "name": "E2E Stakeholder 079",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.079@e2e.test",
+  "sector": "Private Sector",
+  "subsector": "Private Company",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "createdAt": {
+   "$date": "2026-01-15T18:32:43.961Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-15T18:32:43.961Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6969342db59b9eaf3f1c884b"
+  },
+  "userName": "stakeholder.080",
+  "name": "E2E Stakeholder 080",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.080@e2e.test",
+  "sector": "Private Sector",
+  "subsector": "Alumni Association",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-01-15T18:38:37.841Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-15T18:38:37.841Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "696e499d4c873819aff88fbf"
+  },
+  "userName": "stakeholder.081",
+  "name": "E2E Stakeholder 081",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.081@e2e.test",
+  "sector": "Public Sector",
+  "subsector": "Government-Owned and Controlled Corporation",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-01-19T15:11:25.543Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-19T15:11:25.543Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69718c239643a14e09254f4f"
+  },
+  "userName": "schooladmin.042",
+  "name": "E2E School Admin 042",
+  "email": "schooladmin.042@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "schoolId": "69718c239643a14e09254f4d",
+  "activeRole": "schoolAdmin",
+  "roles": [
+   "schoolAdmin"
+  ],
+  "emailVerified": false,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-01-22T02:32:03.726Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-22T02:32:03.726Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69718e429643a14e092550af"
+  },
+  "userName": "schooladmin.043",
+  "name": "E2E School Admin 043",
+  "email": "schooladmin.043@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "schoolId": "69718c239643a14e09254f4d",
+  "activeRole": "schoolAdmin",
+  "roles": [
+   "schoolAdmin"
+  ],
+  "emailVerified": false,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-01-22T02:41:06.730Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-22T02:41:06.730Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69718f549643a14e092551c4"
+  },
+  "userName": "schooladmin.044",
+  "name": "E2E School Admin 044",
+  "email": "schooladmin.044@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "schoolId": "69718f549643a14e092551c2",
+  "activeRole": "schoolAdmin",
+  "roles": [
+   "schoolAdmin"
+  ],
+  "emailVerified": false,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-01-22T02:45:40.631Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-22T02:45:40.631Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69786f4d141b309327c228c1"
+  },
+  "userName": "schooladmin.045",
+  "name": "E2E School Admin 045",
+  "email": "schooladmin.045@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "schoolId": "68d3e47bb4e6005c3d2ed213",
+  "activeRole": "schoolAdmin",
+  "roles": [
+   "schoolAdmin"
+  ],
+  "emailVerified": false,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-01-27T07:54:53.660Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-27T07:54:53.660Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69786fb7fd583a59b5ff246a"
+  },
+  "userName": "schooladmin.046",
+  "name": "E2E School Admin 046",
+  "email": "schooladmin.046@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "schoolId": "68d3e47bb4e6005c3d2ed213",
+  "activeRole": "schoolAdmin",
+  "roles": [
+   "schoolAdmin"
+  ],
+  "emailVerified": false,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-01-27T07:56:39.279Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-27T07:56:39.279Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "698156f5fea1b5a2a5eda86d"
+  },
+  "userName": "schooladmin.047",
+  "name": "E2E School Admin 047",
+  "email": "schooladmin.047@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "schoolId": "698156f5fea1b5a2a5eda86b",
+  "activeRole": "schoolAdmin",
+  "roles": [
+   "schoolAdmin"
+  ],
+  "emailVerified": false,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-02-03T02:01:25.875Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-03T02:01:25.875Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69841139d6505894f914b677"
+  },
+  "userName": "stakeholder.082",
+  "name": "E2E Stakeholder 082",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.082@e2e.test",
+  "sector": "Private Sector",
+  "subsector": "Private Individual",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-02-05T03:40:41.369Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-05T03:40:41.369Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "699bb7cf1ee65d25b95c6ef5"
+  },
+  "userName": "stakeholder.083",
+  "name": "E2E Stakeholder 083",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.083@e2e.test",
+  "sector": "Private Sector",
+  "subsector": "Private Individual",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "officeIds": [],
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-02-23T02:13:35.455Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-23T02:13:35.455Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69a7c22d5ca0a39c49382e8f"
+  },
+  "userName": "stakeholder.084",
+  "name": "E2E Stakeholder 084",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.084@e2e.test",
+  "sector": "Private Sector",
+  "subsector": "Private Individual",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "officeIds": [],
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-03-04T05:25:01.428Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-04T05:25:01.428Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69a8d9496a7bb236c2c63e35"
+  },
+  "userName": "stakeholder.085",
+  "name": "E2E Stakeholder 085",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.085@e2e.test",
+  "sector": "Private Sector",
+  "subsector": "Private Individual",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "officeIds": [],
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-03-05T01:15:53.074Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-05T01:15:53.074Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69a8dae86a7bb236c2c6416e"
+  },
+  "userName": "stakeholder.086",
+  "name": "E2E Stakeholder 086",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.086@e2e.test",
+  "sector": "Private Sector",
+  "subsector": "Private Individual",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "officeIds": [],
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-03-05T01:22:48.908Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-05T01:22:48.908Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69c4b3f1a71e596a81108957"
+  },
+  "userName": "stakeholder.087",
+  "name": "E2E Stakeholder 087",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.087@e2e.test",
+  "sector": "Private Sector",
+  "subsector": "PTA",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "officeIds": [],
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-03-26T04:20:01.852Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-26T04:20:01.852Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69f007bca170a58942c094ed"
+  },
+  "userName": "stakeholder.088",
+  "name": "E2E Stakeholder 088",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.088@e2e.test",
+  "sector": "Private Sector",
+  "subsector": "Corporate Foundation",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "officeIds": [],
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-04-28T01:05:00.926Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-04T07:07:00.476Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69faa67242d9fb2615fd1540"
+  },
+  "userName": "stakeholder.089",
+  "name": "E2E Stakeholder 089",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.089@e2e.test",
+  "sector": "Public Sector",
+  "subsector": "Government-Owned and Controlled Corporation",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "officeIds": [],
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-05-06T02:24:50.579Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-06T02:24:50.579Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69fab23ae5869320421f17b4"
+  },
+  "userName": "schooladmin.048",
+  "name": "E2E School Admin 048",
+  "email": "schooladmin.048@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "schoolId": "68d3e47bb4e6005c3d2ed213",
+  "officeIds": [],
+  "activeRole": "schoolAdmin",
+  "roles": [
+   "schoolAdmin"
+  ],
+  "emailVerified": false,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-05-06T03:15:06.825Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-06T03:15:06.825Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69fab2c4e5869320421f17f5"
+  },
+  "userName": "schooladmin.049",
+  "name": "E2E School Admin 049",
+  "email": "schooladmin.049@e2e.test",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "schoolId": "68d3e47bb4e6005c3d2ed213",
+  "officeIds": [],
+  "activeRole": "schoolAdmin",
+  "roles": [
+   "schoolAdmin"
+  ],
+  "emailVerified": true,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-05-06T03:17:24.341Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-06T03:33:11.073Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69fab56142d9fb2615fd56ed"
+  },
+  "userName": "stakeholder.090",
+  "name": "E2E Stakeholder 090",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.090@e2e.test",
+  "sector": "Private Sector",
+  "subsector": "Private Individual",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "officeIds": [],
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-05-06T03:28:33.051Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-06T03:32:12.962Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69fc472866fa690f68b27377"
+  },
+  "userName": "stakeholder.091",
+  "name": "E2E Stakeholder 091",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.091@e2e.test",
+  "sector": "Private Sector",
+  "subsector": "Private Individual",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "officeIds": [],
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-05-07T08:02:48.323Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-07T08:02:48.323Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "69fc48e166fa690f68b276c0"
+  },
+  "userName": "stakeholder.092",
+  "name": "E2E Stakeholder 092",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.092@e2e.test",
+  "sector": "Private Sector",
+  "subsector": "Private Individual",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "officeIds": [],
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-05-07T08:10:09.192Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-07T08:10:09.192Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a0b565118efbbda7474f0ff"
+  },
+  "userName": "stakeholder.093",
+  "name": "E2E Stakeholder 093",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.093@e2e.test",
+  "sector": "Public Sector",
+  "subsector": "National Government Agency",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "officeIds": [],
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-05-18T18:11:29.115Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-18T18:11:29.115Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a0d7445708113e881bd4928"
+  },
+  "userName": "stakeholder.094",
+  "name": "E2E Stakeholder 094",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.094@e2e.test",
+  "sector": "Private Sector",
+  "subsector": "Private Individual",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "officeIds": [],
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-05-20T08:43:49.601Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-20T08:43:49.601Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a0ebe35a923d8ca0e4ef197"
+  },
+  "userName": "stakeholder.095",
+  "name": "E2E Stakeholder 095",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.095@e2e.test",
+  "sector": "Private Sector",
+  "subsector": "Private Individual",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "officeIds": [],
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-05-21T08:11:33.582Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-24T10:39:23.251Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a11df6d7957df92c5f29764"
+  },
+  "userName": "stakeholder.096",
+  "name": "E2E Stakeholder 096",
+  "email": "stakeholder.096@e2e.test",
+  "address": "E2E Test Address, General Santos City",
+  "sector": "Public Sector",
+  "subsector": "Government-Owned and Controlled Corporation",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "stakeholder",
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "created": "system",
+  "stakeholderKey": "e2e-6a11df6d7957df92c5f29764",
+  "emailVerified": true,
+  "createdAt": {
+   "$date": "2026-05-23T17:10:05.024Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-23T18:02:01.097Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a11df787957df92c5f297cb"
+  },
+  "userName": "stakeholder.097",
+  "name": "E2E Stakeholder 097",
+  "email": "stakeholder.097@e2e.test",
+  "address": "E2E Test Address, General Santos City",
+  "sector": "Private Sector",
+  "subsector": "PTA",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "stakeholder",
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "created": "system",
+  "stakeholderKey": "e2e-6a11df787957df92c5f297cb",
+  "emailVerified": true,
+  "createdAt": {
+   "$date": "2026-05-23T17:10:16.093Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-23T17:10:16.093Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a11e3fcdafd35ad747ddf53"
+  },
+  "userName": "stakeholder.098",
+  "name": "E2E Stakeholder 098",
+  "email": "stakeholder.098@e2e.test",
+  "address": "E2E Test Address, General Santos City",
+  "sector": "Public Sector",
+  "subsector": "National Government Agency",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "stakeholder",
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "created": "system",
+  "stakeholderKey": "e2e-6a11e3fcdafd35ad747ddf53",
+  "emailVerified": true,
+  "createdAt": {
+   "$date": "2026-05-23T17:29:32.332Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-23T17:29:32.332Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a11e3fddafd35ad747ddf5d"
+  },
+  "userName": "stakeholder.099",
+  "name": "E2E Stakeholder 099",
+  "email": "stakeholder.099@e2e.test",
+  "address": "E2E Test Address, General Santos City",
+  "sector": "Private Sector",
+  "subsector": "Private Individual",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "role": "stakeholder",
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "created": "system",
+  "stakeholderKey": "e2e-6a11e3fddafd35ad747ddf5d",
+  "emailVerified": true,
+  "createdAt": {
+   "$date": "2026-05-23T17:29:33.033Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-23T17:29:33.033Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a15164b2b24035da147f52d"
+  },
+  "userName": "stakeholder.100",
+  "name": "E2E Stakeholder 100",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.100@e2e.test",
+  "sector": "Public Sector",
+  "subsector": "Government-Owned and Controlled Corporation",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "officeIds": [],
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-05-26T03:40:59.158Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-26T03:40:59.158Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a276877b72a9d8eea407132"
+  },
+  "userName": "stakeholder.101",
+  "name": "E2E Stakeholder 101",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.101@e2e.test",
+  "sector": "Public Sector",
+  "subsector": "National Government Agency",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "officeIds": [],
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-06-09T01:12:23.086Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-09T01:15:57.196Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a2f7ec739b123f40275d412"
+  },
+  "userName": "stakeholder.102",
+  "name": "E2E Stakeholder 102",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.102@e2e.test",
+  "sector": "Private Sector",
+  "subsector": "Alumni Association",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "officeIds": [],
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-06-15T04:25:43.161Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-15T04:25:43.274Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a2f7f828d3804f8224b4eac"
+  },
+  "userName": "stakeholder.103",
+  "name": "E2E Stakeholder 103",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.103@e2e.test",
+  "sector": "Public Sector",
+  "subsector": "E2E Stakeholder 040",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "officeIds": [],
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": true,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-06-15T04:28:50.033Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-15T04:29:01.432Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a3b77da2d019923c28468f3"
+  },
+  "userName": "stakeholder.104",
+  "name": "E2E Stakeholder 104",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.104@e2e.test",
+  "sector": "Private Sector",
+  "subsector": "Private Individual",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "officeIds": [],
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": true,
+  "tokenVersion": 1,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-06-24T06:23:22.261Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-24T06:29:11.324Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a45d6cfc227ac673258c3df"
+  },
+  "userName": "stakeholder.105",
+  "name": "E2E Stakeholder 105",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.105@e2e.test",
+  "sector": "Public Sector",
+  "subsector": "LGU - City",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "officeIds": [],
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "tokenVersion": 1,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-07-02T03:11:11.862Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-02T03:11:11.927Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a4757e18d7402c03239b672"
+  },
+  "userName": "stakeholder.106",
+  "name": "E2E Stakeholder 106",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.106@e2e.test",
+  "sector": "Public Sector",
+  "subsector": "LGU - City",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "officeIds": [],
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "tokenVersion": 1,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-07-03T06:34:09.930Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-03T07:08:01.394Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a50a26ded7e3d61794fe120"
+  },
+  "userName": "stakeholder.107",
+  "name": "E2E Stakeholder 107",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.107@e2e.test",
+  "sector": "Private Sector",
+  "subsector": "PTA",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "officeIds": [],
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "tokenVersion": 1,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-07-10T07:42:37.465Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-10T07:42:37.526Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a66ec8c003bec7e38f34c6a"
+  },
+  "userName": "stakeholder.108",
+  "name": "E2E Stakeholder 108",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.108@e2e.test",
+  "sector": "Public Sector",
+  "subsector": "National Government Agency",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "officeIds": [],
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "tokenVersion": 1,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-07-27T05:28:44.475Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-27T05:31:34.891Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a911f43eb36d5072b204b70"
+  },
+  "userName": "stakeholder.109",
+  "name": "E2E Stakeholder 109",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.109@e2e.test",
+  "sector": "Private Sector",
+  "subsector": "Private Individual",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "officeIds": [],
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "tokenVersion": 1,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-08-28T05:40:19.073Z"
+  },
+  "updatedAt": {
+   "$date": "2026-08-28T06:02:13.356Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a9124b0eb36d5072b20a356"
+  },
+  "userName": "stakeholder.110",
+  "name": "E2E Stakeholder 110",
+  "address": "E2E Test Address, General Santos City",
+  "email": "stakeholder.110@e2e.test",
+  "sector": "Private Sector",
+  "subsector": "Private Individual",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "officeIds": [],
+  "activeRole": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "emailVerified": false,
+  "tokenVersion": 1,
+  "contactNumber": "09000000000",
+  "createdAt": {
+   "$date": "2026-08-28T06:03:28.988Z"
+  },
+  "updatedAt": {
+   "$date": "2026-08-28T06:03:29.042Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "e2e000000000000000000001"
+  },
+  "role": "systemAdmin",
+  "roles": [
+   "systemAdmin"
+  ],
+  "activeRole": "systemAdmin",
+  "address": "E2E Test Address, General Santos City",
+  "contactNumber": "09000000000",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "tokenVersion": 0,
+  "createdAt": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "__v": 0,
+  "schoolId": "6854e7069f59b713df9e3057",
+  "subsector": "Private Individual",
+  "officeIds": [
+   "6991f004e05ab7a01988cad0",
+   "6991b389b912c89e1be41309"
+  ],
+  "userName": "e2e.systemadmin",
+  "email": "e2e.systemadmin@e2e.test",
+  "name": "E2E System Admin Account",
+  "emailVerified": true
+ },
+ {
+  "_id": {
+   "$oid": "e2e000000000000000000002"
+  },
+  "role": "divisionAdmin",
+  "roles": [
+   "divisionAdmin"
+  ],
+  "activeRole": "divisionAdmin",
+  "address": "E2E Test Address, General Santos City",
+  "contactNumber": "09000000000",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "tokenVersion": 0,
+  "createdAt": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "__v": 0,
+  "schoolId": "6854e7069f59b713df9e3057",
+  "sector": "Private Sector",
+  "subsector": "Private Individual",
+  "officeIds": [
+   "6991f004e05ab7a01988cad0"
+  ],
+  "tags": {
+   "excluded-from-active-partners": true
+  },
+  "userName": "e2e.divisionadmin",
+  "email": "e2e.divisionadmin@e2e.test",
+  "name": "E2E Division Admin Account",
+  "emailVerified": true
+ },
+ {
+  "_id": {
+   "$oid": "e2e000000000000000000003"
+  },
+  "role": "schoolAdmin",
+  "roles": [
+   "schoolAdmin"
+  ],
+  "activeRole": "schoolAdmin",
+  "address": "E2E Test Address, General Santos City",
+  "contactNumber": "09000000000",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "tokenVersion": 0,
+  "createdAt": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "__v": 0,
+  "schoolId": "12345",
+  "userName": "e2e.schooladmin",
+  "email": "e2e.schooladmin@e2e.test",
+  "name": "E2E School Admin Account",
+  "emailVerified": true
+ },
+ {
+  "_id": {
+   "$oid": "e2e000000000000000000004"
+  },
+  "role": "stakeholder",
+  "roles": [
+   "stakeholder"
+  ],
+  "activeRole": "stakeholder",
+  "address": "E2E Test Address, General Santos City",
+  "contactNumber": "09000000000",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "tokenVersion": 0,
+  "createdAt": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "__v": 0,
+  "sector": "Public Sector",
+  "subsector": "LGU - City",
+  "stakeholderKey": "e2e-e2e000000000000000000004",
+  "userName": "e2e.stakeholder",
+  "email": "e2e.stakeholder@e2e.test",
+  "name": "E2E Stakeholder Account",
+  "emailVerified": true
+ },
+ {
+  "_id": {
+   "$oid": "e2e000000000000000000005"
+  },
+  "role": "programHolder",
+  "roles": [
+   "programHolder"
+  ],
+  "activeRole": "programHolder",
+  "address": "E2E Test Address, General Santos City",
+  "contactNumber": "09000000000",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "tokenVersion": 0,
+  "createdAt": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "__v": 0,
+  "schoolId": "68db4a7622ce41d50ffdeb6f",
+  "sector": "Private Sector",
+  "subsector": "Private Individual",
+  "officeIds": [
+   "6991f124e05ab7a01988cb16"
+  ],
+  "tags": {},
+  "userName": "e2e.programholder",
+  "email": "e2e.programholder@e2e.test",
+  "name": "E2E Program Holder Account",
+  "emailVerified": true
+ },
+ {
+  "_id": {
+   "$oid": "e2e000000000000000000006"
+  },
+  "role": "officeAdmin",
+  "roles": [
+   "officeAdmin"
+  ],
+  "activeRole": "officeAdmin",
+  "address": "E2E Test Address, General Santos City",
+  "contactNumber": "09000000000",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "tokenVersion": 0,
+  "createdAt": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "__v": 0,
+  "officeIds": [
+   "6991a24e6988a054d438bd8a"
+  ],
+  "userName": "e2e.officeadmin",
+  "email": "e2e.officeadmin@e2e.test",
+  "name": "E2E Office Admin Account",
+  "emailVerified": true
+ },
+ {
+  "_id": {
+   "$oid": "e2e000000000000000000007"
+  },
+  "role": "officeAdminAssistant",
+  "roles": [
+   "officeAdminAssistant"
+  ],
+  "activeRole": "officeAdminAssistant",
+  "address": "E2E Test Address, General Santos City",
+  "contactNumber": "09000000000",
+  "password": "$2b$10$ZuDfe9RrMbpsDbm6PuWr3Otvltj26FhpuusLbsIxOiXfLXpP3zqhm",
+  "tokenVersion": 0,
+  "createdAt": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "__v": 0,
+  "officeIds": [
+   "6991a24e6988a054d438bd8a"
+  ],
+  "userName": "e2e.officeadminassistant",
+  "email": "e2e.officeadminassistant@e2e.test",
+  "name": "E2E Office Admin Assistant Account",
+  "emailVerified": true
+ }
+]

@@ -1,6 +1,7 @@
-import {Injectable} from "@angular/core";
+import {Inject, Injectable} from "@angular/core";
 import {HttpClient, HttpHeaders} from "@angular/common/http";
 import {TenantService} from "../../config/tenant.service";
+import {API_TENANT_OVERRIDE} from "../../config/api-tenant.token";
 import {Observable, throwError} from "rxjs";
 import {TokenHolder} from "../../auth/token-holder";
 import {isAuthBootstrapUrl} from "../../auth/auth-bootstrap.util";
@@ -15,10 +16,16 @@ export class HttpService {
   constructor(
     private readonly tenantService: TenantService,
     private readonly http: HttpClient,
+    @Inject(API_TENANT_OVERRIDE) private readonly apiTenantOverride: string | undefined,
   ) {}
 
+  /** Tenant header value: the build's override if set (e2e only), else the hostname's tenant. */
+  private getTenant(): string {
+    return this.apiTenantOverride ?? this.tenantService.getCurrentDomainTenant();
+  }
+
   private getHeaders(url: string): HttpHeaders {
-    const tenant = this.tenantService.getCurrentDomainTenant();
+    const tenant = this.getTenant();
     let headers = new HttpHeaders({
       tenant: tenant,
       'Content-Type': 'application/json',
@@ -36,7 +43,7 @@ export class HttpService {
   }
 
   private getUploadHeaders(url: string): HttpHeaders {
-    const tenant = this.tenantService.getCurrentDomainTenant();
+    const tenant = this.getTenant();
     let headers = new HttpHeaders({
       tenant: tenant,
       'Accept': 'application/json'

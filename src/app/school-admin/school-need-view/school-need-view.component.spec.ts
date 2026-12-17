@@ -1,6 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { SchoolNeedViewComponent } from './school-need-view.component';
+import { provideTestDefaults } from '../../../testing/test-providers';
 
 describe('SchoolNeedViewComponent', () => {
   let component: SchoolNeedViewComponent;
@@ -8,7 +9,8 @@ describe('SchoolNeedViewComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [SchoolNeedViewComponent]
+      imports: [SchoolNeedViewComponent],
+      providers: [provideTestDefaults()]
     })
     .compileComponents();
 

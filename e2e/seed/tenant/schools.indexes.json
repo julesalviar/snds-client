@@ -1,0 +1,25 @@
+[
+ {
+  "key": {
+   "officialEmailAddress": 1
+  },
+  "name": "officialEmailAddress_1",
+  "background": true,
+  "unique": true
+ },
+ {
+  "key": {
+   "schoolName": 1
+  },
+  "name": "schoolName_1",
+  "background": true,
+  "unique": true
+ },
+ {
+  "key": {
+   "schoolId": 1
+  },
+  "name": "schoolId_1",
+  "background": true
+ }
+]

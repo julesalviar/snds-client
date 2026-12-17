@@ -1,0 +1,112 @@
+[
+ {
+  "_id": {
+   "$oid": "68d9678bdbb6c89c6a6b8aba"
+  },
+  "schoolId": "6854e7069f59b713df9e3057",
+  "immersionCode": 5,
+  "classification": "Immersion Venue",
+  "track": "Academic",
+  "strand": "Science, Technology Engineering and Mathematics",
+  "contactPerson": "E2E Contact Person",
+  "contactNumber": "09000000000",
+  "requiredHours": 360,
+  "totalMaleBeneficiary": 120,
+  "totalFMaleBeneficiary": 109,
+  "venues": [
+   {
+    "companyName": "E2E Partner Company 1",
+    "companyAddress": "E2E Test Address",
+    "immersionCoordinator": "E2E Coordinator",
+    "deploymentSection": "Accounting Dept",
+    "deployedMale": "20",
+    "deployedFmale": "20",
+    "contactPerson": "E2E Contact Person",
+    "contactNumber": "09000000000"
+   },
+   {
+    "companyName": "E2E Partner Company 2",
+    "companyAddress": "E2E Test Address",
+    "immersionCoordinator": "E2E Coordinator",
+    "deploymentSection": "Accounting Dept",
+    "deployedMale": "10",
+    "deployedFmale": "20",
+    "contactPerson": "E2E Contact Person",
+    "contactNumber": "09000000000"
+   }
+  ],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2025-09-28T16:51:23.463Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-28T17:48:33.154Z"
+  },
+  "__v": 2
+ },
+ {
+  "_id": {
+   "$oid": "68d9680adbb6c89c6a6b8aef"
+  },
+  "schoolId": "688a36572de00d91002119ef",
+  "immersionCode": 7,
+  "classification": "Immersion Venue",
+  "track": "Academic",
+  "strand": "Science, Technology Engineering and Mathematics",
+  "contactPerson": "E2E Contact Person",
+  "contactNumber": "09000000000",
+  "requiredHours": 360,
+  "totalMaleBeneficiary": 120,
+  "totalFMaleBeneficiary": 109,
+  "venues": [
+   {
+    "companyName": "E2E Partner Company 1",
+    "companyAddress": "E2E Test Address",
+    "immersionCoordinator": "E2E Coordinator",
+    "deploymentSection": "Accounting Dept",
+    "deployedMale": "10",
+    "deployedFmale": "20",
+    "contactPerson": "E2E Contact Person",
+    "contactNumber": "09000000000"
+   },
+   {
+    "companyName": "E2E Partner Company 2",
+    "companyAddress": "E2E Test Address",
+    "immersionCoordinator": "E2E Coordinator",
+    "deploymentSection": "Accounting Dept",
+    "deployedMale": 10,
+    "deployedFmale": 20,
+    "contactPerson": "E2E Contact Person",
+    "contactNumber": "09000000000"
+   },
+   {
+    "companyName": "E2E Partner Company 3",
+    "companyAddress": "E2E Test Address",
+    "immersionCoordinator": "E2E Coordinator",
+    "deploymentSection": "Accounting Dept",
+    "deployedMale": "10",
+    "deployedFmale": "20",
+    "contactPerson": "E2E Contact Person",
+    "contactNumber": "09000000000"
+   },
+   {
+    "companyName": "E2E Partner Company 4",
+    "companyAddress": "E2E Test Address",
+    "immersionCoordinator": "E2E Coordinator",
+    "deploymentSection": "Accounting Dept",
+    "deployedMale": 10,
+    "deployedFmale": 20,
+    "contactPerson": "E2E Contact Person",
+    "contactNumber": "09000000000"
+   }
+  ],
+  "schoolYear": "2025-2026",
+  "createdAt": {
+   "$date": "2025-09-28T16:53:30.664Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-28T18:14:01.225Z"
+  },
+  "__v": 4
+ }
+]

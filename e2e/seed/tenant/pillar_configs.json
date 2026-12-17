@@ -1,0 +1,89 @@
+[
+ {
+  "_id": {
+   "$oid": "6a1c312c35cf18e37e8eadf5"
+  },
+  "pillars": [
+   {
+    "name": "Access",
+    "code": "ACCESS",
+    "displayName": "Access"
+   },
+   {
+    "name": "Equity",
+    "code": "EQUITY",
+    "displayName": "Equity"
+   },
+   {
+    "name": "Governance (enabling mechanism)",
+    "code": "GOVERNANCE_ENABLING_MECHANISM",
+    "displayName": "Governance (enabling mechanism)"
+   },
+   {
+    "name": "Learners Resiliency & Well-Being",
+    "code": "LEARNERS_RESILIENCY_WELL_BEING",
+    "displayName": "Learners Resiliency & Well-Being"
+   },
+   {
+    "name": "Quality",
+    "code": "QUALITY",
+    "displayName": "Quality"
+   }
+  ],
+  "active": true,
+  "default": false,
+  "effectiveDate": {
+   "$date": "2020-01-01T00:00:00Z"
+  },
+  "createdAt": {
+   "$date": "2026-05-31T13:01:32.836Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-31T13:01:32.836Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a1c34af2c9854c1d6a0f183"
+  },
+  "pillars": [
+   {
+    "name": "Enabling Learning Environment",
+    "code": "ENABLING_LEARNING_ENVIRONMENT",
+    "displayName": "1Enabling Learning Environment"
+   },
+   {
+    "name": "Teacher Welfare",
+    "code": "TEACHER_WELFARE",
+    "displayName": "2Teacher Welfare"
+   },
+   {
+    "name": "Learner Well-being",
+    "code": "LEARNER_WELL_BEING",
+    "displayName": "3Learner Well-being"
+   },
+   {
+    "name": "Efficient Learning Delivery",
+    "code": "EFFICIENT_LEARNING_DELIVERY",
+    "displayName": "4Efficient Learning Delivery"
+   },
+   {
+    "name": "Future-ready Force",
+    "code": "FUTURE_READY_FORCE",
+    "displayName": "5Future-ready Force"
+   }
+  ],
+  "active": true,
+  "default": true,
+  "effectiveDate": {
+   "$date": "2026-05-30T16:00:00Z"
+  },
+  "createdAt": {
+   "$date": "2026-05-31T13:16:31.612Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-31T13:16:31.612Z"
+  }
+ }
+]

@@ -43,7 +43,7 @@ export function getHttpErrorMessage(err: unknown, fallback: string): string {
   if (errorBody && typeof errorBody === 'object') {
     const body = errorBody as Record<string, unknown>;
     const fromMessage = readMessageField(body['message']);
-    if (fromMessage) {
+    if (fromMessage && !isAngularHttpFailureMessage(fromMessage)) {
       return fromMessage;
     }
 

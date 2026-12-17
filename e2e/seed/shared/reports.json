@@ -1,0 +1,52 @@
+[
+ {
+  "_id": {
+   "$oid": "695e77c4dcdf21aa0fcd3a6c"
+  },
+  "allowedRoles": [
+   "schoolAdmin"
+  ],
+  "description": "DPDS by School Year",
+  "reportQueryId": {
+   "$oid": "695e784ddcdf21aa0fcd3a6f"
+  },
+  "reportTemplateId": {
+   "$oid": "695e78bbdcdf21aa0fcd3a72"
+  },
+  "title": "DPDS Report"
+ },
+ {
+  "_id": {
+   "$oid": "695e7827dcdf21aa0fcd3a6d"
+  },
+  "allowedRoles": [
+   "divisionAdmin"
+  ],
+  "description": "DPDS by School Year and School",
+  "reportQueryId": {
+   "$oid": "695e784ddcdf21aa0fcd3a6f"
+  },
+  "reportTemplateId": {
+   "$oid": "695e7898dcdf21aa0fcd3a71"
+  },
+  "title": "DPDS Report"
+ },
+ {
+  "_id": {
+   "$oid": "6a25850b92fa5463b3205231"
+  },
+  "name": "dpds-consolidated",
+  "title": "DPDS Consolidated Report",
+  "description": "DPDS consolidated across all schools by school year and sector",
+  "allowedRoles": [
+   "divisionAdmin"
+  ],
+  "reportTemplateId": {
+   "$oid": "6a25850b92fa5463b320522d"
+  },
+  "reportQueryId": {
+   "$oid": "6a25850b92fa5463b320522f"
+  },
+  "__v": 0
+ }
+]

@@ -1,0 +1,128 @@
+[
+ {
+  "_id": {
+   "$oid": "68ced2e9db926f6e8a7f85f6"
+  },
+  "schoolNeedId": "68cbd18f54fd89028de9f855",
+  "code": 16,
+  "donatedAmount": 1000,
+  "typeOfStakeholder": "AFP",
+  "amountContributionOrAppraisedValue": 1000,
+  "unitMeasure": "pcs",
+  "moaSigningDate": "2025-09-18",
+  "startDate": "2025-09-18",
+  "endDate": "2025-09-18",
+  "createdAt": {
+   "$date": "2025-09-20T16:14:33.904Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-20T16:14:33.904Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ced6a37400bfc7d599d25c"
+  },
+  "schoolNeedId": "68cbd18f54fd89028de9f855",
+  "code": 16,
+  "donatedAmount": 1000,
+  "typeOfStakeholder": "PNP",
+  "amountContributionOrAppraisedValue": 1000,
+  "unitMeasure": "pcs",
+  "moaSigningDate": "2025-09-18",
+  "startDate": "2025-09-18",
+  "endDate": "2025-09-18",
+  "createdAt": {
+   "$date": "2025-09-20T16:30:27.270Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-20T16:30:27.270Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68cede7e44b727daf2e1deaf"
+  },
+  "schoolNeedId": "68cbd18f54fd89028de9f855",
+  "code": 16,
+  "donatedAmount": 1000,
+  "typeOfStakeholder": "PNP",
+  "amountContributionOrAppraisedValue": 1000,
+  "unitMeasure": "pcs",
+  "moaSigningDate": "2025-09-18",
+  "startDate": "2025-09-18",
+  "endDate": "2025-09-18",
+  "createdAt": {
+   "$date": "2025-09-20T17:03:58.680Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-20T17:03:58.680Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ceed100119469109c506ef"
+  },
+  "schoolNeedId": "68cbcd297726b20345fffdf4",
+  "code": 15,
+  "donatedAmount": 1000,
+  "typeOfStakeholder": "PNP",
+  "amountContributionOrAppraisedValue": 1000,
+  "unitMeasure": "pcs",
+  "moaSigningDate": "2025-09-18",
+  "startDate": "2025-09-18",
+  "endDate": "2025-09-18",
+  "createdAt": {
+   "$date": "2025-09-20T18:06:08.471Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-20T18:06:08.471Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68ceee7a2054779787bead94"
+  },
+  "schoolNeedId": "68cbcd297726b20345fffdf4",
+  "code": 15,
+  "donatedAmount": 1000,
+  "typeOfStakeholder": "DPWH",
+  "amountContributionOrAppraisedValue": 1000,
+  "unitMeasure": "pcs",
+  "moaSigningDate": "2025-09-18",
+  "startDate": "2025-09-18",
+  "endDate": "2025-09-18",
+  "createdAt": {
+   "$date": "2025-09-20T18:12:10.520Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-20T18:12:10.520Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "68cef09fc2bc7d6efd9fce6b"
+  },
+  "schoolNeedId": "68cbc583a2da31dc2d225d57",
+  "code": 14,
+  "donatedAmount": 1000,
+  "typeOfStakeholder": "DPWH",
+  "amountContributionOrAppraisedValue": 1000,
+  "unitMeasure": "pcs",
+  "moaSigningDate": "2025-09-18",
+  "startDate": "2025-09-18",
+  "endDate": "2025-09-18",
+  "createdAt": {
+   "$date": "2025-09-20T18:21:19.359Z"
+  },
+  "updatedAt": {
+   "$date": "2025-09-20T18:21:19.359Z"
+  },
+  "__v": 0
+ }
+]

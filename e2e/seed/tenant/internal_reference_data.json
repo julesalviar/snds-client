@@ -1,0 +1,158 @@
+[
+ {
+  "_id": {
+   "$oid": "68e2368f16dc19b7fff500ed"
+  },
+  "key": "about_content",
+  "value": {
+   "contacts": [
+    {
+     "image": "/assets/deped.png",
+     "mobile": "09000000000",
+     "landline": "09000000000",
+     "email": "contact1@e2e.test",
+     "name": "E2E Contact 1",
+     "title": "Senior Education Program Specialist – Soc. Mob. & Networking"
+    },
+    {
+     "image": "/assets/deped.png",
+     "mobile": "09000000000",
+     "landline": "09000000000",
+     "email": "contact2@e2e.test",
+     "name": "E2E Contact 2",
+     "title": "Education Program Specialist II"
+    },
+    {
+     "mobile": "09000000000",
+     "landline": "09000000000",
+     "email": "contact3@e2e.test",
+     "name": "E2E Contact 3",
+     "title": "Education Program Specialist II",
+     "image": "/assets/deped.png"
+    },
+    {
+     "mobile": "09000000000",
+     "landline": "09000000000",
+     "email": "contact4@e2e.test",
+     "name": "E2E Contact 4",
+     "title": "Education Program Specialist II",
+     "image": "/assets/deped.png"
+    }
+   ],
+   "address": "Department of Education, General Santos City",
+   "aboutUs": "School Needs Data System (SNDS) is the official online partnership engagement system of the Schools Division Office of General Santos City Division Social Mobilization and Networking Unit, located at Tiongson Street, Barangay Lagao, General Santos City. (see google map below).",
+   "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3967.0069734418703!2d125.18419087565357!3d6.129762827612256!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x32f79e4c032de585%3A0xeafcf0b90e0f0abe!2sDepEd%20GENSAN%20Division%20Office!5e0!3m2!1sen!2sph!4v1759661556619!5m2!1sen!2sph"
+  },
+  "active": true
+ },
+ {
+  "_id": {
+   "$oid": "68ecfe1116dc19b7fff50181"
+  },
+  "key": "clusters",
+  "value": [
+   "DISTRICT 1",
+   "DISTRICT 2",
+   "DISTRICT 3",
+   "DISTRICT 4",
+   "DISTRICT 5",
+   "DISTRICT 6",
+   "DISTRICT 7",
+   "DISTRICT 8",
+   "DISTRICT 9",
+   "DISTRICT 10"
+  ],
+  "active": true,
+  "updatedAt": {
+   "$date": "2026-03-27T21:11:27.469Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "68eded7d16dc19b7fff501ac"
+  },
+  "key": "region",
+  "value": {
+   "code": "Region XII",
+   "name": "SOCCSKSARGEN"
+  },
+  "active": true
+ },
+ {
+  "_id": {
+   "$oid": "68edef3f16dc19b7fff501b2"
+  },
+  "key": "division",
+  "value": {
+   "divisionName": "General Santos City",
+   "logoUrl": "https://media.mysnds.com/portal/deped-gensan.png"
+  },
+  "active": true
+ },
+ {
+  "_id": {
+   "$oid": "69814f46b912c89e1be412d2"
+  },
+  "key": "openRegistration",
+  "value": {
+   "value": true
+  },
+  "active": true,
+  "updatedAt": {
+   "$date": "2026-03-01T12:13:40.255Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "69919540b912c89e1be41306"
+  },
+  "key": "officeDivisions",
+  "value": [
+   "Curriculum Implementation Division",
+   "Office of the Schools Division Superintendent",
+   "School Governance & Operations Division"
+  ],
+  "active": true
+ },
+ {
+  "_id": {
+   "$oid": "6991f34ab912c89e1be41310"
+  },
+  "key": "fundSource",
+  "value": [
+   "SDO",
+   "CO",
+   "RO",
+   "PSF",
+   "SEF",
+   "Partnership",
+   "Stakeholders Support",
+   "City E2E Stakeholder 033",
+   "Tust Fund"
+  ],
+  "active": true,
+  "updatedAt": {
+   "$date": "2026-03-10T02:36:53.470Z"
+  }
+ },
+ {
+  "_id": {
+   "$oid": "6a521d286e3f9761ad47dcae"
+  },
+  "key": "user-tags",
+  "value": [
+   {
+    "key": "excluded-from-active-partners",
+    "label": "Excluded from active partners"
+   }
+  ],
+  "active": true,
+  "createdAt": {
+   "$date": "2026-07-11T10:38:32.841Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-11T10:38:32.841Z"
+  },
+  "__v": 0
+ }
+]

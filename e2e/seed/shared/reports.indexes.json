@@ -1,0 +1,16 @@
+[
+ {
+  "key": {
+   "reportTemplateId": 1
+  },
+  "name": "reportTemplateId_1",
+  "background": true
+ },
+ {
+  "key": {
+   "reportQueryId": 1
+  },
+  "name": "reportQueryId_1",
+  "background": true
+ }
+]
