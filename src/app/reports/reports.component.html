@@ -12,18 +12,38 @@
     <form [formGroup]="reportSelectForm">
       <mat-form-field appearance="outline" class="report-selector">
         <mat-label>Select Report</mat-label>
-        <mat-select formControlName="report">
-          <mat-option *ngFor="let report of availableReports" [value]="report">
-            {{ report.title }}
-          </mat-option>
+        <mat-select formControlName="report" data-testid="report-select">
+          <ng-container *ngFor="let group of reportGroups">
+            <mat-optgroup *ngIf="group.label; else ungroupedReport" [label]="group.label">
+              <mat-option *ngFor="let report of group.reports" [value]="report">
+                {{ report.title }}
+              </mat-option>
+            </mat-optgroup>
+            <ng-template #ungroupedReport>
+              <mat-option *ngFor="let report of group.reports" [value]="report">
+                {{ report.title }}
+              </mat-option>
+            </ng-template>
+          </ng-container>
         </mat-select>
       </mat-form-field>
     </form>
 
     <h3>{{ selectedReport.reportTemplateId?.parameters?.length ? 'Report Filters' : '' }}</h3>
     <form [formGroup]="form" (ngSubmit)="loadReport()">
-      <div *ngFor="let param of selectedReport?.reportTemplateId?.parameters ?? []">
+      <ng-container *ngFor="let param of getParameters()">
+      <div *ngIf="isParamVisible(param)" [attr.data-testid]="'param-' + param.name">
         <ng-container [ngSwitch]="param.type">
+          <div *ngSwitchCase="'reportLevel'" class="report-level-param">
+            <span class="report-level-label">{{ param.label }}</span>
+            <mat-button-toggle-group [formControlName]="param.name" [attr.aria-label]="param.label" hideSingleSelectionIndicator>
+              <mat-button-toggle *ngFor="let option of param.options ?? []" [value]="option.value">
+                {{ option.label }}
+              </mat-button-toggle>
+            </mat-button-toggle-group>
+          </div>
+          <app-district-select *ngSwitchCase="'district'" [control]="getControl(param.name)" [label]="param.label"></app-district-select>
+          <app-office-select *ngSwitchCase="'office'" [control]="getControl(param.name)" [label]="param.label" (officeNames)="onOfficeNames($event)"></app-office-select>
           <app-schools-select *ngSwitchCase="'schools'" [control]="getControl(param.name)" [label]="param.label"></app-schools-select>
           <app-school-year-select *ngSwitchCase="'schoolYear'" [control]="getControl(param.name)" [label]="param.label"></app-school-year-select>
           <mat-form-field *ngSwitchCase="'sector'" appearance="outline">
@@ -37,7 +57,7 @@
           <mat-form-field *ngSwitchDefault appearance="outline">
             <mat-label>{{ param.label }}</mat-label>
             <mat-select [formControlName]="param.name" *ngIf="param.type === 'select'">
-              <mat-option *ngFor="let option of param.value" [value]="option">
+              <mat-option *ngFor="let option of getSelectOptions(param)" [value]="option">
                 {{ option }}
               </mat-option>
             </mat-select>
@@ -45,6 +65,7 @@
           </mat-form-field>
         </ng-container>
       </div>
+      </ng-container>
       <mat-form-field appearance="outline">
         <mat-label>Rows per page</mat-label>
         <mat-select formControlName="rowsPerPage" (selectionChange)="onRowsPerPageChange($event.value)">

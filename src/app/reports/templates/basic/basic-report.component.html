@@ -1,6 +1,10 @@
 <h1>{{ title }}</h1>
+<p *ngIf="filterSummary" class="report-filter-summary" data-testid="report-filter-summary">{{ filterSummary }}</p>
 <div *ngIf="!dataSource.data || dataSource.data.length === 0" class="no-data-message">
-  <p>No data available. Please fill in the report filters and click "Generate Report" to view the data.</p>
+  <p *ngIf="emptyMessage; else notGenerated" data-testid="report-empty-result">{{ emptyMessage }}</p>
+  <ng-template #notGenerated>
+    <p>No data available. Please fill in the report filters and click "Generate Report" to view the data.</p>
+  </ng-template>
 </div>
 <div *ngIf="dataSource.data && dataSource.data.length > 0" class="report-table-container">
   <table mat-table [dataSource]="dataSource" class="basic-table">
