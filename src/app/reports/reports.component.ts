@@ -1,4 +1,4 @@
-import {ChangeDetectorRef, Component, ElementRef, HostListener, Injector, Input, OnChanges, OnInit, SimpleChanges, ViewChild} from '@angular/core';
+import {ChangeDetectorRef, Component, ElementRef, HostListener, Injector, Input, OnChanges, OnDestroy, OnInit, SimpleChanges, ViewChild} from '@angular/core';
 import {
   CurrencyPipe,
   DatePipe,
@@ -22,11 +22,26 @@ import {MatSelect, MatSelectModule} from "@angular/material/select";
 import {MatOption} from "@angular/material/core";
 import {MatProgressSpinnerModule} from "@angular/material/progress-spinner";
 import {MatTooltipModule} from "@angular/material/tooltip";
+import {MatButtonToggleModule} from "@angular/material/button-toggle";
+import {MatSnackBar} from "@angular/material/snack-bar";
+import {Subscription} from "rxjs";
 import {BasicReportComponent} from "./templates/basic/basic-report.component";
 import {ReportService} from "../common/services/report.service";
-import {Report, ReportTemplate} from "../common/model/report.model";
+import {GenerateReportResponse, Report, ReportTemplate, ReportTemplateParameter} from "../common/model/report.model";
 import {SchoolYearSelectComponent} from "./filters/school-year-select/school-year-select.component";
 import {SchoolsSelectComponent} from "./filters/schools-select/schools-select.component";
+import {DistrictSelectComponent} from "./filters/district-select/district-select.component";
+import {OfficeSelectComponent} from "./filters/office-select/office-select.component";
+import {
+  buildReportFilterSummary,
+  getInitialReportParamValue,
+  groupReports,
+  isReportParamRequired,
+  isReportParamVisible,
+  ReportGroup,
+} from "../common/utils/report-generator.util";
+import {getHttpErrorMessage} from "../common/utils/http-error-message.util";
+import {REPORTS_SNACKBAR_DURATION_MS, REPORTS_TEXT} from "./reports.constants";
 import {ReferenceDataService} from "../common/services/reference-data.service";
 import {
   getSectorNames,
@@ -55,19 +70,29 @@ import autoTable from "jspdf-autotable";
     NgIf,
     SchoolYearSelectComponent,
     SchoolsSelectComponent,
+    DistrictSelectComponent,
+    OfficeSelectComponent,
     MatProgressSpinnerModule,
-    MatTooltipModule
+    MatTooltipModule,
+    MatButtonToggleModule
   ],
   templateUrl: './reports.component.html',
   styleUrl: './reports.component.css'
 })
-export class ReportsComponent implements OnInit, OnChanges {
+export class ReportsComponent implements OnInit, OnChanges, OnDestroy {
   @Input() selectedReport: Report | undefined;
   form!: FormGroup;
   reportSelectForm!: FormGroup;
   reportData: any[] = [];
   customInjector!: Injector;
   availableReports: Report[] = [];
+  reportGroups: ReportGroup[] = [];
+  /** True once a generate request succeeded for the current filters. */
+  hasGenerated = false;
+  /** Filters used for the report on screen, shown under its title. */
+  filterSummary = '';
+  private officeNames: Record<string, string> = {};
+  private paramChangesSubscription?: Subscription;
   isMobile: boolean = false;
   componentKey: number | null = null; // Used to force component recreation when data changes
   isLoading: boolean = false;
@@ -107,7 +132,8 @@ export class ReportsComponent implements OnInit, OnChanges {
     private fb: FormBuilder,
     private readonly reportService: ReportService,
     private readonly referenceDataService: ReferenceDataService,
-    private cdr: ChangeDetectorRef
+    private cdr: ChangeDetectorRef,
+    private readonly snackBar: MatSnackBar
   ) {
   }
 
@@ -142,6 +168,10 @@ export class ReportsComponent implements OnInit, OnChanges {
     // Component initialization complete
   }
 
+  ngOnDestroy(): void {
+    this.paramChangesSubscription?.unsubscribe();
+  }
+
   ngOnChanges(changes: SimpleChanges) {
     if (changes['selectedReport'] && !changes['selectedReport'].firstChange) {
       this.buildForm();
@@ -160,10 +190,12 @@ export class ReportsComponent implements OnInit, OnChanges {
   private loadAllReports() {
     this.reportService.getReports().subscribe({
       next: (response: any) => {
-        this.availableReports = (response.data ?? response) ?? [];
+        const reports = (response?.data ?? response) ?? [];
+        this.availableReports = Array.isArray(reports) ? reports : [];
+        this.reportGroups = groupReports(this.availableReports);
       },
       error: (error) => {
-        console.log(error);
+        this.showError(error, REPORTS_TEXT.loadReportsError);
       }
     });
   }
@@ -174,21 +206,86 @@ export class ReportsComponent implements OnInit, OnChanges {
     };
     const reportTemplate = this.selectedReport?.reportTemplateId;
 
-    if (reportTemplate?.parameters) {
-      reportTemplate.parameters.forEach((param: any) => {
-        const isOptionalParam = param.type === 'sector';
-        const initialValue = param.type === 'sector'
-          ? []
-          : (param.type === 'select' || param.type === 'schoolYear' || param.type === 'schools')
-            ? ''
-            : (param.value || '');
-        formControls[param.name] = isOptionalParam
-          ? [initialValue]
-          : [initialValue, Validators.required];
-      });
+    for (const param of reportTemplate?.parameters ?? []) {
+      const initialValue = getInitialReportParamValue(param);
+      formControls[param.name] = isReportParamRequired(param)
+        ? [initialValue, Validators.required]
+        : [initialValue];
     }
 
     this.form = this.fb.group(formControls);
+    this.applyParamVisibility();
+    this.watchParamsThatDriveVisibility();
+  }
+
+  /** Disables hidden parameters, so they are left out of the payload and don't block validation. */
+  private applyParamVisibility(): void {
+    const values = this.form.getRawValue();
+    for (const param of this.getParameters()) {
+      const control = this.form.get(param.name);
+      if (!control) continue;
+      if (isReportParamVisible(param, values)) {
+        control.enable({ emitEvent: false });
+      } else {
+        control.disable({ emitEvent: false });
+      }
+    }
+  }
+
+  /** Parameters named in another parameter's `showWhen` (e.g. reportLevel). */
+  private watchParamsThatDriveVisibility(): void {
+    this.paramChangesSubscription?.unsubscribe();
+    this.paramChangesSubscription = new Subscription();
+    const drivers = new Set(
+      this.getParameters().flatMap((param) => Object.keys(param.showWhen ?? {}))
+    );
+    for (const name of drivers) {
+      const control = this.form.get(name);
+      if (!control) continue;
+      this.paramChangesSubscription.add(
+        control.valueChanges.subscribe(() => {
+          this.applyParamVisibility();
+          this.clearResults();
+        })
+      );
+    }
+  }
+
+  getParameters(): ReportTemplateParameter[] {
+    return this.selectedReport?.reportTemplateId?.parameters ?? [];
+  }
+
+  isParamVisible(param: ReportTemplateParameter): boolean {
+    return isReportParamVisible(param, this.form?.getRawValue() ?? {});
+  }
+
+  getSelectOptions(param: ReportTemplateParameter): string[] {
+    return Array.isArray(param.value) ? param.value : [];
+  }
+
+  onOfficeNames(names: Record<string, string>): void {
+    this.officeNames = names;
+  }
+
+  /** Removes the generated table, e.g. when the report level changes. */
+  clearResults(): void {
+    if (!this.hasGenerated && this.reportData.length === 0 && !this.lastGeneratedTemplate) {
+      return;
+    }
+    this.reportData = [];
+    this.lastGeneratedTemplate = undefined;
+    this.hasGenerated = false;
+    this.filterSummary = '';
+    this.createCustomInjector();
+    this.componentKey = Date.now();
+  }
+
+  private showError(error: unknown, fallback: string): void {
+    this.snackBar.open(
+      getHttpErrorMessage(error, fallback),
+      REPORTS_TEXT.snackbarDismiss,
+      { duration: REPORTS_SNACKBAR_DURATION_MS }
+    );
   }
 
   onRowsPerPageChange(size: number): void {
@@ -217,6 +314,8 @@ export class ReportsComponent implements OnInit, OnChanges {
         { provide: 'REPORT', useValue: this.getReportForInjector() },
         { provide: 'IS_LOADING', useValue: this.isLoading },
         { provide: 'REPORT_PAGE_SIZE', useValue: this.reportPageSize },
+        { provide: 'REPORT_FILTER_SUMMARY', useValue: this.filterSummary },
+        { provide: 'REPORT_EMPTY_MESSAGE', useValue: this.hasGenerated ? REPORTS_TEXT.emptyResult : null },
       ]
     });
   }
@@ -241,6 +340,8 @@ export class ReportsComponent implements OnInit, OnChanges {
       this.selectedReport = selectedReport;
       this.lastGeneratedTemplate = undefined;
       this.reportData = [];
+      this.hasGenerated = false;
+      this.filterSummary = '';
       this.reportPageSize = 10;
       this.buildForm();
       // Force component destruction first
@@ -266,14 +367,21 @@ export class ReportsComponent implements OnInit, OnChanges {
         this.cdr.detectChanges();
       }, 0);
 
+      const summary = buildReportFilterSummary(
+        this.getParameters(),
+        this.form.getRawValue(),
+        { office: this.officeNames }
+      );
+
       this.reportService.generateReport(this.selectedReport._id, this.buildReportPayload()).subscribe({
-        next: (response: any) => {
-          console.log(response);
-          this.lastGeneratedTemplate = response.template;
+        next: (response: GenerateReportResponse | any) => {
+          this.lastGeneratedTemplate = response?.template;
           const rows = response?.data;
           this.reportData = Array.isArray(rows)
             ? rows
             : (Array.isArray(response) ? response : []);
+          this.hasGenerated = true;
+          this.filterSummary = summary;
           this.reportPageSize = Number(this.form.get('rowsPerPage')?.value) || 10;
           this.isLoading = false;
 
@@ -287,8 +395,12 @@ export class ReportsComponent implements OnInit, OnChanges {
           }, 10);
         },
         error: (error) => {
-          console.log(error);
           this.isLoading = false;
+          this.reportData = [];
+          this.lastGeneratedTemplate = undefined;
+          this.hasGenerated = false;
+          this.filterSummary = '';
+          this.showError(error, REPORTS_TEXT.generateError);
 
           this.componentKey = null;
           this.cdr.detectChanges();
@@ -335,6 +447,10 @@ export class ReportsComponent implements OnInit, OnChanges {
 
     doc.setFontSize(18);
     doc.text(this.selectedReport?.title ?? 'Report', margin, 20);
+    if (this.filterSummary) {
+      doc.setFontSize(10);
+      doc.text(this.filterSummary, margin, 26);
+    }
 
     const columnStyles: Record<number, { cellWidth: number }> = {};
     columns.forEach((_: any, i: number) => {
@@ -347,7 +463,7 @@ export class ReportsComponent implements OnInit, OnChanges {
     autoTable(doc, {
       head: [headers],
       body: rows,
-      startY: 28,
+      startY: this.filterSummary ? 32 : 28,
       margin: { left: margin, right: margin },
       tableWidth,
       columnStyles,

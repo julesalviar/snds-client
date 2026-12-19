@@ -45,6 +45,9 @@ export class BasicReportComponent implements AfterViewInit {
   protected displayedColumns: string[] = [];
   protected isLoading: boolean = false;
   protected pageSize = 10;
+  protected filterSummary = '';
+  /** Set once a report was generated; replaces the "fill in the filters" prompt. */
+  protected emptyMessage: string | null = null;
 
   @ViewChild(MatPaginator) paginator!: MatPaginator;
 
@@ -60,6 +63,8 @@ export class BasicReportComponent implements AfterViewInit {
     @Optional() @Inject('REPORT') report?: Report,
     @Optional() @Inject('IS_LOADING') isLoading?: boolean,
     @Optional() @Inject('REPORT_PAGE_SIZE') pageSize?: number,
+    @Optional() @Inject('REPORT_FILTER_SUMMARY') filterSummary?: string,
+    @Optional() @Inject('REPORT_EMPTY_MESSAGE') emptyMessage?: string | null,
   ) {
     const rows = reportData ?? [];
     this.dataSource.data = rows;
@@ -68,6 +73,8 @@ export class BasicReportComponent implements AfterViewInit {
     this.displayedColumns = this.template?.table?.columns?.map((c: any) => c.field) || [];
     this.isLoading = isLoading ?? false;
     this.pageSize = pageSize && pageSize > 0 ? pageSize : 10;
+    this.filterSummary = filterSummary ?? '';
+    this.emptyMessage = emptyMessage ?? null;
   }
 
   ngAfterViewInit(): void {

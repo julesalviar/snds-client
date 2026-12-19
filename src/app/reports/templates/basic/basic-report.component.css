@@ -141,3 +141,9 @@ h1 {
   font-size: 11pt;
 }
 
+
+.report-filter-summary {
+  margin: -8px 0 16px;
+  color: rgba(0, 0, 0, 0.6);
+  font-size: 0.875rem;
+}
